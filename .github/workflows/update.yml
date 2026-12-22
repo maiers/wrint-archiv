@@ -25,16 +25,22 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Install ImageMagick
+        timeout-minutes: 5
+        env:
+          DEBIAN_FRONTEND: noninteractive
+          NEEDRESTART_MODE: a
         run: |
           # covers are resized with ImageMagick (harvest.py) and sampled for accent colours (colors.py)
           if ! command -v magick >/dev/null && ! command -v convert >/dev/null; then
-            sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick
+            sudo -E apt-get update -qq
+            sudo -E apt-get install -y -qq --no-install-recommends imagemagick
           fi
           command -v magick || command -v convert
       - name: Harvest
