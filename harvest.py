@@ -194,6 +194,17 @@ def file_info(d):
     return {"fn": fn, "size": size, "length": length, "thumb": thumb}
 
 
+# fields the page never reads; the page loads list.json (no descriptions) first and desc.json after it
+PAGE_UNUSED = {"desc", "subtitle", "bytes", "guess"}
+
+
+def write_site_split(eps):
+    slim = [{k: v for k, v in e.items() if k not in PAGE_UNUSED} for e in eps]
+    (OUT / "list.json").write_text(json.dumps(slim, ensure_ascii=False, separators=(",", ":")))
+    (OUT / "desc.json").write_text(json.dumps({e["id"]: e["desc"] for e in eps if e.get("desc")},
+                                              ensure_ascii=False, separators=(",", ":")))
+
+
 def main():
     full = "--full" in sys.argv
     OUT.mkdir(exist_ok=True)
@@ -496,6 +507,7 @@ def main():
             f.unlink()
     eps.sort(key=lambda e: (e["date"], e["num"] or 0, e["id"]), reverse=True)
     (OUT / "episodes.json").write_text(json.dumps(eps, ensure_ascii=False, separators=(",", ":")))
+    write_site_split(eps)
 
     # gap report
     nums = {e["num"] for e in eps if e["num"] is not None}
