@@ -285,19 +285,20 @@ $('bplay').onclick=()=>{const a=$('au');a.paused?a.play():a.pause()};
 $('au').addEventListener('play',()=>$('bar').classList.add('playing'));
 $('au').addEventListener('pause',()=>$('bar').classList.remove('playing'));
 // progress bar: click / drag / keys
-const prog=$('prog');
+const prog=$('prog');let drag=false,scrub=null;
 function paint(){
-  const a=$('au'),d=a.duration||cur?.secs||0,t=a.currentTime||0,f=d?Math.min(1,t/d):0;
+  const a=$('au'),d=a.duration||cur?.secs||0,t=drag&&scrub!=null?scrub:a.currentTime||0,f=d?Math.min(1,t/d):0;
   $('pplay').style.width=f*100+'%';$('pdot').style.left=f*100+'%';
   $('tcur').textContent=fmt(t);$('ttot').textContent=d?fmt(d):'';
   prog.setAttribute('aria-valuenow',Math.round(f*100));prog.setAttribute('aria-valuetext',fmt(t)+' von '+fmt(d));
   if(a.buffered.length&&d)$('pload').style.width=a.buffered.end(a.buffered.length-1)/d*100+'%';
 }
-function seekTo(ev){const a=$('au'),d=a.duration;if(!d)return;const r=prog.getBoundingClientRect();a.currentTime=Math.max(0,Math.min(1,(ev.clientX-r.left)/r.width))*d;paint()}
-let drag=false;
-prog.addEventListener('pointerdown',ev=>{drag=true;prog.setPointerCapture(ev.pointerId);seekTo(ev)});
-prog.addEventListener('pointermove',ev=>{if(drag)seekTo(ev)});
-prog.addEventListener('pointerup',()=>drag=false);
+// dragging only previews the target; the real seek happens once on release
+function scrubAt(ev){const d=$('au').duration;if(!d)return;const r=prog.getBoundingClientRect();scrub=Math.max(0,Math.min(1,(ev.clientX-r.left)/r.width))*d;paint()}
+prog.addEventListener('pointerdown',ev=>{drag=true;prog.setPointerCapture(ev.pointerId);scrubAt(ev)});
+prog.addEventListener('pointermove',ev=>{if(drag)scrubAt(ev)});
+prog.addEventListener('pointerup',()=>{if(!drag)return;drag=false;if(scrub!=null)$('au').currentTime=scrub;scrub=null;paint()});
+prog.addEventListener('pointercancel',()=>{drag=false;scrub=null;paint()});
 prog.addEventListener('keydown',ev=>{const a=$('au');const k={ArrowLeft:-10,ArrowRight:30,ArrowDown:-10,ArrowUp:30}[ev.key];if(k){a.currentTime+=k;ev.preventDefault()}});
 ['timeupdate','loadedmetadata','durationchange','progress'].forEach(n=>$('au').addEventListener(n,paint));
 let lastSave=0;
