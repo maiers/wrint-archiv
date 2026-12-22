@@ -7,7 +7,7 @@ lightness band for the light and the dark chart surface.
 
 Usage: colors.py       (needs ImageMagick, same as harvest.py)
 """
-import collections, json, math, re, shutil, subprocess
+import collections, json, math, re, shutil, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent / "site"  # the static site; data/ and img/ live inside it
@@ -77,6 +77,8 @@ def dominant(weighted_paths):
 
 
 def main():
+    if not shutil.which(IM):  # without it every cover is silently skipped and all rubriks fall back to blue
+        sys.exit(f"colors.py: ImageMagick ({IM}) not found, refusing to overwrite colors.json")
     eps = json.load(open(ROOT / "data" / "episodes.json"))
     imgs = collections.defaultdict(collections.Counter)
     n = collections.Counter()
@@ -97,6 +99,8 @@ def main():
         C, H = d
         C = max(.11, min(.17, C))
         res[s] = {"light": from_oklch(L_LIGHT, C, H), "dark": from_oklch(L_DARK, C, H), "hue": round(H), "source": src}
+    if len(res) >= 3 and all(r["source"] == "fallback" for r in res.values()):
+        sys.exit("colors.py: no cover could be read, refusing to overwrite colors.json with the fallback colour")
     (ROOT / "data" / "colors.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
     for s, _ in n.most_common(12):
         print(f"{s:24} {res[s]['light']} {res[s]['dark']} h={res[s]['hue']} {res[s]['source']}")

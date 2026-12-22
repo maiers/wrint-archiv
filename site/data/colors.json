@@ -1,9 +1,9 @@
 {
  "Realitätsabgleich": {
-  "light": "#3578b8",
-  "dark": "#4e90d2",
-  "hue": 250,
-  "source": "fallback"
+  "light": "#8461ae",
+  "dark": "#9c78c8",
+  "hue": 304,
+  "source": "cover"
  },
  "Fotografie": {
   "light": "#3578b8",
@@ -12,34 +12,34 @@
   "source": "fallback"
  },
  "Flaschen": {
-  "light": "#3578b8",
-  "dark": "#4e90d2",
-  "hue": 250,
-  "source": "fallback"
+  "light": "#ac594e",
+  "dark": "#c67165",
+  "hue": 29,
+  "source": "cover"
  },
  "Wissenschaft": {
-  "light": "#3578b8",
-  "dark": "#4e90d2",
-  "hue": 250,
-  "source": "fallback"
+  "light": "#028875",
+  "dark": "#21a28d",
+  "hue": 179,
+  "source": "cover"
  },
  "Wirtschaftskunde": {
-  "light": "#3578b8",
-  "dark": "#4e90d2",
-  "hue": 250,
-  "source": "fallback"
+  "light": "#b74e4c",
+  "dark": "#d26763",
+  "hue": 24,
+  "source": "cover"
  },
  "Zum Thema": {
-  "light": "#3578b8",
-  "dark": "#4e90d2",
-  "hue": 250,
-  "source": "fallback"
+  "light": "#087fa8",
+  "dark": "#3398c2",
+  "hue": 230,
+  "source": "cover"
  },
  "Wrintheit": {
-  "light": "#3578b8",
-  "dark": "#4e90d2",
-  "hue": 250,
-  "source": "fallback"
+  "light": "#4c8627",
+  "dark": "#649f41",
+  "hue": 135,
+  "source": "cover"
  },
  "Politikunterricht": {
   "light": "#3578b8",
@@ -48,40 +48,40 @@
   "source": "fallback"
  },
  "Geschichtsunterricht": {
-  "light": "#3578b8",
-  "dark": "#4e90d2",
-  "hue": 250,
-  "source": "fallback"
+  "light": "#996a17",
+  "dark": "#b38235",
+  "hue": 75,
+  "source": "cover"
  },
  "Zur Person": {
-  "light": "#3578b8",
-  "dark": "#4e90d2",
-  "hue": 250,
-  "source": "fallback"
+  "light": "#218a4b",
+  "dark": "#40a363",
+  "hue": 152,
+  "source": "cover"
  },
  "Kombüse": {
-  "light": "#3578b8",
-  "dark": "#4e90d2",
-  "hue": 250,
-  "source": "fallback"
+  "light": "#ad5d00",
+  "dark": "#cd710a",
+  "hue": 58,
+  "source": "cover"
  },
  "Ferngespräche": {
-  "light": "#3578b8",
-  "dark": "#4e90d2",
-  "hue": 250,
-  "source": "fallback"
+  "light": "#3879b1",
+  "dark": "#5191cb",
+  "hue": 248,
+  "source": "cover"
  },
  "Holger ruft an": {
-  "light": "#3578b8",
-  "dark": "#4e90d2",
-  "hue": 250,
-  "source": "fallback"
+  "light": "#a2640b",
+  "dark": "#c37904",
+  "hue": 67,
+  "source": "cover"
  },
  "Ortsgespräche": {
-  "light": "#3578b8",
-  "dark": "#4e90d2",
-  "hue": 250,
-  "source": "fallback"
+  "light": "#b45248",
+  "dark": "#cf6b5f",
+  "hue": 28,
+  "source": "cover"
  },
  "Not Safe For Work": {
   "light": "#3578b8",

@@ -30,6 +30,13 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      - name: Install ImageMagick
+        run: |
+          # covers are resized with ImageMagick (harvest.py) and sampled for accent colours (colors.py)
+          if ! command -v magick >/dev/null && ! command -v convert >/dev/null; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick
+          fi
+          command -v magick || command -v convert
       - name: Harvest
         run: python3 harvest.py ${{ inputs.full && '--full' || '' }}
       - name: Colors and feeds
