@@ -30,7 +30,7 @@
   "source": "cover"
  },
  "Zum Thema": {
-  "light": "#087fa8",
+  "light": "#097fa8",
   "dark": "#3398c2",
   "hue": 230,
   "source": "cover"
@@ -54,14 +54,14 @@
   "source": "cover"
  },
  "Zur Person": {
-  "light": "#218a4b",
+  "light": "#228a4b",
   "dark": "#40a363",
   "hue": 152,
   "source": "cover"
  },
  "Kombüse": {
   "light": "#ad5d00",
-  "dark": "#cd710a",
+  "dark": "#cd710b",
   "hue": 58,
   "source": "cover"
  },
@@ -72,8 +72,8 @@
   "source": "cover"
  },
  "Holger ruft an": {
-  "light": "#a2640b",
-  "dark": "#c37904",
+  "light": "#a46400",
+  "dark": "#c37905",
   "hue": 67,
   "source": "cover"
  },
