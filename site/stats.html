@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WRINT Statistik</title>
+<style>
+:root{color-scheme:light;--bg:#f9f9f7;--surface:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--mut:#898781;--grid:#e1e0d9;--axis:#c3c2b7;--ring:rgba(11,11,11,.10);--s1:#2a78d6;--acc:#c2410c}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0d0d0d;--surface:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--grid:#2c2c2a;--axis:#383835;--ring:rgba(255,255,255,.10);--s1:#3987e5;--acc:#fb923c}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0d0d0d;--surface:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--grid:#2c2c2a;--axis:#383835;--ring:rgba(255,255,255,.10);--s1:#3987e5;--acc:#fb923c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px 48px}
+a{color:var(--acc)}
+h1{margin:24px 0 4px;font-size:1.6rem}
+.sub{color:var(--ink2);margin:0 0 20px}
+.hero{background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:20px;margin-bottom:12px}
+.hero .v{font-size:3.5rem;line-height:1.05;font-weight:600}
+.lbl{color:var(--ink2);font-size:.9rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:12px}
+.tile{background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:14px 16px}
+.tile .v{font-size:1.6rem;font-weight:600;line-height:1.2}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:16px;margin-bottom:12px}
+.card h2{font-size:1.05rem;margin:0}
+.card .lbl{margin:0 0 10px}
+svg{display:block;width:100%;overflow:visible}
+svg text{fill:var(--mut);font:12px system-ui,sans-serif}
+.rows{display:grid;gap:6px}
+.row{display:grid;grid-template-columns:minmax(90px,170px) 1fr;gap:10px;align-items:center;color:inherit;text-decoration:none;border-radius:6px;padding:2px 0}
+.row:hover,.row:focus-visible{background:color-mix(in srgb,var(--s1) 8%,transparent);outline:none}
+.row .n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.9rem}
+.row .b{display:flex;align-items:center;gap:8px;min-width:0}
+.row .b i{display:block;height:14px;min-width:2px;background:var(--s1);border-radius:0 4px 4px 0}
+.row .b span{font-size:.85rem;color:var(--ink2)}
+details{margin-top:10px;font-size:.85rem;color:var(--ink2)}
+summary{cursor:pointer}
+table{border-collapse:collapse;margin-top:6px;font-variant-numeric:tabular-nums}
+td,th{padding:2px 12px 2px 0;text-align:left;font-weight:400}
+th{color:var(--mut)}
+p.credit{color:var(--mut);font-size:.85rem;margin:24px 0 0}
+#tip{position:fixed;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--axis);border-radius:8px;padding:6px 10px;font-size:.85rem;display:none;z-index:9;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+#tip b{display:block;font-size:1rem}
+#tip span{color:var(--ink2)}
+.hit{fill:transparent;cursor:default}
+.hit:focus{outline:none}
+.facets{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px 20px}
+.facets>div{min-width:0}
+.facets h3{font-size:.95rem;margin:0}
+.facets .lbl{font-size:.8rem;margin:0}
+.rc{--c:var(--cl)}
+:root[data-theme="dark"] .rc{--c:var(--cd)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .rc{--c:var(--cd)}}
+.sw{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c,var(--s1));margin-right:6px}
+.row .b i.rc{background:var(--c)}
+.bar{transition:opacity .1s}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p><a href="./">← Archiv</a> · <a href="feeds.html">Feeds</a> · <a href="gaps.html">Lücken</a></p>
+<h1>WRINT Statistik</h1>
+<p class="sub" id="sub">Lade …</p>
+<div class="hero"><div class="v" id="hero">–</div><div class="lbl">Folgen im Archiv</div></div>
+<div class="tiles" id="tiles"></div>
+<div class="card"><h2>Folgen pro Jahr</h2><p class="lbl" id="l1"></p><div id="c1"></div></div>
+<div class="card"><h2>Durchschnittliche Länge pro Jahr</h2><p class="lbl">Minuten pro Folge, nur Folgen mit bekannter Dauer</p><div id="c2"></div></div>
+<div class="card"><h2>Verteilung der Folgenlängen</h2><p class="lbl">Anzahl Folgen je 10-Minuten-Klasse, Beschriftung = Ende der Klasse in Minuten</p><div id="c5"></div></div>
+<div class="card"><h2>Länge nach Rubrik</h2><p class="lbl">Dieselbe Verteilung für die größten Rubriken. Jede Grafik hat ihre eigene Skala, verglichen wird die Form, nicht die Höhe.</p><div class="facets" id="c6"></div><div id="c6t"></div></div>
+<div class="card"><h2>Rubriken</h2><p class="lbl">Folgen pro Rubrik. Klick öffnet die Rubrik im Archiv.</p><div id="c3"></div></div>
+<div class="card"><h2>Häufigste Co-Hosts</h2><p class="lbl">Nur Folgen, in denen die Metadaten Mitwirkende nennen. Klick sucht im Archiv nach dem Namen.</p><div id="c4"></div></div>
+<p class="credit">Built by <a href="https://www.comci-technology.de/" target="_blank" rel="noopener">comci-technology.de</a></p>
+</div>
+<div id="tip"></div>
+<script>
+const NOISE=new Set(['Podcast','Podcast_Alles_Kurzfeed','Allgemein','Ankündigungen']);
+const $=id=>document.getElementById(id);
+const nf=n=>Math.round(n).toLocaleString('de-DE');
+const tip=$('tip');
+function showTip(ev,name,value){
+  tip.replaceChildren();
+  const b=document.createElement('b');b.textContent=value;
+  const s=document.createElement('span');s.textContent=name;
+  tip.append(b,s);tip.style.display='block';
+  const r=ev.target.getBoundingClientRect?ev.target.getBoundingClientRect():null;
+  let x=ev.clientX||(r&&r.left+r.width/2),y=ev.clientY||(r&&r.top);
+  tip.style.left=Math.min(innerWidth-tip.offsetWidth-8,Math.max(8,x+12))+'px';
+  tip.style.top=Math.max(8,y-tip.offsetHeight-12)+'px';
+}
+const hideTip=()=>tip.style.display='none';
+
+function scale(v){const raw=(v||1)/5,p=10**Math.floor(Math.log10(raw)),f=raw/p,st=(f<=1?1:f<=2?2:f<=5?5:10)*p;return{mx:Math.ceil((v||1)/st)*st,st}}
+function el(n,a,p){const e=document.createElementNS('http://www.w3.org/2000/svg',n);for(const k in a)e.setAttribute(k,a[k]);p&&p.append(e);return e}
+
+// kind: 'col' | 'line'
+function plot(host,data,kind,fmt,H=220,keep,ymax){
+  if(!keep)host.replaceChildren();
+  const W=host.clientWidth||600,L=40,R=12,T=14,B=24,iw=W-L-R,ih=H-T-B;
+  const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,height:H,role:'img'},host);
+  const {mx,st}=scale(ymax||Math.max(...data.map(d=>d.v)));
+  const y=v=>T+ih-v/mx*ih,bw=iw/data.length,cx=i=>L+bw*(i+.5);
+  for(let v=0;v<=mx+1e-9;v+=st){
+    const yy=y(v);
+    el('line',{x1:L,x2:W-R,y1:yy,y2:yy,stroke:v?'var(--grid)':'var(--axis)','stroke-width':1},svg);
+    el('text',{x:L-6,y:yy+4,'text-anchor':'end'},svg).textContent=nf(v);
+  }
+  const step=Math.ceil(data.length/Math.max(1,Math.floor(iw/38)));
+  data.forEach((d,i)=>{if(i%step===0)el('text',{x:cx(i),y:H-6,'text-anchor':'middle'},svg).textContent=d.k});
+  const hi=data.reduce((a,d,i)=>d.v>data[a].v?i:a,0);
+  let marks=[];
+  if(kind==='col'){
+    const w=Math.min(24,bw-2);
+    data.forEach((d,i)=>{
+      const h=Math.max(d.v?2:0,d.v/mx*ih),x=cx(i)-w/2,yy=T+ih-h,r=Math.min(4,h,w/2);
+      const p=el('path',{class:'bar',fill:host.closest('.rc')?'var(--c)':'var(--s1)',d:`M${x},${T+ih}V${yy+r}Q${x},${yy} ${x+r},${yy}H${x+w-r}Q${x+w},${yy} ${x+w},${yy+r}V${T+ih}Z`},svg);
+      marks.push(p);
+    });
+  }else{
+    const pts=data.map((d,i)=>[cx(i),y(d.v)]);
+    el('path',{d:'M'+pts.map(p=>p.join(',')).join('L'),fill:'none',stroke:'var(--s1)','stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round'},svg);
+    const l=pts.at(-1);el('circle',{cx:l[0],cy:l[1],r:4,fill:'var(--s1)',stroke:'var(--surface)','stroke-width':2},svg);
+    var dot=el('circle',{r:4,fill:'var(--s1)',stroke:'var(--surface)','stroke-width':2,display:'none'},svg);
+    var cross=el('line',{y1:T,y2:T+ih,stroke:'var(--axis)','stroke-width':1,display:'none'},svg);
+  }
+  // single peak label
+  const pk=data[hi];
+  if(pk.v)el('text',{x:cx(hi),y:y(pk.v)-6,'text-anchor':'middle',style:'fill:var(--ink2);font-weight:600'},svg).textContent=fmt(pk.v);
+  // hit bands (bigger than the marks, keyboard focusable)
+  data.forEach((d,i)=>{
+    const r=el('rect',{class:'hit',x:L+bw*i,y:T,width:bw,height:ih,tabindex:0,'aria-label':(d.t||d.k)+': '+fmt(d.v)},svg);
+    const on=ev=>{
+      if(kind==='col')marks[i].style.opacity=.75;else{dot.setAttribute('display','');dot.setAttribute('cx',cx(i));dot.setAttribute('cy',y(d.v));cross.setAttribute('display','');cross.setAttribute('x1',cx(i));cross.setAttribute('x2',cx(i))}
+      showTip(ev,d.t||d.k,fmt(d.v));
+    };
+    const off=()=>{if(kind==='col')marks[i].style.opacity='';else{dot.setAttribute('display','none');cross.setAttribute('display','none')}hideTip()};
+    r.addEventListener('pointermove',on);r.addEventListener('focus',on);r.addEventListener('pointerleave',off);r.addEventListener('blur',off);
+  });
+}
+function table(host,head,rows){
+  const d=document.createElement('details'),s=document.createElement('summary');s.textContent='Tabelle';
+  const t=document.createElement('table'),hr=t.insertRow();
+  head.forEach(h=>{const c=document.createElement('th');c.textContent=h;hr.append(c)});
+  rows.forEach(r=>{const tr=t.insertRow();r.forEach(v=>{tr.insertCell().textContent=v})});
+  d.append(s,t);host.append(d);
+}
+function bars(host,items,href,unit){
+  const mx=Math.max(...items.map(i=>i.v)),box=document.createElement('div');box.className='rows';
+  for(const it of items){
+    const a=document.createElement('a');a.className='row';a.href=href(it.k);
+    const n=document.createElement('div');n.className='n';n.textContent=it.k;n.title=it.k;
+    const b=document.createElement('div');b.className='b';
+    const i=document.createElement('i');if(it.c){i.className='rc';i.style.setProperty('--cl',it.c.light);i.style.setProperty('--cd',it.c.dark)}i.style.width=`calc(${it.v/mx*100}% - 44px)`;
+    const v=document.createElement('span');v.textContent=nf(it.v);
+    b.append(i,v);a.append(n,b);
+    const on=ev=>showTip(ev,it.k,nf(it.v)+' '+unit);
+    a.addEventListener('pointermove',on);a.addEventListener('focus',on);a.addEventListener('pointerleave',hideTip);a.addEventListener('blur',hideTip);
+    box.append(a);
+  }
+  host.replaceChildren(box);
+  table(host,['Name',unit],items.map(i=>[i.k,nf(i.v)]));
+}
+
+Promise.all([fetch('data/episodes.json').then(r=>r.json()),fetch('data/colors.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([EPS,COL])=>{
+  const hrs=EPS.reduce((a,e)=>a+(e.secs||0),0)/3600,withSecs=EPS.filter(e=>e.secs);
+  const guests={},years={},ydur={},series={};
+  for(const e of EPS){
+    const y=e.date.slice(0,4);years[y]=(years[y]||0)+1;
+    if(e.secs){(ydur[y]=ydur[y]||[]).push(e.secs)}
+    e.guests.forEach(g=>guests[g]=(guests[g]||0)+1);
+    const sr=e.series.filter(s=>!NOISE.has(s));
+    sr.forEach(s=>series[s]=(series[s]||0)+1);
+  }
+  const ys=Object.keys(years).sort(),y0=+ys.find(y=>years[y]>=3),y1=+ys.at(-1),early=EPS.filter(e=>+e.date.slice(0,4)<y0).length;
+  const all=[];for(let y=y0;y<=y1;y++)all.push(String(y));
+  const newest=EPS.reduce((a,e)=>e.date>a?e.date:a,'');
+  $('sub').textContent='Stand '+newest+', aus dem Archiv auf archive.org.';
+  $('hero').textContent=nf(EPS.length);
+  const tiles=[
+    ['Stunden Audio',nf(hrs)],
+    ['Ø Länge',nf(withSecs.reduce((a,e)=>a+e.secs,0)/withSecs.length/60)+' min'],
+    ['Rubriken',nf(Object.keys(series).length)],
+  ];
+  $('tiles').replaceChildren(...tiles.map(([l,v])=>{const d=document.createElement('div');d.className='tile';
+    const a=document.createElement('div');a.className='v';a.textContent=v;const b=document.createElement('div');b.className='lbl';b.textContent=l;d.append(a,b);return d}));
+  const perYear=all.map(y=>({k:y,v:years[y]||0}));
+  const avg=all.filter(y=>ydur[y]).map(y=>({k:y,v:ydur[y].reduce((a,b)=>a+b,0)/ydur[y].length/60}));
+  $('l1').textContent='Nach Datum im Archiv, '+y0+' bis '+y1+(early?` (${early} Folgen mit früherem Datum nicht dargestellt)`:'');
+  const CAP=18,hist=Array.from({length:CAP+1},(_,i)=>({k:i===CAP?CAP*10+'+':String(i*10+10),t:i===CAP?'ab '+CAP*10+' min':i*10+'–'+(i*10+10)+' min',v:0}));
+  withSecs.forEach(e=>hist[Math.min(CAP,Math.floor(e.secs/600))].v++);
+  const bySr={};
+  for(const e of withSecs)for(const r of e.series.filter(s=>!NOISE.has(s))){(bySr[r]=bySr[r]||Array(CAP+1).fill(0))[Math.min(CAP,Math.floor(e.secs/600))]++}
+  const facets=Object.keys(bySr).sort((a,b)=>series[b]-series[a]).slice(0,9);
+  const draw=()=>{
+    $('c6').replaceChildren();$('c6t').replaceChildren();
+    const jobs=[];
+    for(const r of facets){
+      const box=document.createElement('div'),h=document.createElement('h3'),n=document.createElement('p');
+      if(COL[r]){box.className='rc';box.style.setProperty('--cl',COL[r].light);box.style.setProperty('--cd',COL[r].dark)}
+      const sw=document.createElement('span');sw.className='sw';h.append(sw,r);n.className='lbl';n.textContent=nf(bySr[r].reduce((a,b)=>a+b,0))+' Folgen';
+      const host=document.createElement('div');box.append(h,n,host);$('c6').append(box);
+      jobs.push(()=>plot(host,hist.map((d,i)=>({k:d.k,t:r+', '+d.t,v:bySr[r][i]})),'col',nf,150,true));
+    }
+    jobs.forEach(j=>j());
+    table($('c6t'),['Länge',...facets],hist.map((d,i)=>[d.t,...facets.map(r=>nf(bySr[r][i]))]));
+    plot($('c5'),hist,'col',nf);table($('c5'),['Länge','Folgen'],hist.map(d=>[d.t,nf(d.v)]));
+    plot($('c1'),perYear,'col',nf);table($('c1'),['Jahr','Folgen'],perYear.map(d=>[d.k,nf(d.v)]));
+    plot($('c2'),avg,'line',v=>nf(v)+' min');table($('c2'),['Jahr','Ø Minuten'],avg.map(d=>[d.k,nf(d.v)]));
+  };
+  draw();
+  const top=(o,n)=>Object.entries(o).sort((a,b)=>b[1]-a[1]).slice(0,n).map(([k,v])=>({k,v}));
+  bars($('c3'),top(series,15).map(i=>({...i,c:COL[i.k]})),k=>'./#s='+encodeURIComponent(k),'Folgen');
+  bars($('c4'),top(guests,15),k=>'./#q='+encodeURIComponent(k),'Folgen');
+  let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;draw()}});
+});
+</script>
+</body>
+</html>

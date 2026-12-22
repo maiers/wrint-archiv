@@ -1,0 +1,3810 @@
+{
+ "missingNumbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  185,
+  226,
+  227,
+  315,
+  319,
+  326,
+  333,
+  383,
+  384,
+  438,
+  468,
+  490,
+  538,
+  539,
+  542,
+  548,
+  553,
+  557,
+  561,
+  563,
+  568,
+  570,
+  574,
+  576,
+  579,
+  581,
+  585,
+  589,
+  590,
+  592,
+  594,
+  598,
+  604,
+  607,
+  608,
+  613,
+  615,
+  618,
+  624,
+  628,
+  631,
+  638,
+  645,
+  648,
+  651,
+  655,
+  657,
+  663,
+  665,
+  668,
+  685,
+  735,
+  941,
+  992,
+  1339,
+  1345,
+  1348,
+  1471,
+  1473,
+  1476,
+  1600
+ ],
+ "wpOnly": [
+  {
+   "wpId": 12648,
+   "link": "https://wrint.de/2026/06/10/odonien-26/",
+   "date": "2026-06-10",
+   "title": "Odonien 26",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Wenn ihr mögt, treffen wir Mädchen uns auch diesen Sommer wieder in Odonien, und zwar am 10. August 2026 ab ca. 15.00 Uhr (außer wenn es regnet) (Ob es regnet, bestimme ich. Entsprechende Updates gibt’s dann auf Mastodon) Ich sorge für Bier, Köfte und Softdrinks, ihr seid eingeladen, weitere Schnabulationen mitzubringen (es gibt einen Grill), […]"
+  },
+  {
+   "wpId": 9985,
+   "link": "https://wrint.de/2026/01/08/jetzt-bald-weg-direktlinks-zu-alten-folgen/",
+   "date": "2026-01-08",
+   "title": "Jetzt bald weg: Direktlinks zu alten Folgen",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Der Fileserver, der bisher alle Sendungen verbreitet hat, wird abgeschaltet. Fast alle Sendungen findet ihr hier, beziehungsweise über die Links am rechten Rand, falls ihr einzelne Feeds haben wollt. Ich habe noch nicht rausgefunden, wie ich die neuen Links in die alten Postings einbauen kann, ohne dass ich 1.500+ einzelne Beiträge mehrfach anfassen muss, was mir […]"
+  },
+  {
+   "wpId": 9815,
+   "link": "https://wrint.de/2025/10/06/obacht-ab-ungefaehr-hier-sind-die-alten-folgen-anderswo/",
+   "date": "2025-10-06",
+   "title": "Obacht: Ab ungefähr hier sind die alten Folgen anderswo",
+   "cats": [
+    "Allgemein",
+    "Flaschen",
+    "Fotografie",
+    "Geschichtsunterricht",
+    "Kombüse",
+    "Politikunterricht",
+    "Realitätsabgleich",
+    "Wirtschaftskunde",
+    "Wissenschaft",
+    "Wrintheit",
+    "Zum Thema",
+    "Zur Person"
+   ],
+   "excerpt": "Falls ihr es bis hierher geschafft habt, muss ich euch ein wenig enttäuschen, denn die Folgen von vor Oktober 2025 lassen sich auf dieser Seite leider nicht mehr im Web-Player anhören. Stattdessen findet ihr sie hier (und leider auch nicht zum endlosen Durchscrollen, so dass ihr rechts oben auf Podcasts klicken müsst, um dann immerhin […]"
+  },
+  {
+   "wpId": 9391,
+   "link": "https://wrint.de/2025/09/14/kartoffelfaeule-in-irland-mit-matthias-von-hellfeld/",
+   "date": "2025-09-14",
+   "title": "Kartoffelfäule in Irland (Mit Matthias von Hellfeld)",
+   "cats": [
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Die ausbleibende Katroffelernte im Jahr 1845 hat eine längere Vorgeschichte. Hörenswert: Das Jahr ohne Sommer Die passende Ausgabe “Eine Stunde History” läuft am 15. September 2025 auf DLFnova."
+  },
+  {
+   "wpId": 9328,
+   "link": "https://wrint.de/2025/07/28/odonien-25/",
+   "date": "2025-07-28",
+   "title": "Odonien 25",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Wenn ihr mögt, treffen wir Mädchen uns auch diesen Sommer wieder in Odonien, und zwar am 1. September 2025 ab ca. 15.00 Uhr (außer wenn es regnet) (Ob es regnet, bestimme ich. Entsprechende Updates gibt’s dann auf Mastodon) Ich sorge für Bier, Köfte und Softdrinks, ihr seid eingeladen, weitere Schnabulationen mitzubringen (es gibt einen Grill), […]"
+  },
+  {
+   "wpId": 9062,
+   "link": "https://wrint.de/2025/04/28/benito-mussolini-mit-matthias-von-hellfeld/",
+   "date": "2025-04-28",
+   "title": "Benito Mussolini (Mit Matthias von Hellfeld)",
+   "cats": [
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Ein verstecktes Beil im Reisigbündel und fertig ist „Faschismus“. Auch hörenswert: Der Marsch auf Rom Lesenswert: Urfaschismus (Eco) Die passende Ausgabe “Eine Stunde History” läuft am 28. April 2025 auf DLFnova."
+  },
+  {
+   "wpId": 8880,
+   "link": "https://wrint.de/2025/02/03/die-befreiung-von-auschwitz-mit-matthias-von-hellfeld/",
+   "date": "2025-02-03",
+   "title": "Die Befreiung von Auschwitz (Mit Matthias von Hellfeld)",
+   "cats": [
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Das größte Lager der Nationalsozialisten, befreit am 27. Januar 1945. Auch hörenswert: Werner von Oberwesel Die passende Ausgabe “Eine Stunde History” läuft am 27. Januar 2025 auf DLFnova."
+  },
+  {
+   "wpId": 8611,
+   "link": "https://wrint.de/2024/07/29/odonien-24/",
+   "date": "2024-07-29",
+   "title": "Odonien 24",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Wenn ihr wollt, treffen wir uns auch diesen Sommer wieder in Odonien, und zwar am 26. August 2024 ab ca. 15.00 Uhr (außer wenn es regnet) (Ob es regnet, bestimme ich. Entsprechende Updates gibt’s dann auf Mastodon) Ich sorge für Bier, Köfte und Softdrinks, ihr seid eingeladen, weitere Schnabulationen mitzubringen (es gibt einen Grill), und […]"
+  },
+  {
+   "wpId": 7781,
+   "link": "https://wrint.de/2023/06/13/odonien-23/",
+   "date": "2023-06-13",
+   "title": "Odonien 23 (Update)",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Wenn ihr wollt, treffen wir uns auch diesen Sommer wieder in Odonien, und zwar am 21. August 2023 ab ca. 15.00 Uhr (außer wenn es regnet) Obacht: Das Odonien ist am 21.8. leider erst später in Betrieb als ursprünglich geplant . Ich werde zwar trotzdem schon früher mit nem Kasten Bier dort sein, aber Kühlung, Grill […]"
+  },
+  {
+   "wpId": 7694,
+   "link": "https://wrint.de/2023/04/12/wr1476-bourdieus-badeanzug/",
+   "date": "2023-04-12",
+   "title": "WR1476 Bourdieus Badeanzug",
+   "cats": [
+    "Podcast",
+    "Podcast_Alles_Kurzfeed",
+    "Wrintheit"
+   ],
+   "excerpt": "Eine neue Ausgabe der völlig neuartigen Unterhaltungsmatinee. Darin wrintheitsgemäße Antworten auf Fragen nach dem Schwimmen, der Beständigkeit, Verpackungsmüll, Stofftaschentüchern, Entspiegelungen, dem Nahostkonflikt, Kaufhof, Streichfett, Niederländisch, Liedern, Mastodon, Lesezwang, Schnitten, Thermomix, Sprachen, Hoden (Richert), Förmlichkeit und der obligatorischen Höflichkeitsfrage von esureL. Alexandra unterstützen? Hier entlang!"
+  },
+  {
+   "wpId": 7734,
+   "link": "https://wrint.de/2023/04/04/wr1474-festkoerperphysik-ist-hinterhaeltig/",
+   "date": "2023-04-04",
+   "title": "WR1474 Festkörperphysik ist hinterhältig",
+   "cats": [
+    "Podcast",
+    "Podcast_Alles_Kurzfeed",
+    "Wissenschaft"
+   ],
+   "excerpt": "Amüsement mit Wissenschaft. Darin: Würfeleis, Fermentierter Kaffee, Oumuamuas Antrieb, Angst vor Clowns, Prosoziale Süßigkeiten, T-Rex-Auktion, Auktionskatalog „Out of This World II“, Aschbacher Ende, MYRRHA, Artemis II-Besatzung, Wasser auf dem Mond, AEIOU, Kunst betrachten, Klimasünderliste (Tabelle der Länder), Verbrenner in China Auch hörenswert: Die JUICE-Mission, Cosmic Latte Podcast, Podcast Das Klima Sciencebusters-Termine Florian direkt unterstützen? Hier […]"
+  },
+  {
+   "wpId": 7662,
+   "link": "https://wrint.de/2023/02/27/neue-bankverbindung/",
+   "date": "2023-02-27",
+   "title": "Neue Bankverbindung",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Einige von euch unterstützen Wrint per Einzel-Überweisung oder Dauerauftrag auf mein Konto. Dummerweise wird meine bisherige Bank liquidiert, so dass ich mir eine neue suchen musste, sich darum meine Kontonummer geändert hat und ich euch bitten muss, eure Überweisungen und Daueraufträge entsprechend anzupassen, falls es euch nicht zu viel Mühe bereitet. Die neue IBAN lautet: […]"
+  },
+  {
+   "wpId": 7191,
+   "link": "https://wrint.de/2022/07/13/odonien-22/",
+   "date": "2022-07-13",
+   "title": "Odonien 22",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Jetzt habe ich doch glatt vergessen, auch nochmal schriftlich darauf hinzuweisen, dass sich im Odonien getroffen wird: Am 25. Juli 2022 ab so 15 Uhr oder so (außer wenn es regnet). ich sorge für Bier und Köfte, es gibt einen Grill und wie immer gilt: Wenn alle 10% mehr zu essen und/oder trinken mitbringen, ist […]"
+  },
+  {
+   "wpId": 6998,
+   "link": "https://wrint.de/2022/04/04/wr1348-division-999/",
+   "date": "2022-04-04",
+   "title": "WR1348 Division 999",
+   "cats": [
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Knast oder kämpfen. Matthias von Hellfeld erzählt. Die passende Ausgabe “Eine Stunde History” läuft am 4. April 2022 auf DLFnova."
+  },
+  {
+   "wpId": 6992,
+   "link": "https://wrint.de/2022/03/30/wr1345-remmidemmi-am-ereignishorizont/",
+   "date": "2022-03-30",
+   "title": "WR1345 Remmidemmi am Ereignishorizont",
+   "cats": [
+    "Astronomie",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed",
+    "Wissenschaft"
+   ],
+   "excerpt": "Ruth Grützbauch ist Astronomin, betreibt in Wien ein Popup-Planetarium, hat ein Buch* geschrieben, und ich lasse mir von ihr erzählen, was es am Himmel nicht zu sehen gibt, obwohl es dort ist. Darin: Schwarzes Loch M87, Messier 87, 99pi-Podcast: Vantablack, Ereignishorizont, Weißes Loch, Wurmlöcher, Event Horizon Telescope, Interferometrie und eine zur Bibel gekommene Wissenschaftlerin. *Affiliate-Link: Wer über […]"
+  },
+  {
+   "wpId": 6923,
+   "link": "https://wrint.de/2022/03/05/wr1339-der-yellowstone-nationalpark/",
+   "date": "2022-03-05",
+   "title": "WR1339 Der Yellowstone-Nationalpark",
+   "cats": [
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Ein öffentlicher Park oder Vergnügungspark zur Wohltat und zum Vergnügen der Menschen. Matthias von Hellfeld erzählt. Kurt Andersen: Fantasyland*   *Affiliate-Link: Wer über diesen Link Amazon betritt, lässt mir bei allen Käufen der Session eine Provision zukommen."
+  },
+  {
+   "wpId": 6812,
+   "link": "https://wrint.de/2021/11/29/wr1306-der-unsichtbare-dezemberhimmel/",
+   "date": "2021-11-29",
+   "title": "WR1306 Der unsichtbare Dezemberhimmel",
+   "cats": [
+    "Astronomie",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed",
+    "Wissenschaft"
+   ],
+   "excerpt": "Ruth Grützbauch ist Astronomin, betreibt in Wien ein Popup-Planetarium, und ich lasse mir von ihr erzählen, was es am Himmel nicht zu sehen gibt, obwohl es dort ist. Darin: Komet Leonard, Geminiden (Maximum um den 14.12.), Bullet-Cluster (Modifizierte Newtonsche Dynamik)"
+  },
+  {
+   "wpId": 5115,
+   "link": "https://wrint.de/2019/06/05/wr950-sozialisation/",
+   "date": "2019-06-05",
+   "title": "WR950 Sozialisation",
+   "cats": [
+    "Podcast",
+    "Podcast_Alles_Kurzfeed",
+    "Politikunterricht"
+   ],
+   "excerpt": "Thomas Brandt ist Sozialkundelehrer und erteilt mir Politikunterricht. In der 30. Stunde unterrichtet er mich in Sozialisation. Ausführliche Shownotes und Unterstützungsmöglichkeiten gibt’s in Thomas’ Blog."
+  },
+  {
+   "wpId": 5113,
+   "link": "https://wrint.de/2019/06/02/odonien-2019/",
+   "date": "2019-06-02",
+   "title": "Odonien 2019",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Wenn ihr wollt, treffen wir uns auch diesen Sommer wieder in Odonien, und zwar am 17. Juni 2019 (ab 15.00 Uhr und bestimmt bis Sonnenuntergang) Es gibt Kölsch vom Fass, Bratwurst und Köfte – und ich würde mich freuen, wenn ihr a) zahlreich kommt und b) gerne auch noch weitere Schnabulationen mitbringt. Ein gute Regel hierfür […]"
+  },
+  {
+   "wpId": 5070,
+   "link": "https://wrint.de/2019/05/13/wr941-venezuela/",
+   "date": "2019-05-13",
+   "title": "WR941 Venezuela",
+   "cats": [
+    "Korris",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed",
+    "Zum Thema"
+   ],
+   "excerpt": "Anne-Katrin Mellmann ist Korrespondentin im ARD-Studio Mexico-Stadt und zu ihrem Berichtsgebiet gehört auch Venezuela, das sie schon einige Male bereist hat, zuletzt im April 2019. Ich hatte Gelegenheit, mir ein wenig von Zuständen dort erzählen zu lassen. Die Sendung ist eine Co-Produktion mit radioeins."
+  },
+  {
+   "wpId": 4905,
+   "link": "https://wrint.de/2019/01/16/auch-2019-wird-getrunken/",
+   "date": "2019-01-16",
+   "title": "Auch 2019 wird getrunken",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Und zwar Wein vom Gardasee! Christoph und ich trinken und senden live am Mittwoch, dem 30. Januar 2019 ab 20:30 Uhr: – Drusian Francesco, Prosecco de Valdobbiadene Spumante »Extra Dry« – Corte Gardoni di Gianni Piccoli, Bianco di Custoza »Corte Gardoni« – Ca la Bionda, Valpolicella Superiore »Casal Vegri« und am Mittwoch, dem 13. Februar […]"
+  },
+  {
+   "wpId": 4731,
+   "link": "https://wrint.de/2018/11/06/live-trinken-im-november/",
+   "date": "2018-11-06",
+   "title": "Live-Trinken im November",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Wir trinken mal wieder. Diesmal gibt’s drei Weine vom Kallstadter Saumagen. Details und die Bezugsquelle findet ihr bei Christoph und die Sendung findet statt am Mittwoch, dem 14. November 2018 ab 20:30 Uhr. Ihr fin­det den Livestream zur Sen­dung – wenn es soweit ist – hier bei studio-link. Ihr könnt Euch auch im Chat beteili­gen (#klei­tung auf […]"
+  },
+  {
+   "wpId": 4726,
+   "link": "https://wrint.de/2018/11/06/wr876a-eine-stunde-history-mord-im-namen-des-herrn/",
+   "date": "2018-11-06",
+   "title": "WR876a „Eine Stunde History“: Mord im Namen des Herrn",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Von 1478 bis 1834 herrscht in Spanien die Inquisition: Protestanten, vermeintliche Hexen, Homosexuelle, Bigamisten oder Autoren unliebsamer Literatur werden verfolgt und getötet. (DLFnova)"
+  },
+  {
+   "wpId": 4715,
+   "link": "https://wrint.de/2018/10/30/wr873a-eine-stunde-history-langobarden-erobern-norditalien/",
+   "date": "2018-10-30",
+   "title": "WR873a „Eine Stunde History“: Langobarden erobern Norditalien",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht"
+   ],
+   "excerpt": "568 eroberten die Langobarden den Norden Italiens und richteten in Pavia ihre Hauptstadt ein. Für viele Historiker ist das das Ende der Spätantike. Mit den Langobarden beginnt das frühe Mittelalter. (DLFnova)"
+  },
+  {
+   "wpId": 4593,
+   "link": "https://wrint.de/2018/08/08/wr842-slansky/",
+   "date": "2018-08-08",
+   "title": "WR842 Slánský",
+   "cats": [
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Folge sechs der Reihe über die Parteisekretäre des ehemaligen Ostblocks: Rudolf Slánský. Ursprünglich wurden die Sendungen bei Deutschlandradio Wissen veröffentlicht, sind mittlerweile aber depubliziert."
+  },
+  {
+   "wpId": 4561,
+   "link": "https://wrint.de/2018/07/19/odonien-2018/",
+   "date": "2018-07-19",
+   "title": "Odonien 2018",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Wenn ihr wollt, treffen wir uns auch diesen Sommer wieder in Odonien, und zwar am 6. August 2018 (ab 15.00 Uhr und bestimmt bis Sonnenuntergang) Es gibt Kölsch vom Fass und Bratwurst und ich würde mich freuen, wenn ihr a) zahlreich kommt und b) gerne auch noch weitere Schnabulationen mitbringt. Ein gute Regel hierfür ist: […]"
+  },
+  {
+   "wpId": 4507,
+   "link": "https://wrint.de/2018/06/13/saufen-saufen-saufen/",
+   "date": "2018-06-13",
+   "title": "Saufen, saufen, saufen",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Wir haben die nächsten drei Ausgaben der „Flaschen“ gleich am Stück vorbereitet. Es gibt ein Südtirol-Spezial (im Sinne von: drei). Am Mittwoch, dem 4. Juli 2018 ab 20:30 Uhr – Kellerei Tramin Pinot Bianco Alto Adige DOC 2017 – Kellerei St. Michael-Eppan »Schulthauser« Pinot Bianco Alto Adige DOC 2017 – Kellerei Nals Margreid »Sirmian« Südtiroler […]"
+  },
+  {
+   "wpId": 4503,
+   "link": "https://wrint.de/2018/06/04/wr825a-eine-stunde-history-die-fugger/",
+   "date": "2018-06-04",
+   "title": "WR825a „Eine Stunde History“: Die Fugger",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Bis heute wird der Name Fugger nicht nur in Augsburg mit dem Begriff der Globalisierung gleichgesetzt. Diese Ausgabe von Eine Stunde History dreht sich um den Beginn der Moderne im 16. Jahrhundert, als neue Seewege den globalen Handel erleichterten. (DLFnova)"
+  },
+  {
+   "wpId": 4484,
+   "link": "https://wrint.de/2018/05/29/wr823a-eine-stunde-history-der-prager-fenstersturz/",
+   "date": "2018-05-29",
+   "title": "WR823a „Eine Stunde History“: Der Prager Fenstersturz",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Ein Konflikt um Religion, ein Konflikt um die Verfassung, ein Konflikt darum, wer unter den europäischen Großmächten das Sagen hat: Wir blicken auf den Dreißigjährigen Krieg – und auf Analogien zur Lage im Nahen Osten heute. (DLFnova)"
+  },
+  {
+   "wpId": 4456,
+   "link": "https://wrint.de/2018/05/21/wr819a-eine-stunde-history-eine-revolution-fuer-die-verfassung/",
+   "date": "2018-05-21",
+   "title": "WR820a „Eine Stunde History“: Eine Revolution für die Verfassung",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Bürgerliche Demokraten fordern während der Märzrevolution 1848 eine konstitutionelle Verfassung, ein Parlament und andere demokratische Grundprinzipien. Am 18. Mai 1848 ist es so weit: Die Nationalversammlung tagt in der Frankfurter Paulskirche. (DLFnova)"
+  },
+  {
+   "wpId": 4449,
+   "link": "https://wrint.de/2018/05/17/wr818a-eine-stunde-history-heimkehr-ins-gelobte-land/",
+   "date": "2018-05-17",
+   "title": "WR818a „eine Stunde History“: Heimkehr ins gelobte Land",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Mit der Gründung des israelischen Staates erfüllte sich für viele Juden ein Traum. Für die palästinensischen Araber brach eine Welt zusammen. Viele Tausend wurden vertrieben und verloren Hab und Gut. (DLFnova)"
+  },
+  {
+   "wpId": 4422,
+   "link": "https://wrint.de/2018/04/30/wr813a-eine-stunde-history-der-frankfurter-bierkrawall/",
+   "date": "2018-04-30",
+   "title": "WR813a „Eine Stunde History“: Der Frankfurter Bierkrawall",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Einen halber Kreuzer mehr sollten die Frankfurter 1873 für ihr Bier zahlen. Die Folge: Ausschreitungen auf den Straßen. Soldaten werden losgeschickt, es gibt Tote. (DLFnova)"
+  },
+  {
+   "wpId": 4403,
+   "link": "https://wrint.de/2018/04/23/wr810a-eine-stunde-history-friedrich-wilhelm-i/",
+   "date": "2018-04-23",
+   "title": "WR810a „Eine Stunde History“: Friedrich Wilhelm I",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Friedrich Wilhelm I., preußischer König ab 1713, ist anders als andere Regenten. Höfischen Protz lehnt er ab. Seine Leidenschaft gilt dem Militär. Während seiner Regentschaft wird Preußen zu einem effizienten Staat. (DLFnova)"
+  },
+  {
+   "wpId": 4391,
+   "link": "https://wrint.de/2018/04/14/wr807a-eine-stunde-history-hofmanns-erster-trip/",
+   "date": "2018-04-14",
+   "title": "WR807a „Eine Stunde History“: Hofmanns erster Trip",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Der Schweizer Chemiker Albert Hofmann sucht Ende der 1930er Jahre ein Kreislaufmittel. Nach Misserfolgen testet er am 19. April 1943 eine weitere LSD-Substanz an sich selbst. (DLFnova)"
+  },
+  {
+   "wpId": 4375,
+   "link": "https://wrint.de/2018/04/09/wr805a-eine-stunde-history-britisches-ueberseegebiet-gibraltar/",
+   "date": "2018-04-09",
+   "title": "WR805a „Eine Stunde History“: Britisches Überseegebiet Gibraltar",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Seit 300 Jahren gehört die Südspitze der iberischen Halbinsel zu Großbritannien. Sie ist damit Teil der europäischen Union. Dank des Brexits könnte damit bald Schluss sein – und die Zusammenarbeit mit Spanien erschweren. (DLFnova)"
+  },
+  {
+   "wpId": 4363,
+   "link": "https://wrint.de/2018/03/29/wr802a-eine-stunde-history-kosovo-zehn-jahre-unabhaengigkeit/",
+   "date": "2018-03-29",
+   "title": "WR802a „Eine Stunde History“: Kosovo – Zehn Jahre Unabhängigkeit",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Der 17. Februar 2008 war ein Freudentag für die Kosovaren, denn das Land erklärte seine staatliche Unabhängigkeit von Serbien. Vorausgegangen waren jahrelanger Krieg und Gewaltexzesse. (DLFnova)"
+  },
+  {
+   "wpId": 4337,
+   "link": "https://wrint.de/2018/03/19/wr797a-eine-stunde-history-die-mainzer-republik/",
+   "date": "2018-03-19",
+   "title": "WR797a „Eine Stunde History“: Die Mainzer Republik",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "1789 hatte es in Frankreich eine erfolgreiche Revolution gegeben. Der Schlachtruf „Freiheit, Gleichheit, Brüderlichkeit“ hallte durch ganz Europa und fiel besonders bei den Mainzer Jakobinern auf fruchtbaren Boden. (DLFnova)"
+  },
+  {
+   "wpId": 4330,
+   "link": "https://wrint.de/2018/03/12/wr795a-eine-stunde-history-massaker-von-my-lai/",
+   "date": "2018-03-12",
+   "title": "WR795a „Eine Stunde History“: Massaker von My Lai",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Der 16. März 1968 ist einer der schwärzesten Tage in der Geschichte des Vietnamkriegs. An jenem Tag bekommen die Soldaten des US-amerikanischen Spezialkommandos Task Force Barker den Befehl, in dem kleinen süd-vietnamesischen Dorf My Lai nach Unterstützern und Kämpfern des Vietcong zu suchen. Das endet in einem Blutbad. (DLFnova)"
+  },
+  {
+   "wpId": 4324,
+   "link": "https://wrint.de/2018/03/06/wr793a-eine-stunde-history-klaus-barbie-und-die-kinder-von-izieu/",
+   "date": "2018-03-06",
+   "title": "WR793a „Eine Stunde History“: Klaus Barbie und die Kinder von Izieu",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Er hatte den Ruf eines äußerst brutalen und Menschen verachtenden Gestapo-Mannes: Klaus Barbie – der „Schlächter von Lyon“. Im April 1944 gab er den Befehl, 44 Waisenkinder ins Vernichtungslager Auschwitz II zu deportieren. (DLFnova)"
+  },
+  {
+   "wpId": 4307,
+   "link": "https://wrint.de/2018/02/26/wr790a-eine-stunde-history-anschlag-auf-das-world-trade-center-1993/",
+   "date": "2018-02-26",
+   "title": "WR790a „Eine Stunde History“: Anschlag auf das World Trade Center 1993",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Am 26. Februar 1993 explodierte ein Sprengsatz in der Tiefgarage des World Trade Centers in New York. In der Folge haben die USA ihre Sicherheitsvorkehrungen verschärft und einige Anschläge verhindern können – aber nicht 9/11. (DLFnova)"
+  },
+  {
+   "wpId": 4273,
+   "link": "https://wrint.de/2018/01/29/wr782a-eine-stunde-history-zwei-mal-casablanca/",
+   "date": "2018-01-29",
+   "title": "WR782a „Eine Stunde History“: Zwei Mal Casablanca",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Im Januar 1943 fand in Casablanca die erste geheime Konferenz der Kriegsgegner Deutschlands im Zweiten Weltkrieg statt. Gleichzeitig kam der Kultstreifen mit Humphrey Bogart und Ingrid Bergmann in die Kinos. (DLFnova)"
+  },
+  {
+   "wpId": 4247,
+   "link": "https://wrint.de/2018/01/15/wr776a-eine-stunde-history-der-aufsehenerregendste-medikamentenskandal-deutschlands/",
+   "date": "2018-01-15",
+   "title": "WR776a „Eine Stunde History“: Der aufsehenerregendste Medikamentenskandal Deutschlands",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Das Beruhigungsmittel Contergan hat in den 1950er Jahren massive Fehlbildungen bei Tausenden von Embryonen verursacht. Ende 1961 nahm der Pharmakonzern Grünenthal das Medikament vom Markt. (DLFnova)"
+  },
+  {
+   "wpId": 4235,
+   "link": "https://wrint.de/2018/01/08/wr772a-eine-stunde-history-grossbritannien-und-europa/",
+   "date": "2018-01-08",
+   "title": "WR772a „Eine Stunde History“: Großbritannien und Europa",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Vor 45 Jahren trat Großbritannien der Europäischen Wirtschaftsgemeinschaft bei. Es folgten vier Jahrzehnte, in denen die Briten durch Sonderwege und Alleingänge auffielen. (DLFnova)"
+  },
+  {
+   "wpId": 4239,
+   "link": "https://wrint.de/2018/01/07/live-flaschen-im-januar/",
+   "date": "2018-01-07",
+   "title": "Live-Flaschen im Januar",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Christoph und ich kabeln uns zusammen und trinken Weine vom Weingut Eymann (Details und Bezugsquelle drüben im Fachblog). Wer mittrinken will, findet uns  hier im Livestream Am Mittwoch, dem 17. Januar 2018 ab 20.30 Uhr. Dazu gibt es auch einen Chat (#klei­tung auf irc.freenode.net). Wer nicht weiß, was ein IRC-Chat ist und wie man sowas […]"
+  },
+  {
+   "wpId": 4226,
+   "link": "https://wrint.de/2018/01/03/wr771a-eine-stunde-history-wir-koennen-die-wirklichkeit-nicht-erkennen/",
+   "date": "2018-01-03",
+   "title": "WR771a „Eine Stunde History“: Wir können die Wirklichkeit nicht erkennen",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Wir glauben, dass die Welt so ist, wie wir sie sehen. Doch der Philosoph Immanuel Kant kommt zu dem Schluss: Wir kennen die Wirklichkeit nicht, sondern nur unsere subjektive Interpretation davon. (DLFnova)"
+  },
+  {
+   "wpId": 4195,
+   "link": "https://wrint.de/2017/12/18/wr763a-eine-stunde-history-wandel-durch-annaeherung/",
+   "date": "2017-12-18",
+   "title": "WR763a „Eine Stunde History“: Wandel durch Annäherung",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Die BRD bot mit den Ostverträgen den ehemaligen osteuropäischen Kriegsgegnern eine Versöhnung an. Dazu gehört auch der Grundlagenvertrag mit der DDR von 1972. (DLFnova)"
+  },
+  {
+   "wpId": 4181,
+   "link": "https://wrint.de/2017/12/11/wr760a-eine-stunde-history-kampf-dem-klimawandel/",
+   "date": "2017-12-11",
+   "title": "WR760a „Eine Stunde History“: Kampf dem Klimawandel",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Vor 20 Jahren, im Dezember 1997, wurde der Grundstein für einen weltweiten Klimaschutz gelegt: Erstmals formulierte das Kyoto-Protokoll rechtsverbindliche Klimaschutzziele. (DLFnova)"
+  },
+  {
+   "wpId": 4164,
+   "link": "https://wrint.de/2017/12/04/wr758a-eine-stunde-history-die-schlacht-von-issos/",
+   "date": "2017-12-04",
+   "title": "WR758a „Eine Stunde History“: Die Schlacht von Issos",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Alexander, König von Makedonien und Hegemon des Korinthischen Bundes, führte sein Heer in den Kampf gegen die Perser, deren riesiges Reich von Dareios III. geführt wurde. (DLFnova)"
+  },
+  {
+   "wpId": 4132,
+   "link": "https://wrint.de/2017/11/20/wr751a-eine-stunde-history-pogrom-von-oberwesel/",
+   "date": "2017-11-20",
+   "title": "WR751a „Eine Stunde History“: Pogrom von Oberwesel",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Der Leichnam des jungen Werner von Oberwesel, der 1287 in Bacharach angespült wurde, löste eines der ersten Pogrome im Mittelrheingebiet aus. (DLFnova)"
+  },
+  {
+   "wpId": 4128,
+   "link": "https://wrint.de/2017/11/15/wr750a-eine-stunde-history-100-jahre-oktoberrevolution/",
+   "date": "2017-11-15",
+   "title": "WR750a „Eine Stunde History“: 100 Jahre Oktoberrevolution",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Überzeugte Kommunisten und Sozialisten haben am 7. November das hundertjährige Jubiläum der Oktoberrevolution gefeiert: den Mega-Gesellschaftsumbau und –Systemwechsel des 20. Jahrhunderts. (DLFnova)"
+  },
+  {
+   "wpId": 4123,
+   "link": "https://wrint.de/2017/11/11/live-wein-im-november/",
+   "date": "2017-11-11",
+   "title": "Live-Wein im November",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Christoph und ich kabeln uns zusammen und trinken Weine von Florian Feth (Details und Bezugsquelle drüben im Fachblog). Und vermutlich werden wir dann auch darüber reden. Wer mittrinken will, findet uns  hier im Livestream Am Mittwoch, dem 22. November 2017 ab 20.30 Uhr. Dazu gibt es auch einen Chat (#klei­tung auf irc.freenode.net). Wer nicht weiß, […]"
+  },
+  {
+   "wpId": 4095,
+   "link": "https://wrint.de/2017/11/06/wr747a-eine-stunde-history-mit-dem-hammer-gegen-die-mauren/",
+   "date": "2017-11-06",
+   "title": "WR747a „Eine Stunde History“: Mit dem Hammer gegen die Mauren",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Die Schlacht von Tours und Poitiers hat das Zeug zur großen Story: Eine Armee aus Germanen-Stämmen stellt sich den Mauren entgegen. Angeführt vom Heerführer Karl Martell – genannt „Der Hammer“ (DLFnova)"
+  },
+  {
+   "wpId": 4083,
+   "link": "https://wrint.de/2017/10/30/wr744a-eine-stunde-history-seine-thesen-haben-die-welt-veraendert/",
+   "date": "2017-10-30",
+   "title": "WR744a „Eine Stunde History“: Seine Thesen haben die Welt verändert",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Es gibt nur wenige Ideen, die eine derart nachhaltige Wirkung entfaltet haben: Was als Reformversuch Luthers an der römischen Kirche begann, endete mit der Gründung einer eigenen christlichen Kirche. (DLFnova)"
+  },
+  {
+   "wpId": 4077,
+   "link": "https://wrint.de/2017/10/23/wr742a-eine-stunde-history-sieg-im-zeichen-des-christentums/",
+   "date": "2017-10-23",
+   "title": "WR742a „Eine Stunde History“: Sieg im Zeichen des Christentums",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Oktober 312: Die Truppen Konstantins und seines Widersachers Maxentius begegnen sich vor den Toren Roms. Konstantin gewinnt die entscheidende Schlacht – weil er einer Vision vertraut. (DLFnova)"
+  },
+  {
+   "wpId": 4054,
+   "link": "https://wrint.de/2017/10/10/live-wein-im-oktober/",
+   "date": "2017-10-10",
+   "title": "Live-Wein im Oktober",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Christoph und ich kabeln uns zusammen und trinken Weine aus Neuseeland (Details und Bezugsquelle drüben im Fachblog). Und vermutlich werden wir dann auch darüber reden. Wer mittrinken will, findet uns  hier im Livestream Am Mittwoch, dem 18. Oktober 2017 ab 20.30 Uhr. Dazu gibt es auch einen Chat (#klei­tung auf irc.freenode.net). Wer nicht weiß, was […]"
+  },
+  {
+   "wpId": 4045,
+   "link": "https://wrint.de/2017/09/27/wr735-born-a-bass/",
+   "date": "2017-09-27",
+   "title": "WR735 Born a Bass",
+   "cats": [
+    "Podcast",
+    "Podcast_Alles_Kurzfeed",
+    "Realitätsabgleich"
+   ],
+   "excerpt": "Darin: Holgi auf Tour durch Bayern – Toby wurde geblitzt – Politisch aktiv werden – Das Wetter Toby unterstützen? Hier entlang!"
+  },
+  {
+   "wpId": 4040,
+   "link": "https://wrint.de/2017/09/18/wr733a-eine-stunde-history-fuer-den-frieden/",
+   "date": "2017-09-18",
+   "title": "WR733a „Eine Stunde History“: Für den Frieden",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Am 1. Januar 1942 unterzeichneten 26 Staaten die Deklaration der Vereinten Nationen. Ihr Ziel: Ein dauerhaftes System internationaler Sicherheit. (DLFnova)"
+  },
+  {
+   "wpId": 4031,
+   "link": "https://wrint.de/2017/09/13/patreonsteady-vs-sepa/",
+   "date": "2017-09-13",
+   "title": "Patreon/Steady vs. SEPA",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Unter anderem lebe ich von der Produktion dieser Podcasts hier. Meine Podcastfrittenbude funktioniert so, dass ich meine Produktionen verschenke und die Hörerschaft dazu einlade, mir eine „Spende“ (juristisch ist das eine normale Einnahme) in die Kasse zu werfen, damit das Angebot am Leben bleibt. Neben SEPA oder Paypal gibt es zwei weitere mögliche Wege, das […]"
+  },
+  {
+   "wpId": 3999,
+   "link": "https://wrint.de/2017/08/28/wr725a-eine-stunde-history-katholiken-gegen-hugenotten/",
+   "date": "2017-08-28",
+   "title": "WR725a „Eine Stunde History“: Katholiken gegen Hugenotten",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Zwei Tage wütete der Mob in den Straßen von Paris und anderen französischen Städten. Katholiken machen Jagd auf protestantische Hugenotten: Am Ende sollen bis zu 6.000 Leichen in den Straßen der französischen Metropole gelegen haben. (DLFnova)"
+  },
+  {
+   "wpId": 3993,
+   "link": "https://wrint.de/2017/08/21/wr723a-eine-stunde-history-hass-und-gewalt-gegen-auslaender/",
+   "date": "2017-08-21",
+   "title": "WR723a „Eine Stunde History“: Hass und Gewalt gegen Ausländer",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Im August 1992 entluden sich im Rostocker Stadtteil Lichtenhagen drei Tage lang Wut und Hass eines rechtsextremen Mobs. Mit Molotowcocktails und Steinen traktierte der Mob die Zentrale Aufnahmestelle für Asylbewerber (ZASt) und ein Nachbargebäude, in dem ein Wohnheim für ehemalige vietnamesische Vertragsarbeiter im sogenannten Sonnenblumenhaus untergebracht war. Die Polizei agierte hilflos und konnte den […]"
+  },
+  {
+   "wpId": 3975,
+   "link": "https://wrint.de/2017/08/14/wr720a-eine-stunde-history-zwei-staaten-viele-konflikte/",
+   "date": "2017-08-14",
+   "title": "WR720a „Eine Stunde History“: Zwei Staaten – viele Konflikte",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "15. August 1947: Die Menschen sind im Freudentaumel, als Indien von der britischen Krone unabhängig wird. Doch die Staatengründung vor 70 Jahren ist auch die Geburtsstunde eines Konflikts, den wir heute noch spüren. (DLFnova)"
+  },
+  {
+   "wpId": 3968,
+   "link": "https://wrint.de/2017/08/07/wr718a-eine-stunde-history-polen-wird-zerstueckelt/",
+   "date": "2017-08-07",
+   "title": "WR718a „Eine Stunde History“: Polen wird zerstückelt",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "1772 verschwindet Polen von der Landkarte. Das Land wird aufgeteilt wie ein Kuchen – zwischen dem preußischen König, der russischen Zarin und der Herzogin von Österreich. (DLFnova)"
+  },
+  {
+   "wpId": 3957,
+   "link": "https://wrint.de/2017/07/31/wr717a-eine-stunde-history-ein-terrorakt-der-neue-massstaebe-setzte/",
+   "date": "2017-07-31",
+   "title": "WR717a „Eine Stunde History“: Ein Terrorakt, der neue Maßstäbe setzte",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Die Olympischen Spiele 1972 in München sollten ein großes Fest werden, gingen aber als desaströser Befreiungsversuch von israelischen Geiseln mit vielen Toten in die Geschichte ein. (DLFnova)"
+  },
+  {
+   "wpId": 3923,
+   "link": "https://wrint.de/2017/07/24/wr713a-eine-stunde-history-unvereinbarkeit-dreier-voelker-und-religionen/",
+   "date": "2017-07-24",
+   "title": "WR713a „Eine Stunde History“: Unvereinbarkeit dreier Völker und Religionen",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Am 20. Juli 1917 beschlossen Vertreter der Serben, Kroaten und Slowenen die Gründung eines gemeinsamen Königreichs. Auf Korfu, dem Exil der serbischen Regierung, die infolge des Ersten Weltkriegs geflohen war, wurde die Deklaration unterzeichnet. Am 1. Dezember 1918 proklamierte der serbische Kronprinz Alexander das neue Königreich, das aber unter keinem guten Stern stand. (DLFnova)"
+  },
+  {
+   "wpId": 3910,
+   "link": "https://wrint.de/2017/07/17/wr711a-eine-stunde-history-der-exodus-des-propheten/",
+   "date": "2017-07-17",
+   "title": "WR711a „Eine Stunde History“: Der Exodus des Propheten",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "622 ist das Jahr, in dem Mohammed seine Geburtsstadt Mekka verlassen musste. Gleichzeitig beginnt die muslimische Zeitrechnung. Mohammed hatte eine Schar von Anhängern um sich versammelt, die in der Anfangszeit aus unteren sozialen Schichten stammten. Vor allem seine Soziallehre ließ Mohammed bei vielen Mekkanern als Aufrührer und Revolutionär erscheinen. (DLFnova)"
+  },
+  {
+   "wpId": 3902,
+   "link": "https://wrint.de/2017/07/11/wr709a-eine-stunde-history-der-seeweg-nach-indien/",
+   "date": "2017-07-11",
+   "title": "WR709a „Eine stunde History“: Der Seeweg nach Indien",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "1497, fünf Jahre nach Christoph Kolumbus, machte sich Vasco da Gama auf die Reise. Mit seinem Flaggschiff, der Nau São Gabriel umschiffte er das Kap der guten Hoffnung und entdeckte den Seeweg nach Indien. (DLFnova)"
+  },
+  {
+   "wpId": 3899,
+   "link": "https://wrint.de/2017/07/11/wein-trinken-im-juli/",
+   "date": "2017-07-11",
+   "title": "Wein trinken im Juli",
+   "cats": [
+    "Ankündigungen",
+    "Wein"
+   ],
+   "excerpt": "Christoph und ich sitzen zusammen und trinken Weine von Wagner-Stempel. Das ganze passiert am Mittwoch, dem 26.7.2017 ab 20.30 Uhr und die Weine heißen 2016er Weißburgunder Gutswein, 2016er Siefersheimer Riesling vom Porphyr und 2016er Siefersheimer Silvaner. Ihr könnt mittrinken, denn wir streamen live. Details zu den Weinen und Bezugsquellen gibt’s bei Christoph. Den Livestream […]"
+  },
+  {
+   "wpId": 3895,
+   "link": "https://wrint.de/2017/07/06/der-lila-podcast-ueber-antisemitismus-im-feminismus/",
+   "date": "2017-07-06",
+   "title": "Der Lila-Podcast über Antisemitismus im Feminismus",
+   "cats": [
+    "Fremdsender",
+    "Fremdsendung",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed",
+    "Zum Thema"
+   ],
+   "excerpt": "Katrin Rönicke hat sich für den Lila Podcast des Themas Antisemitismus angenommen und hierbei besonderes Augenmerk auf den Feminismus gerichtet. Und weil es in meiner letzten Sendung ebenfalls um dieses Thema ging, halte ich es für sinnvoll, Katrins Sendung auch über den Wrint-Feed zu veröffentlichen. Solltet ihr beide Feeds abonniert haben, entschuldigt bitte die […]"
+  },
+  {
+   "wpId": 3867,
+   "link": "https://wrint.de/2017/06/17/odonien-2017/",
+   "date": "2017-06-17",
+   "title": "Odonien 2017",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Einmal ist Zufall, zweimal ist ein Trend, dreimal hat System und viermal ist legendär. Wenn ihr wollt, treffen wir uns auch diesen Sommer wieder in Odonien, und zwar am 17. Juli 2017 (so ab 15.00 Uhr oder so) Es gibt Kölsch vom Fass und Bratwurst und ich würde mich freuen, wenn ihr a) zahlreich kommt […]"
+  },
+  {
+   "wpId": 3863,
+   "link": "https://wrint.de/2017/06/12/wr703a-eine-stunde-history-sechstagekrieg/",
+   "date": "2017-06-12",
+   "title": "WR703a „Eine Stunde History“: Sechstagekrieg",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Ägypten und alle umliegenden Staaten hatten einen Krieg gegen Israel geplant. Dem kam Israel aber mit einem Präventionskrieg zuvor, der am 5. Juni 1967 begann und vor 50 Jahren, am 10. Juni 1967, endete.  (DLFnova)"
+  },
+  {
+   "wpId": 3865,
+   "link": "https://wrint.de/2017/06/11/wein-trinken-im-juni/",
+   "date": "2017-06-11",
+   "title": "Wein trinken im Juni",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Christoph und ich setzen uns zusammen am 19. Juni 2017 ab 20:30 Uhr, trinken drei Weine von Andi Weigand und reden darüber. 2016er »Der Wilde«, Scheurebe trocken 2016er »Der Wilde«, Silvaner trocken 2016er »Der Franke«, Iphöfer Kalb Silvaner trocken Details und Bezugsquellen gibt’s wie immer bei Christoph und ein Interview mit Andi habe ich im […]"
+  },
+  {
+   "wpId": 3857,
+   "link": "https://wrint.de/2017/06/05/wr702a-eine-stunde-history-tod-eines-studenten/",
+   "date": "2017-06-05",
+   "title": "WR702a „Eine Stunde History“: Tod eines Studenten",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Der 2. Juni 1967 war ein Tag, der die Geschichte der Bundesrepublik Deutschland nachhaltig verändert sollte. Bei einer Demonstration gegen den persischen Schah wurde der Student Benno Ohnesorg erschossen. (DLFnova)"
+  },
+  {
+   "wpId": 3848,
+   "link": "https://wrint.de/2017/05/29/wr699a-eine-stunde-history-einigkeit-und-recht-und-freiheit/",
+   "date": "2017-05-29",
+   "title": "WR699a „Eine Stunde History“: Einigkeit und Recht und Freiheit",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Beim Hambacher Fest im Mai 1832 kamen über 20.000 Deutsche zusammen, um ein eigenes Vaterland und den Rechtsstaat voranzutreiben. Die politischen Forderungen wirken bis heute. (DLFnova)"
+  },
+  {
+   "wpId": 3837,
+   "link": "https://wrint.de/2017/05/22/wr696a-eine-stunde-history-aufstand-der-sklaven/",
+   "date": "2017-05-22",
+   "title": "WR696a „Eine Stunde History“: Aufstand der Sklaven",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "73 vor Christus begann der Aufstand der Sklaven, der einige Monate andauerte und eine militärische Herausforderung für das Römische Reich war. Nach der Schlacht von Lukanien war der Aufstand 71 vor Christus beendet. Der römische Feldherr Marcus Licinius Crassus nahm anschließend fürchterliche Rache, in dem er 6000 Spartakus-Kämpfer entlang der Via Appia kreuzigen ließ. […]"
+  },
+  {
+   "wpId": 3825,
+   "link": "https://wrint.de/2017/05/15/wr695a-eine-stunde-history-das-vernichtungslager-auschwitz-birkenau/",
+   "date": "2017-05-15",
+   "title": "WR695a „Eine Stunde History“: Das Vernichtungslager Auschwitz-Birkenau",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "1942 begannen in Auschwitz-Birkenau die massenhaften Vergasungen mit Zyklon B. Der Plan, die europäischen Juden zu ermorden, war kurz zuvor bei der „Wannseekonferenz“ beschlossen worden. Am Berliner Wannsee wurde der Massenmord noch als „Endlösung“ umschrieben. (DLF nova)"
+  },
+  {
+   "wpId": 3822,
+   "link": "https://wrint.de/2017/05/10/loire-live/",
+   "date": "2017-05-10",
+   "title": "Loire live",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Der Christoph und ich trinken mal wieder im Livestream. Am Mittwoch, dem 17.5.2017 ab 20.30 Uhr gibt’s diesmal sogar vier Weine, und zwar: 2015er Muscadet de Sévre et Main, Domaine de la Pépière; 2015er Eau de Puie, Domaine du Closel, Savennières;  2014er Sancerre »Les Romains«, Domaine Fouassier und2014er Chinon »Les Grézeaux«, Bernard Baudry. Details zu den […]"
+  },
+  {
+   "wpId": 3814,
+   "link": "https://wrint.de/2017/05/03/wr691a-eine-stunde-history-volksheld-mit-schattenseiten/",
+   "date": "2017-05-03",
+   "title": "WR691a „Eine Stunde History“: Volksheld mit Schattenseiten",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Vor 250 Jahren wurde Andreas Hofer geboren. In seiner Südtiroler Heimat gilt er als Volksheld, weil er Anfang des 19. Jahrhunderts den Freiheitskampf der Tiroler gegen Napoleon und die bayrischen Landesherren anführte. (DLFnova)"
+  },
+  {
+   "wpId": 3802,
+   "link": "https://wrint.de/2017/04/25/wr689a-eine-stunde-history-anfang-und-ende-eines-unrechts/",
+   "date": "2017-04-25",
+   "title": "WR689a „Eine Stunde History“: Anfang und Ende eines Unrechts",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Kaiser Karl V. gilt als derjenige, der 1532 die Verfolgung von Lesben und Homosexuellen im deutschen Strafgesetz verankert hat. Seitdem ist der Paragraf 175 in unterschiedlichen Fassungen Teil des Strafrechts in Deutschland. Erst 1994 wurde er gestrichen. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3796,
+   "link": "https://wrint.de/2017/04/17/wr687a-eine-stunde-history-der-rebell-oliver-cromwell/",
+   "date": "2017-04-17",
+   "title": "WR687a „Eine Stunde History“: Der Rebell Oliver Cromwell",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Oliver Cromwell gehörte zu den wichtigsten Persönlichkeiten des Englischen Bürgerkrieges: Er brachte das Chaos, den Puritanismus, aber auch Siege gegen die Monarchisten. Und herrschte selbst in monarchischer Stellung. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3765,
+   "link": "https://wrint.de/2017/04/10/wr684a-eine-stunde-history-gruendung-der-unabhaengigen-sozialdemokraten/",
+   "date": "2017-04-10",
+   "title": "WR684a „Eine Stunde History“: Gründung der unabhängigen Sozialdemokraten",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Das „Volkshaus zum Mohren“ war am 6. April 1917 Ort einer Versammlung enttäuschter Sozialdemokraten. Sie lehnten die Kriegskredite ab, der die Mehrheit der SPD-Reichstagsfraktion zugestimmt hatte. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3752,
+   "link": "https://wrint.de/2017/04/03/wr682a-eine-stunde-history-juden-nicht-erwuenscht/",
+   "date": "2017-04-03",
+   "title": "WR682a „Eine Stunde History“: Juden nicht erwünscht",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Am 31. März 1492 unterzeichnet das spanische Königspaar Isabella I. und Ferdinand II. das Alhambra-Edikt. Es ist das erste antijüdische staatliche Dokument Europas. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3744,
+   "link": "https://wrint.de/2017/03/27/wr680a-eine-stunde-history-die-roemischen-vertraege-von-1951/",
+   "date": "2017-03-27",
+   "title": "WR680a „Eine Stunde History“: Die römischen Verträge von 1957",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Der Zweite Weltkrieg war gerade zwölf Jahre vorbei, da trafen sich die ehemaligen Kriegsgegner in Rom und gründeten die Europäische Wirtschaftsgemeinschaft – das war die Geburtsstunde der Europäischen Union. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3739,
+   "link": "https://wrint.de/2017/03/20/wr678a-eine-stunde-history-kampf-fuer-die-unabhaengigkeit/",
+   "date": "2017-03-20",
+   "title": "WR678a „Eine Stunde History“: Kampf für die Unabhängigkeit",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Am 19. März 1962 besiegeln die Verträge von Evian den Waffenstillstand zwischen Frankreich und der algerischen Befreiungsbewegung. Bei der kommenden Präsidentschaftswahl könnten die Franzosen, die in der Kolonialzeit in Algerien gelebt haben, das Zünglein an der Waage sein. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3718,
+   "link": "https://wrint.de/2017/03/13/wr674a-eine-stunde-history-der-weg-in-den-kalten-krieg/",
+   "date": "2017-03-13",
+   "title": "WR674a „Eine Stunde History“: Der Weg in den kalten Krieg",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Die Truman Doktrin: Vor 70 Jahren verkündete US-Präsident Harry S. Truman eine neue US-Außenpolitik. Zentraler Punkt darin war die Hilfe für die „freien Völker der Welt“. Es folgten der Marshallplan und das Aufrüsten im Kalten Krieg. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3711,
+   "link": "https://wrint.de/2017/03/08/wr673a-eine-stunde-history-tod-durch-agent-orange/",
+   "date": "2017-03-08",
+   "title": "WR673a „Eine Stunde History“: Tod durch Agent Orange",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Vor 50 Jahren versprühten die US-Amerikaner erstmals das Entlaubungsmittel Agent Orange über Vietnam. Was sie nicht wussten oder in Kauf nahmen: Das Entlaubungsmittel war hochgradig mit dem später in die Schlagzeilen gekommenen Seveso-Gift verunreinigt. Bis heute fügt das Gift zigtausenden Menschen Leid zu. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3699,
+   "link": "https://wrint.de/2017/02/27/wr670a-eine-stunde-history-am-anfang-war-gorleben/",
+   "date": "2017-02-27",
+   "title": "WR670a „Eine Stunde History“: Am Anfang war Gorleben",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Ende Februar 1977 verkündete Niedersachsens Ministerpräsident Ernst Albrecht, dass in Gorleben ein „Nukleares Entsorgungszentrum“ entstehen solle. Neben einer Wiederaufarbeitungsanlage sei auch ein atomares Endlager geplant. Die Menschen in der Umgebung waren empört, weil sie eine Zerstörung ihrer natürlichen Umgebung befürchteten. Vor allem die Bauern des Wendlands sahen sich durch das in Gorleben geplante Endlager […]"
+  },
+  {
+   "wpId": 3688,
+   "link": "https://wrint.de/2017/02/19/wr668-eine-stunde-history-zwei-gegen-einen/",
+   "date": "2017-02-19",
+   "title": "WR668 „Eine Stunde History“: Zwei gegen Einen",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Kaiser Ludwig der Fromme stirbt im Jahr 840. Seine Söhne, Karl und Ludwig, sind nicht zufrieden mit der Aufteilung des Kaiserreichs. Sie verbünden sich gegen ihren Bruder Lothar und leiten damit die Entstehung von Frankreich und Deutschland ein. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3683,
+   "link": "https://wrint.de/2017/02/14/achtung-terminaenderung-februarwein/",
+   "date": "2017-02-14",
+   "title": "Achtung: Terminänderung Februarwein",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Die nächste Sendung gibt’s live am Mittwoch, dem 1.3.2017 um 20.30 Uhr, also zwei Tage später als ursprünglich angekündigt. Details und Bezugsquellen gibt’s aber immer noch hier."
+  },
+  {
+   "wpId": 3679,
+   "link": "https://wrint.de/2017/02/13/wr665-eine-stunde-history-come-together/",
+   "date": "2017-02-13",
+   "title": "WR665 „Eine Stunde History“: Come together",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "1707, vor 310 Jahren, kamen Schottland und England mit dem „Act of Union“ zusammen. Heute sind die beiden dank Brexit nicht mehr unzertrennlich. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3675,
+   "link": "https://wrint.de/2017/02/06/wr663-eine-stunde-history-die-inszenierung-des-krieges/",
+   "date": "2017-02-06",
+   "title": "WR663 „Eine Stunde History“: Die Inszenierung des Krieges",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Psychologische Kriegsführung mit Bildern: Vor 100 Jahren wurde das „Bild- und Filmamt“ (Bufa) zu diesem Zweck gegründet. Das Amt gibt es nicht mehr – inszenierte Bilder aus Kriegs- oder Krisenregionen aber schon. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3649,
+   "link": "https://wrint.de/2017/01/30/wr658-eine-stunde-history-zoff-zwischen-kirche-und-staat/",
+   "date": "2017-01-30",
+   "title": "WR657 „Eine Stunde History“: Zoff zwischen Kirche und Staat",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Im Januar 1077 kam es vor den Toren der Burg Canossa in der Emiglia Romana zu einer denkwürdige Situation: Der deutsche König Heinrich IV. – barfuß und im Büßergewand – flehte um die Gnade des Papstes, der ihn mit dem Kirchenbann belegt hatte. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3643,
+   "link": "https://wrint.de/2017/01/23/live-wein-im-januar/",
+   "date": "2017-01-23",
+   "title": "Live-Wein im Januar",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Christoph und ich sitzen zusammen reden und trinken. Am Montag, den 30.01.2017 um 20.30 Uhr Es gibt Magnus Gutsriesling trocken 2015, Bergrettung Riesling trocken 2015 Und Kröver Letterlay Riesling Kabinett feinherb 2015. Details zu den Weinen und eine Bezugsquelle findet ihr wie immer im Fachblog. Ihr fin­det den Livestream zur Sen­dung wenn es soweit ist hier bei […]"
+  },
+  {
+   "wpId": 3640,
+   "link": "https://wrint.de/2017/01/23/wr655-eine-stunde-history-als-der-voelkermord-organisiert-wurde/",
+   "date": "2017-01-23",
+   "title": "WR655 „Eine Stunde History“: Als der Völkermord organisiert wurde",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Am 20. Januar 1942 trafen sich Delegierte verschiedener Ministerien des Deutschen Reichs, des Reichssicherheitshauptamtes und der SS in einer Villa am Berliner Wannsee, um Organisation und Ablauf der Vernichtung der europäischen Juden zu beschließen. Die Endfassung des Protokolls wurde von Adolf Eichmann verfasst, der auch an der Organisation der Konferenz beteiligt war. Das Protokoll […]"
+  },
+  {
+   "wpId": 3629,
+   "link": "https://wrint.de/2017/01/15/wr651-eine-stunde-history-40-jahre-emma/",
+   "date": "2017-01-15",
+   "title": "WR651 „Eine Stunde History“: 40 Jahre Emma",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Im Januar 1977 erschien die erste Ausgabe von EMMA. Sie war binnen weniger Tage vergriffen und musste nachgedruckt werden. EMMA packte Themen an, die vor 40 Jahren noch einem Tabubruch gleichkamen. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3621,
+   "link": "https://wrint.de/2017/01/08/wr648-eine-stunde-history-ueber-diese-insel-lief-alles/",
+   "date": "2017-01-08",
+   "title": "WR648 „Eine Stunde History“: Über diese Insel lief alles",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Vor 125 Jahren öffnete die Insel Ellis Island. Jede Person, die bis 1956 in die USA einwandern wollte, ist hier gelandet. Die Kriterien waren streng. Aber immerhin: Die USA haben Einwanderung geregelt zugelassen. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3611,
+   "link": "https://wrint.de/2017/01/02/wr645-eine-stunde-history-charta-77-ueberwindung-des-kommunismus/",
+   "date": "2017-01-02",
+   "title": "WR645 „Eine Stunde History“: Charta 77 – Überwindung des Kommunismus",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Nachdem die Bandmitglieder von „The Plastic People of the Universe“ während eines Konzerts verhaftet und die Fans verhört wurden, entstand eine internationale Protest- und Solidaritätsbewegung, aus der sich die Menschenrechtsinitiative Charta 77 herausbildete. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3587,
+   "link": "https://wrint.de/2016/12/18/wr638-eine-stunde-history-jahrhundertschlacht-des-ersten-weltkriegs/",
+   "date": "2016-12-18",
+   "title": "WR638 „Eine Stunde History“: Jahrhundertschlacht des ersten Weltkriegs",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Von Februar bis Dezember 1916 tobte die längste und grausamste Schlacht des Ersten Weltkriegs. Die französischen Truppen wollten Verdun unbedingt halten, um den Weg nach Paris und ins Landesinnere zu sichern. Sie machten Verdun zum nationalen Symbol, das Moral und Widerstandskraft gegen die deutschen Invasoren steigern sollte. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3556,
+   "link": "https://wrint.de/2016/12/05/wr631-eine-stunde-history-schwierige-beziehung/",
+   "date": "2016-12-05",
+   "title": "WR631 „Eine Stunde History“: Schwierige Beziehung",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Bei allen Problemen, die beide Staaten aktuell miteinander haben: Die Ukraine und Russland teilen eine gemeinsame Vergangenheit. Eine komplizierte Gemengelage, in der sich viele Ukrainer wiederfinden. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3545,
+   "link": "https://wrint.de/2016/11/27/wr628-eine-stunde-history-el-comandante-ist-tot/",
+   "date": "2016-11-27",
+   "title": "WR628 „Eine Stunde History“: El Comandante ist tot",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Fidel Castro ist am Freitagabend (25.11.) im Alter von 90 Jahren gestorben. In Eine Stunde History geht es um ihn und die Kubanische Revolution. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3542,
+   "link": "https://wrint.de/2016/11/26/livetrinken-nachholen-die-weihnachtssendung/",
+   "date": "2016-11-26",
+   "title": "Livetrinken nachholen & die Weihnachtssendung",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Abgesehen davon, dass wir die ausgefallene Sendung vom 23. November nachholen Am Mitt­wo­ch, dem 30. November ab 20.30 Uhr gibt es eine Woche danach schon die Ausgabe mit den Getränken zum Fest. Genau genommen gibt es Am Mitt­wo­ch, dem 7. Dezem­ber 2016 ab 20.30h live Casa Cos­te Pia­ne, Pro­sec­co di Valdob­bia­de­ne, Friz­zan­te Natu­ral­men­te, Reca­re­do, Cava Relats, Gran […]"
+  },
+  {
+   "wpId": 3532,
+   "link": "https://wrint.de/2016/11/21/wr624-eine-stunde-history-von-mauern-und-grenzen/",
+   "date": "2016-11-21",
+   "title": "WR624 „Eine Stunde History“: Von Mauern und Grenzen",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Der Limes schaffte Rechtsräume, die chinesische Mauer war ein Zeichen für die Expansion. Die Habsburger Militärgrenze erfüllte mit militärischen und medizinischen gleich mehrere Ziele. Über alte Grenzen – und was sie uns heute lehren. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3518,
+   "link": "https://wrint.de/2016/11/07/live-flaschen-im-november/",
+   "date": "2016-11-07",
+   "title": "Live-Flaschen im November",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Am Mitt­wo­ch, dem 23. November ab 20.30 Uhr sitzen Christoph und ich sitzen zusammen, trinken 2015er Baga Vin­ho Tin­to | Filips Pato | Bair­ra­da DOC 2015er Gra­nit mine­ral selec­tion Alvar­in­ho | Soal­hei­ro | Vin­ho Ver­de Monção e Mel­ga­ço 2013er Buça­co Bran­co Reser­va­do | Bus­sa­co Pala­ce Hotel und reden darüber. Details zu den Weinen und Bezugsquellen gibt’s auf Christophs Webseite. Ihr fin­det den Livestream zur […]"
+  },
+  {
+   "wpId": 3514,
+   "link": "https://wrint.de/2016/11/01/wr618-eine-stunde-history-als-europa-sein-neues-gesicht-bekam/",
+   "date": "2016-11-01",
+   "title": "WR618 „Eine Stunde History“: Als Europa sein neues Gesicht bekam",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Unter dem Begriff „Völkerwanderung“ verstehen wir die Wanderbewegung vor allem germanischer Gruppen in Mittel- und Südeuropa zwischen dem 4. und 6. Jahrhundert. Und obwohl sie häufig Forschungsgegenstand ist, ist bis heute noch nicht ganz sicher, welche die konkreten Auslöser für die Völkerwanderung sind. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3493,
+   "link": "https://wrint.de/2016/10/24/wr613-eine-stunde-history-revolte-gegen-die-sowjetunion/",
+   "date": "2016-10-24",
+   "title": "WR613 „Eine Stunde HIstory“: Revolte gegen die Sowjetunion",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Am 23. Oktober 1956 begann mit einer friedlichen Studentendemonstration in Budapest der Volksaufstand der Ungarn gegen die Herrschaft der Sowjetunion. Gefeierter Held war für wenige Tage Ministerpräsident Imre Nagy. Er verkündete den Austritt aus dem östlichen Militärbündnis – dem Warschauer Pakt – und die Bildung einer Mehrparteienregierung. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3486,
+   "link": "https://wrint.de/2016/10/15/zu-doof-zum-zaehlen/",
+   "date": "2016-10-15",
+   "title": "Zu doof zum Zählen…",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Zwischenzeitlich habe ich zwar WR606 repariert, darüber aber verpeilt, Folgennummer 608 zu vergeben. Und weil man nie Absicht unterstellen soll, wo Doofheit als Erklärung ausreicht, habt ihr ja sowieso schon eine Erklärung dafür. Wobei sowas ja auch prima zur Legendenbildung taugt…"
+  },
+  {
+   "wpId": 3480,
+   "link": "https://wrint.de/2016/10/10/wr607-eine-stunde-history-der-mord-an-anna-politkowskaja/",
+   "date": "2016-10-10",
+   "title": "WR607 „Eine Stunde History“: Der Mord an Anna Politkowskaja",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Vor zehn Jahren wurde die Journalistin Anna Politkowskaja ermordet. Wer dazu den Auftrag gab, ist bis heute unklar. Westliche Medien spekulieren, dass Wladimir Putin für die Tat verantwortlich sein könnte. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3472,
+   "link": "https://wrint.de/2016/10/05/wein-im-oktober/",
+   "date": "2016-10-05",
+   "title": "Wein im Oktober",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Am Don­ner­tag, den 13.10. trin­ken Christoph und ich ab 20.30h live: 2013er Fos­sil branco | Vale da Capucha | VR Lis­boa 2013er Gou­veio branco | Vale da Capucha | VR Lis­boa 2012er Tinto | Vale da Capucha | VR Lis­boa Die Weine dür­fen ruhig ab einer Stunde vor der Sen­dung Luft zie­hen. Also gerne vor­her öff­nen, sagt Christoph. Mehr Details und Bezugsquellen gibt’s wie immer bei […]"
+  },
+  {
+   "wpId": 3464,
+   "link": "https://wrint.de/2016/10/03/wr604-eine-stunde-history/",
+   "date": "2016-10-03",
+   "title": "WR604 „Eine Stunde History“: Die Enzyklopädie des Wissens",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Ganze 35 Bände umfasst die Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers – auf Deutsch: Enzyklopädie oder ein durchdachtes Wörterbuch der Wissenschaften, Künste und Handwerke. Der erste Band erschien 1751 und 1780 wurde die Reihe mit dem letzten Band abgeschlossen. Neben den beiden Herausgebern Denis Diderot und Jean le Rond d’Alembert haben […]"
+  },
+  {
+   "wpId": 3449,
+   "link": "https://wrint.de/2016/09/20/wr598-eine-stunde-history-wir-haben-unsere-eigenen-traeume/",
+   "date": "2016-09-20",
+   "title": "WR598 „Eine Stunde History“: Wir haben unsere eigenen Träume",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Ein flammender Appell für Europa – die hört man in Großbritannien im Moment seltener. 1946, kurz nach dem Zweiten Weltkrieg, hielt Winston Churchill vor Züricher Studenten seine berühmte Rede, in denen er sich für die Vereinigten Staaten von Europa stark machte. (Dradio Wissen)"
+  },
+  {
+   "wpId": 3435,
+   "link": "https://wrint.de/2016/09/13/wr594-eine-stunde-history-amerikas-trauma/",
+   "date": "2016-09-13",
+   "title": "WR594 „Eine Stunde History“: Amerikas Trauma",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Vor 15 Jahren trafen zwei Flugzeuge die Türme des World Trade Centers und töteten tausende Menschen. Die USA reagierten darauf mit Krieg und Folter. Für manche hat es die Terroranschläge in Wirklichkeit so nie gegeben. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3428,
+   "link": "https://wrint.de/2016/09/07/livetrinken-im-september/",
+   "date": "2016-09-07",
+   "title": "Livetrinken im September",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Christoph und ich trinken live am Mittwoch, den 14. September 2016 ab 20.30h Es gibt: 2015er A Table! | Domaine Clos des Mour­res | Rhône 2015er Trou­ble fait | Domaine Clot de Ori­gine | Rous­sil­lon 2014er Pierre de Sysi­phe blanc | Domaine Bor­ries-Jef­fe­ries | Langue­doc Details zu den Weinen und Bezugsquellen gibt es bei Christoph […]"
+  },
+  {
+   "wpId": 3426,
+   "link": "https://wrint.de/2016/09/07/wr592-eine-stunde-history-der-zwei-plus-vier-vertrag/",
+   "date": "2016-09-07",
+   "title": "WR592 „Eine Stunde History“: Der Zwei-plus-Vier-Vertrag",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Ohne Zustimmung der alliierten Siegermächte wäre eine Vereinigung der beiden deutschen Staaten nach dem Mauerfall nicht möglich gewesen. Doch die Alliierten wollten mehr als einen Friedensvertrag mit dem wiedervereinigten Deutschland, sie wollten eine neue Friedensordnung in Europa etablieren. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3404,
+   "link": "https://wrint.de/2016/08/29/wr589-eine-stunde-history-das-deutschlandlied/",
+   "date": "2016-08-29",
+   "title": "WR589 „Eine Stunde History“: Das Deutschlandlied",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "1841 schrieb August Heinrich Hoffmann von Fallersleben die bis heute umstrittene Zeile „Deutschland, Deutschland über alles“. Mit diesem Lied auf den Lippen sind deutsche Soldaten der beiden Weltkriege in die Schlacht gezogen und haben millionenfaches Unheil angerichtet. Vielleicht glaubten manche von ihnen, im Sinne der Zeile zu handeln und Deutschland eine Machtposition zu erkämpfen, […]"
+  },
+  {
+   "wpId": 3394,
+   "link": "https://wrint.de/2016/08/23/wr585-eine-stunde-history-kampf-um-die-religionsgrenze/",
+   "date": "2016-08-23",
+   "title": "WR585 „Eine Stunde History“: Kampf um die Religionsgrenze",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Wo fängt die islamische Welt an? Wo hört die christliche auf? Ein wichtiger Schauplatz dieser Auseinandersetzung wird 1071 die Schlacht von Mantzikert. Der blutige Kampf steckt die Einflussgebiete der Religionen ab. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3386,
+   "link": "https://wrint.de/2016/08/15/wr581-eine-stunde-history-ein-gespaltenes-land/",
+   "date": "2016-08-15",
+   "title": "WR581 „Eine Stunde History“: Ein gespaltenes Land",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Der gescheiterte Militärputsch vom 15. Juli hat gezeigt, wie tief gespalten das Land am Bosporus ist. Seit der Staatsgründung im Oktober 1923 durch Kemal Atatürk ist die Türkei hin- und hergerissen. Wie sich die türkische Republik von ihren Anfängen bis heute entwickelt hat, schauen wir uns in Eine Stunde History an. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3375,
+   "link": "https://wrint.de/2016/08/08/wr579-eine-stunde-history-von-tugenden-und-traditionen/",
+   "date": "2016-08-08",
+   "title": "WR579 „Eine Stunde History“: Von Tugenden und Traditionen",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Preußen steht nicht nur für Gehorsam und die preußischen Tugenden. Preußen steht auch für Toleranz und Religionsfreiheit. Hier durften Fremde ihre Sprache, Religion und ihre Lebensauffassungen behalten, solange sie dem Gemeinwohl dienten. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3366,
+   "link": "https://wrint.de/2016/08/01/wr576-eine-stunde-history-maos-kulturrevolution/",
+   "date": "2016-08-01",
+   "title": "WR576 „Eine Stunde History“: Maos Kulturrevolution",
+   "cats": [
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Mao Zedong war in China schon 17 Jahre an der Macht als er 1966 die große Kulturrevolution startete. Sein Ziel: Das Land auf Linie bringen. Dafür mobilisierte er vor allem junge Chinesen. Viele waren ihrem Führer so verfallen, dass sie nicht davor zurückschreckten Gewalt anzuwenden. Andere denunzierten ihre Eltern. (DRadio Wissen)"
+  },
+  {
+   "wpId": 3363,
+   "link": "https://wrint.de/2016/07/26/wr574-eine-stunde-history-hitlers-vaeter/",
+   "date": "2016-07-26",
+   "title": "WR574 „Eine Stunde History“: Hitlers Väter",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "„Hitlers kranke Ideologie kam nicht über Nacht – 1891 wurde der Alldeutsche Verband gegründet. Seine Forderungen: Europa unter deutscher Hegemonie, Juden aus dem Land treiben, Osteuropa unterwerfen.“ (DRadio Wissen)"
+  },
+  {
+   "wpId": 3346,
+   "link": "https://wrint.de/2016/07/19/wr570-eine-stunde-history-1816-das-jahr-ohne-sommer/",
+   "date": "2016-07-19",
+   "title": "WR570 „Eine Stunde History“: 1816 Das Jahr ohne Sommer",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "„Es ist ein gigantischer Ausbruch, als der indonesische Vulkan Tambora 1815 Asche spuckt. Der Himmel verdunkelt sich, es wird kühler auf der Erde. Auch in Europa fällt 1816 die Ernte aus, Hunger und Elend treffen alle. Und heute? Was würde solch ein Vulkanausbruch für uns bedeuten?“ (DRadio Wissen)"
+  },
+  {
+   "wpId": 3339,
+   "link": "https://wrint.de/2016/07/12/wr568-eine-stunde-history-das-ende-des-heiligen-roemischen-reiches-rheinbund/",
+   "date": "2016-07-12",
+   "title": "WR568 „Eine Stunde History“: Das Ende des Heiligen Römischen Reiches (Rheinbund)",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "„1806 gründeten die deutschen Staaten den Rheinbund. Und verloren einen Teil ihrer Eigenständigkeit. Dafür gewannen sie in der „Franzosenzeit“ etwas ganz anderes dazu: den Code Civil. Und ohne den wäre das Bürgerliche Gesetzbuch, das wir heute kennen, nicht denkbar.“ (DRadio Wissen)"
+  },
+  {
+   "wpId": 3337,
+   "link": "https://wrint.de/2016/07/09/odonien-2016/",
+   "date": "2016-07-09",
+   "title": "Odonien 2016",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Lass mal wieder treffen! Am 18. Juli 2016 ab 15:30 in Köln im Odonien. Es wird Kölsch und Bratwrst geben, aber wie in den letzten Jahren auch schon, wäre es schön, ihr würdet nicht nur euch, sondern auch was zu essen und zu trinken mitbringen. Wie immer gilt: Wenn jeder 10% mehr mitbringt, als sie […]"
+  },
+  {
+   "wpId": 3323,
+   "link": "https://wrint.de/2016/07/05/live-flaschen-im-juli/",
+   "date": "2016-07-05",
+   "title": "Live-Flaschen im Juli",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Christoph und ich trinken live am Wir trinken am Mittwoch, den 13.07. ab 20.30h Es gibt: – Domaine Roche-Audran, Côtes du Rhône blanc 2014 – Domaine Roche-Audran, Rosé “Les Den­telles du Cygne” 2015 – Domaine Roche-Audran, Côtes du Rhône Vil­lages Visan Rouge 2014 Details zu den Weinen und Bezugsquellen – auch für die Augustsendung – gibt es bei Christoph […]"
+  },
+  {
+   "wpId": 3320,
+   "link": "https://wrint.de/2016/07/04/wr563-eine-stunde-history-die-amerikanische-unabhaengigkeitserklaerung/",
+   "date": "2016-07-04",
+   "title": "WR563 „Eine Stunde History“: Die amerikanische Unabhängigkeitserklärung",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "„Wir sind dann mal raus – die Unabhängigkeitserklärung der USA vom 4. Juli 1776 war viel mehr als ein Stück Papier: Sie war Abrechnung mit den Vergehen der britischen Krone und Deklaration von Werten des menschlichen Zusammenlebens. Und die wirkten weit über die Vereinigten Staaten hinaus.“ (DRadio Wissen)"
+  },
+  {
+   "wpId": 3317,
+   "link": "https://wrint.de/2016/06/28/wr561-eine-stunde-history-lange-schatten-deutscher-kolonialherrschaft/",
+   "date": "2016-06-28",
+   "title": "WR561 „Eine Stunde History“: Lange Schatten deutscher Kolonialherrschaft",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "„Deutsch-Ostafrika wurde 1891 offiziell zur Reichskolonie erklärt. Die Bevölkerung leistete Widerstand, der im Maji-Maji-Aufstand gipfelte: 75.000 Tote und 250.000 bis 300.000 Vertriebene. Europas Reichtum ist zu einem großen Teil zu Lasten des afrikanischen Kontinents entstanden.“ (DRadio Wissen)"
+  },
+  {
+   "wpId": 3307,
+   "link": "https://wrint.de/2016/06/21/wr557-eine-stunde-history-unternehmen-barbarossa/",
+   "date": "2016-06-21",
+   "title": "WR557 „Eine Stunde History“: Unternehmen Barbarossa",
+   "cats": [
+    "Fremdsender",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "„Am 22. Juni 1941 überfällt Deutschland die Sowjetunion. Das Unternehmen „Barbarossa“ startet in den frühen Morgenstunden. Rund fünf Millionen Soldaten aus Deutschland und den verbündeten Staaten greifen mit etwa 4000 Panzern und 13.000 Geschützen an. Dennoch: Dieser Krieg ist nicht zu gewinnen. Das ist spätestens im Dezember klar. Dann mischen auch die USA aufseiten […]"
+  },
+  {
+   "wpId": 3299,
+   "link": "https://wrint.de/2016/06/14/wr553-eine-stunde-history-der-aufstand-von-soweto/",
+   "date": "2016-06-14",
+   "title": "WR553 „Eine Stunde History“: Der Aufstand von Soweto",
+   "cats": [
+    "Fremdsendung",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "„20.000 Schüler begannen in den frühen Morgenstunden des 16. Juni 1976 den Aufstand gegen das rassistische Apartheidsregime Südafrikas. Die Polizei schlug auf die Demonstranten ein, aber in den folgenden Tagen breiteten sich die Proteste über das ganze Land aus. Sie dauerten zwei Jahre, kosteten etwa 600 Menschen das Leben und knapp 4000 die Gesundheit. […]"
+  },
+  {
+   "wpId": 3283,
+   "link": "https://wrint.de/2016/06/06/wr548-eine-stunde-history-alkuin/",
+   "date": "2016-06-06",
+   "title": "WR548 „Eine Stunde History“: Alkuin",
+   "cats": [
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "„Alkuin war der bedeutendste Gelehrte des 8. Jahrhunderts. Am Hof von Karl dem Großen, legte er Bibliotheken mit den Schriften der griechischen und römischen Antike an – eine erste Form von Wikipedia. Mit der „karolingischen Minuskel“ führte er eine Schrift ein, die wir noch immer benutzen.“ (DRadio Wissen)"
+  },
+  {
+   "wpId": 3267,
+   "link": "https://wrint.de/2016/05/22/wr542-eine-stunde-history-fluechtlinge-aus-vietnam/",
+   "date": "2016-05-22",
+   "title": "WR542 Eine Stunde History: Flüchtlinge aus Vietnam",
+   "cats": [
+    "Gastsendung",
+    "Geschichtsunterricht"
+   ],
+   "excerpt": "„In den 80er Jahren kamen Menschen aus Südvietnam nach Deutschland. Die Boat People flohen vor den Massakern der Nordvietnamesen. Heute kommen Menschen aus Syrien, Afghanistan und Nordafrika zu uns. Was wir aus der Geschichte lernen können, hört ihr in Eine Stunde History.“"
+  },
+  {
+   "wpId": 3261,
+   "link": "https://wrint.de/2016/05/18/wr539-eine-stunde-history-der-grundstein-der-nahost-konflikte/",
+   "date": "2016-05-18",
+   "title": "WR539 Eine Stunde History: Der Grundstein der Nahost-Konflikte",
+   "cats": [
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "„Die Kriege in Nahost sind verdammt weit weg. So scheint es jedenfalls. Dabei haben auch wir Europäer unsere Finger mit im Spiel. Schon vor einhundert Jahren haben ein Engländer und ein Franzose beschlossen, wie der Nahe Osten aussehen soll – und haben möglicherweise auch den IS-Terroristen den Weg geebnet.“ (Sendungsmitschnitt von DRadio Wissen)"
+  },
+  {
+   "wpId": 3258,
+   "link": "https://wrint.de/2016/05/13/wr538-das-sykes-picot-abkommen/",
+   "date": "2016-05-13",
+   "title": "WR538 Das Sykes-Picot-Abkommen",
+   "cats": [
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Vor einem Jahrhundert haben ein Engländer (Sykes) und ein Franzose (Picot) beschlossen, wie der Nahe Osten aussehen soll – und damit den Nahost-Konflikten von heute den Boden bereitet. (An der Klangqualität arbeiten wir noch. Ich bitte um Geduld)"
+  },
+  {
+   "wpId": 3256,
+   "link": "https://wrint.de/2016/05/13/neu-geschichtsunterricht/",
+   "date": "2016-05-13",
+   "title": "Neu: Geschichtsunterricht",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Der Testballon neulich ist erfolgreich gestartet. Darum gibt es jetzt einen neuen Kanal auf Wrint: Den Geschichtsunterricht. Im Wesentlichen werde ich hier Gespräche mit dem Historiker Matthias von Hellfeld veröffentlichen, der eine wöchentliche Geschichtssendung auf DRadio Wissen verantwortet und so freundlich ist, mir von seinen Recherchen zu erzählen. Die Themen hangeln sich an den […]"
+  },
+  {
+   "wpId": 3253,
+   "link": "https://wrint.de/2016/05/13/eine-stunde-history-von-nuernberg-nach-den-haag/",
+   "date": "2016-05-13",
+   "title": "Eine Stunde History: Von Nürnberg nach Den Haag",
+   "cats": [
+    "Gastsendung",
+    "Geschichtsunterricht",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Passend zum Wrint-Geschichtsunterricht: die DRadio-Wissen-Sendung vom 6. Mai 2016: Vor 70 Jahren fallen in Nürnberg die Urteile gegen 24 der wichtigsten NS-Kriegsverbrecher. 2002, 56 Jahre später, nimmt in Den Haag der Internationale Strafgerichtshof seine Arbeit auf – als Folge der Nürnberger Prozesse."
+  },
+  {
+   "wpId": 3220,
+   "link": "https://wrint.de/2016/04/13/flaschen-live-trinken-anfang-mai/",
+   "date": "2016-04-13",
+   "title": "Flaschen: Live Trinken Anfang Mai",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Aufgemerkt: Christoph und ich setzen uns mal wieder zusammen, um Wein zu trinken und darüber zu reden. Es gibt Handwerk Blanc de Noir 2015, also Weißwein vom Spätburgunder, Handwerk Spätburgunder 2014 und Ahrweiler Spätburgunder 2014. Die Weine kommen von Julia Betram. Details und Bezugsquelle wie immer bei Originalverkorkt. Live auf xenim am Mittwoch, den 04.05. ab 20.30h"
+  },
+  {
+   "wpId": 3210,
+   "link": "https://wrint.de/2016/04/01/patreon-verkackt/",
+   "date": "2016-04-01",
+   "title": "Patreon verkackt",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich weiß nicht, was ich falsch gemacht habe und ich weiß auch nicht, wie ich es rückgängig machen kann, aber es hat dazu geführt, dass Patreon für April zweimal bei euch Patronen abgebucht hat. Ich bite um Verzeihung und hoffe, ihr bleibt mir gewogen (und könnt mir vielleicht sogar sagen, was da so gelaufen sein […]"
+  },
+  {
+   "wpId": 3157,
+   "link": "https://wrint.de/2016/02/02/livetrinken-im-februar/",
+   "date": "2016-02-02",
+   "title": "Livetrinken im Februar",
+   "cats": [
+    "Allgemein",
+    "Ankündigungen",
+    "Wein"
+   ],
+   "excerpt": "Christoph und ich setzen uns wieder zusammen und trinken Wein. Und zwar am 10. Februar 2016 um 20:30 Uhr Den Livestream gibt es, wenn es soweit ist, auf Xenim. Dort wird es dann auch eine Möglichkeit geben, sich per Chat zu beitiligen (wer weiß, was IRC ist, findet uns in #kleitung auf freenode). Es gibt Rieslinge von […]"
+  },
+  {
+   "wpId": 3131,
+   "link": "https://wrint.de/2016/01/12/ich-habe-ein-neues-spendenkonto/",
+   "date": "2016-01-12",
+   "title": "Ich habe ein neues Spendenkonto",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich habe ein neues Spendenkonto einrichten müssen, denn die Bank ist der Meinung, dass Eure Trinkgeldabwürfe ein Geschäftskonto erfordern (bisher war es ein privates). Die alte Kontonummer konnte ich leider nicht behalten. Bitte notiert die neue IBAN: DE93700222000020107154 (FDDODEMMXXX) und bitte entschuldigt die Störung."
+  },
+  {
+   "wpId": 3133,
+   "link": "https://wrint.de/2016/01/12/wein-flaschen-live-im-januar/",
+   "date": "2016-01-12",
+   "title": "Wein-Flaschen live im Januar",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Christoph und ich trinken vom Weingut Bäder: 2013er la méthode rurale brut nature, Deutscher Riesling Sekt in historischer Herstellungsform – 2014er Weißburgunder – 2012er Frühburgunder. Und zwar am Mittwoch, den 20.01.2016 ab 20.30h Den Livestream gibt es, wenn es soweit ist, auf Xenim. Dort wird es dann auch eine Möglichkeit geben, sich per Chat zu beitiligen (wer weiß, was IRC ist, findet […]"
+  },
+  {
+   "wpId": 3113,
+   "link": "https://wrint.de/2015/12/24/treue-hoerer/",
+   "date": "2015-12-24",
+   "title": "Treue Hörer",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Immer, wenn ich „ich bin ein treuer Hörer“ lese, zucke ich zusammen, weil das die Standardbegründung jener Deppen ist, die nicht nur doof genug sind, nutzlose Facebook-Kommentare auf den Seiten von Massenmedien zu hinterlassen, sondern darin auch noch verlangen, dass ausschließlich ihr Privatgeschmack zu befriedigen sei. Vermutlich ist das sowas ähnliches wie eine implizite Drohung, […]"
+  },
+  {
+   "wpId": 3093,
+   "link": "https://wrint.de/2015/12/03/der-letzte-suff-des-jahres/",
+   "date": "2015-12-03",
+   "title": "Der letzte Suff des Jahres",
+   "cats": [
+    "Ankündigungen",
+    "Wein"
+   ],
+   "excerpt": "Christoph und ich werden auch dieses Jahr wieder eine Sendung mit Weinen zu Weihnachten aufnehmen und ihr könnt wieder live dabei sein. Wir werden trinken: Domaine Pignier, Crémant de Jura Brut – 2013er Matassa Cuvée Marguerite – 2014er Puiggros Exedra Amphora – 2010er Bürgermeister Carl Koch Oppenheimer Kreuz Riesling Auslese, 0,375l Und zwar am 16. […]"
+  },
+  {
+   "wpId": 3082,
+   "link": "https://wrint.de/2015/11/23/wr490-sueppchen-kochen/",
+   "date": "2015-11-23",
+   "title": "WR490 Süppchen kochen",
+   "cats": [
+    "Kombüse",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Der Winter steht vor der Tür. Da kann eine warme Suppe nicht schaden. Also reden Sven und ich über Suppen und so. Im Einzelnen geht es – unter anderem – um Brokkoli, Flüssigkeit, Gewürze, Kartoffeln, den besten Pürierstab aller Zeiten*, Eintopf, Suppe, Brühe, Bindung, Zucker und Salz, Nudeln, Kraftbrühe, Fleischextrakt, Eierstich, Gelatine und den […]"
+  },
+  {
+   "wpId": 3080,
+   "link": "https://wrint.de/2015/11/23/weinflaschen-live-am-25-11-2015/",
+   "date": "2015-11-23",
+   "title": "Weinflaschen Live am 25.11.2015",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Christoph und ich trinken mal wieder öffentlich. Und zwar am Mittwoch, dem 25. November 2015 ab 20.30h Es gibt 2014er Madeleine, Frühburgunder trocken,  2014er Grauburgunder Spätlese trocken,  2014er Riesling Kabinett trocken Kallstadter Saumagen und  2014er Riesling Spätlese trocken Haute Futaie. Alle Weine sind von Max Petri und Details dazu und Bestellmöglichkeiten gibt’s bei Christoph im Blog, […]"
+  },
+  {
+   "wpId": 3060,
+   "link": "https://wrint.de/2015/10/21/wein-trinken-im-november/",
+   "date": "2015-10-21",
+   "title": "Wein trinken im November",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Christoph und ich setzen uns zusamen und trinken und reden. Live am Mittwoch, den 25. November 2015 ab 20.30h Es gibt 2014er Madeleine, Frühburgunder trocken, 2014er Grauburgunder Spätlese trocken, 2014er Riesling Kabinett trocken Kallstadter Saumagen und  2014er Riesling Spätlese trocken Haute Futaie. Alle Weine sind von Max Petri. Details und Bezugsquellen bei Christoph im Blog, […]"
+  },
+  {
+   "wpId": 3015,
+   "link": "https://wrint.de/2015/09/22/frage-podlove-und-der-sammelfeed/",
+   "date": "2015-09-22",
+   "title": "Frage: Podlove und der Sammelfeed",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich bin versucht, Wrint auf Podlove umzustellen, bin aber noch nicht sicher, ob ich bereit bin, für die geringen Vorteile, die mir das in der Produktion bringen würde, die Nachteile in Kauf zu nehmen, die es für die Hörerschaft mit sich brächte. Eigentlich ist es sogar nur ein Nachteil: Sollte ich in Zukunft tatsächlich Podlove […]"
+  },
+  {
+   "wpId": 3011,
+   "link": "https://wrint.de/2015/09/18/live-trinken-im-september/",
+   "date": "2015-09-18",
+   "title": "Live trinken im September",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Christoph und ich trinken 2014er Schiefer Riesling trocken, Mittelrhein – 2014er Hönninger am Münchberg Riesling S feinherb – 2012erSchneider’s Crémant Brut (alles von Sebastian Schneider*) und reden drüber (und über anderes). Und zwar am Mittwoch, dem 23.9.2015 ab 20.30 Uhr *Details und Bezugsquellen bei Christoph im Blog Ihr findet den Livestream zur Sendung wenn es […]"
+  },
+  {
+   "wpId": 2988,
+   "link": "https://wrint.de/2015/08/24/wr468-kleine-kochschule-xii-salat-und-so/",
+   "date": "2015-08-24",
+   "title": "WR468 Kleine Kochschule XII: Salat und so",
+   "cats": [
+    "Kochschule",
+    "Kombüse",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Sven und ich reden dieses Mal über Salat, sonstiges Grünzeug sowie dies & das. Ohne Sven ginge es nicht. Er freut sich über Zuwendungen. (Ich schaffe es leider nicht, Shownotes zu schreiben, habe aber auch keine Lust, die Sendung noch länger unveröffentlicht rumliegen zu lassen. Vielleicht mag ja irgendwer von euch ein paar Notizen nachliefern?)"
+  },
+  {
+   "wpId": 2956,
+   "link": "https://wrint.de/2015/07/23/trinkeremos-o/",
+   "date": "2015-07-23",
+   "title": "TERMINVERSCHIEBUNG (Trinkeremos \\o/)",
+   "cats": [
+    "Ankündigungen",
+    "Wein"
+   ],
+   "excerpt": "Die nächsten Live-Weinflaschen werden getrunken am Freitag, dem 31. Juli 2015 ab 20.30 Uhr Donnerstag, dem 30. Juli 2015 ab 20.30 Uhr Ich bitte um Entschuldigung. Es wird ein Rosé-Doublefeature. Den Stream gibt’s zum Sendezeitpunkt auf Xenim und die Weinliste mit Bezugsquelle bei Christoph."
+  },
+  {
+   "wpId": 2928,
+   "link": "https://wrint.de/2015/07/03/odonien-2015/",
+   "date": "2015-07-03",
+   "title": "Odonien 2015",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Letztes Jahr hatte ich viel Spaß in Odonien. Da dachte ich, wir könnten uns doch wieder dort treffen. Darum werde ich mich am 20. Juli um 15.00 Uhr in Odonien einfinden, um mit euch einen zu zwitschern. Wir werden einen Grill haben und ich werde auch das eine oder andere Pittermännchen spendieren, ansonsten aber nur […]"
+  },
+  {
+   "wpId": 2888,
+   "link": "https://wrint.de/2015/06/01/frau-diener-verreist-nach-marokko/",
+   "date": "2015-06-01",
+   "title": "WR442 Frau Diener verreist nach Marokko",
+   "cats": [
+    "Frau Diener",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed",
+    "Zum Thema"
+   ],
+   "excerpt": "Andrea Diener reist, schreibt über ihre Reisen in der FAZ und ist so nett, mir von ihren Reisen zu erzählen. Diesmal war sie in Marokko und hat neben Bildern sogar einen Film mitgebracht. Sie erzählte außerdem von Ouarzazate,  der Filmkulissenstadt und Weltkulturerbe Ait Ben Haddou, Marokko als Filmland, vom König, den Beat-Poeten in Marokko, den Berbern, den Draa-Fluss, die Geschlossene Grenze zwischen Marokko […]"
+  },
+  {
+   "wpId": 2878,
+   "link": "https://wrint.de/2015/05/22/wr438-soylent-frank/",
+   "date": "2015-05-22",
+   "title": "WR438 Soylent Frank",
+   "cats": [
+    "Kombüse",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Achtung: In der ersten Version der Sendung ist beim Mischen etwas schiefgelaufen, so dass das Intro mittendrin nochmal auftaucht. Das ist mittlerweile (23.5.) behoben, so daß ihr vielleicht neu laden wollt. Neulich habe ich mit Frank Lachmann Zimtschnecken gegessen – aber eigentlich ernährt er sich hauptsächlich von Shakes, die ihm alle Energie und Nährstoffe […]"
+  },
+  {
+   "wpId": 2808,
+   "link": "https://wrint.de/2015/04/07/wein-flaschen-live-im-april-und-mai/",
+   "date": "2015-04-07",
+   "title": "Wein-Flaschen live im April und Mai",
+   "cats": [
+    "Ankündigungen",
+    "Wein"
+   ],
+   "excerpt": "Christoph und ich werden trinken am 22. April 2015 um 20.30 Uhr und am 20. Mai 2015 um 20.30 Uhr. Im April gibt es Federstahl Sommercuvée 2014, Damaszenerstahl Scheurebe 2014 und Edelstahl Silvaner Best of 2013 von Christian Stahl, mit dem ich letztes Jahr schon mal kurz und Christoph dieses Jahr etwas länger geredet […]"
+  },
+  {
+   "wpId": 2763,
+   "link": "https://wrint.de/2015/03/17/hoererinnentreffen-in-hamburg-am-22-3-2015-gefaellig/",
+   "date": "2015-03-17",
+   "title": "Hörerinnentreffen in Hamburg am 22.3.2015 gefällig?",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Ich werde am kommenden Sonntag, dem 22. März, in Hamburg sein und habe mir gedacht, dass es vielleicht ganz lustig sein könnte, wenn wir uns – trotz der kühlen Witterung – irgendwohin stellen, eine Wurst grillen und ein Bier trinken könnten. Ich kann leider keinen Grill mitbringen und kenne mich in Hamburg auch nicht […]"
+  },
+  {
+   "wpId": 2650,
+   "link": "https://wrint.de/2015/01/13/wir-trinken-wein/",
+   "date": "2015-01-13",
+   "title": "Wir trinken Wein",
+   "cats": [
+    "Allgemein",
+    "Ankündigungen"
+   ],
+   "excerpt": "Die Weinflaschen zwitschern sich wieder einen. Und zwar live.Es gibt jeweils drei Flaschen am 26. Januar 2015 um 20.30 Uhr und am 16. Februar 2015 um 20.30 Uhr Was genau getrunken wird, steht bei Christoph im Blog. Da findet ihr auch eine Bezugsadresse für die Weine. Falls ihr live mittrinken wollt, findet ihr den Livestream […]"
+  },
+  {
+   "wpId": 2644,
+   "link": "https://wrint.de/2015/01/10/wr384-winzer-christian-stahl/",
+   "date": "2015-01-10",
+   "title": "WR384 Winzer Christian Stahl",
+   "cats": [
+    "Ortsgespräche",
+    "Podcast_Alles_Kurzfeed",
+    "Politik",
+    "Wein"
+   ],
+   "excerpt": "Als wir im Herbst in Franken auf dem Foodcamp waren, hatte ich Gelegenheit, ein paar Minuten mit Christian Stahl zu reden. Christian ist Winzer, ich habe fünf Weine von ihm probiert und fand alle so gut, dass ich hinterher nicht in der Lage war, einen Favoriten zu benennen. Das ist mir noch nie passiert."
+  },
+  {
+   "wpId": 2642,
+   "link": "https://wrint.de/2015/01/10/wr383-der-cocktailbot/",
+   "date": "2015-01-10",
+   "title": "WR383 Der Cocktailbot",
+   "cats": [
+    "Ortsgespräche",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Auf dem 31C3 stand eine lustige Maschine rum und hat mich ordentlich betrunken gemacht. Die Maschine ist Onkel Ollis Schnapsorgel – und genau darüber haben wir kurz geredet."
+  },
+  {
+   "wpId": 2637,
+   "link": "https://wrint.de/2015/01/08/ich-habe-das-kontoproblem-geloest/",
+   "date": "2015-01-08",
+   "title": "Ich habe das Kontoproblem gelöst",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich danke für die vielen Hinweise zu meinem Spendenkontoproblem. Es gibt jetzt wieder eins, und zwar bei der Fidor-Bank. Für die habe ich mich entschieden, weil der Mensch an der Hotline auf Anhieb verstanden hatte, wie ich mein Geld verdiene und was daran mein (Konto-) Problem ist. Bei anderen Banken war das eher anders. Hoffentlich […]"
+  },
+  {
+   "wpId": 2600,
+   "link": "https://wrint.de/2014/12/21/das-spendenkonto-problem/",
+   "date": "2014-12-21",
+   "title": "Das Spendenkonto-Problem",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Wie euch möglicherweise nicht entgangen ist, nehme ich für meine publizistische Arbeit auch gerne Spenden, Trinkgeld, Faxengroschen, oder wie auch immer ihr es nennen mögt, entgegen, denn ich lebe vom Publizieren – und danke allen von Herzen, die mir das auch ermöglichen. Außerdem danke ich euch allen für die Aufmerksamkeit. Zum Sammeln habe ich – unter […]"
+  },
+  {
+   "wpId": 2531,
+   "link": "https://wrint.de/2014/10/21/termin-live-wein-flaschen-im-november/",
+   "date": "2014-10-21",
+   "title": "Termin: Live Wein-Flaschen im November",
+   "cats": [
+    "Ankündigungen",
+    "Wein"
+   ],
+   "excerpt": "Aufgepasst! Christoph und ich trinken wieder ein paar Flaschen und reden darüber. Am Dienstag, dem 4. November 2014 um 21.00 Uhr. (Wir sind gezwungen, die nächsten beiden Sendungen am Stück aufzunehmen und haben uns entschlossen, die einfach auch am Stück live zu senden. Wer mittrinkt, kann sich ja den Mittwoch frei nehmen – oder Gäste […]"
+  },
+  {
+   "wpId": 2463,
+   "link": "https://wrint.de/2014/08/31/wr333-kleine-kochschule-vi/",
+   "date": "2014-08-31",
+   "title": "WR333 Kleine Kochschule VI",
+   "cats": [
+    "Kombüse",
+    "Podcast",
+    "Podcast_Alles_Kurzfeed"
+   ],
+   "excerpt": "Bolognese gibt’s in der nächsten Sendung. In dieser reden Sven Mencke und ich über Bier, Chips, Serrano, Tandoori, Naan, Duftreis, Curry (-wurst) und die Soße dazu, Bernaise, Hollandaise, Bechamel, Kartoffeln, Apfelkompott, Zwiebeln, Pizzateig (unser Dauerbrenner), Brot, Quark, Joghurt, Rohkost und reichlich mehr. Ohne Sven ginge es nicht. Hier steht sein Spendentopf."
+  },
+  {
+   "wpId": 2454,
+   "link": "https://wrint.de/2014/08/27/koelsch-gefaellig/",
+   "date": "2014-08-27",
+   "title": "Kölsch gefällig?",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich hätte am Nachmittag und Abend des 22. September Zeit für ein kleines Hörerinnentreffen in Köln. Falls eurerseits grundsätzlich Interesse besteht und ihr gute Orte kennt, an denen wir uns mit nem Bierchen hinstellen und eventuell sogar was grillen können, bitte ich um entsprechende Meldung in den Kommentaren. Wenn ihr kommt, würde ich mich freuen, ihr […]"
+  },
+  {
+   "wpId": 2425,
+   "link": "https://wrint.de/2014/08/18/wr326-nachgefragt-bei-denise-linke/",
+   "date": "2014-08-18",
+   "title": "WR326 Nachgefragt bei Denise Linke",
+   "cats": [
+    "Nachgefragt",
+    "Podcast",
+    "Zum Thema"
+   ],
+   "excerpt": "Nachdem ich neulich schon mit Denise Linke über ihr Projekt „N#mmer“ (der Zeitschrift für Autisten, AD(H)Sler und Astronauten) geredet hatte, dachte ich, der erfolgreiche Abschluss des Crowdfundings sei eine gute Gelegenheit, mal kurz nachzufragen, wie es denn jetzt weitergeht."
+  },
+  {
+   "wpId": 2402,
+   "link": "https://wrint.de/2014/08/07/zur-huelfe-leiste-mit-bunten-kategorien-gesucht/",
+   "date": "2014-08-07",
+   "title": "Zur Hülfe: Leiste mit bunten Kategorien gesucht",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Irgendwer von euch hatte mir vor vielen Monaten mal eine sehr hübsche Kopfleiste für dieses Blog gebastelt, in der die einzelnen Sendungskategorien aufgeführt werden. Das wollte ich jetzt endlich mal einbauen, finde aber die entsprechenden Mails nicht mehr und kann mich auch an deinen Namen nicht erinnern 🙁 Bitte melde dich!"
+  },
+  {
+   "wpId": 2399,
+   "link": "https://wrint.de/2014/08/07/die-flaschen-trinken-wieder/",
+   "date": "2014-08-07",
+   "title": "Die Flaschen trinken wieder…",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Die nächste Live-Weinproben zwischen Christoph und mir finden – wenn nix dazwischen kommt – statt am 17. August 2014 um 20.30 Uhr und (ACHTUNG! Datum geändert!) 9. September 2014 um 20.30 Uhr und werden – wie immer – auf Xenim gestreamt. Sobald die Sendung läuft, gibt es dort auch einen Chat. Wer lieber einen Client […]"
+  },
+  {
+   "wpId": 2396,
+   "link": "https://wrint.de/2014/08/06/wr319-kleine-kochschule-v/",
+   "date": "2014-08-06",
+   "title": "WR319 Kleine Kochschule V",
+   "cats": [
+    "Kombüse",
+    "Podcast"
+   ],
+   "excerpt": "Wir haben es schon wieder nicht geschafft, über Bolognese zu reden. Dafür aber mindestens über die Markthalle neun, Grillgewürz, Sellerie, Spucken, Kinder, Energie, Backschwein, Glutamat, Truthahn (-Frittieren), Langos, Gartemperaturen, Abspecken, Rauchen (Sven hat die Kurve bekommen), Geschmackssinn, Zucker und Kuchen von Lilly. Außerdem erklärt Sven, wie man Geflügel auf eine Weise zubereitet, dass es maximal […]"
+  },
+  {
+   "wpId": 2385,
+   "link": "https://wrint.de/2014/07/26/wr315-flughafen-ber-teil-3/",
+   "date": "2014-07-26",
+   "title": "WR315 Flughafen BER (Teil 3)",
+   "cats": [
+    "Podcast",
+    "Politik",
+    "Zum Thema"
+   ],
+   "excerpt": "Ich sitze mal wieder bei Martin Delius, dem Vorsitzenden des BER-Untersuchungsausschusses, und lasse mir erzählen, wie es in den vergangenen zehn Monaten an der Investitionsruine vorangegangen ist. Außerdem geht es kurz um Flüchtslingspolitik. Das erwähnte Buch zum uBER findet ihr hier."
+  },
+  {
+   "wpId": 2280,
+   "link": "https://wrint.de/2014/05/09/die-naechsten-wein-flaschen/",
+   "date": "2014-05-09",
+   "title": "Die nächsten Wein-Flaschen",
+   "cats": [
+    "Allgemein",
+    "Ankündigungen",
+    "Wein"
+   ],
+   "excerpt": "Christoph und ich trinken wieder live. Am 26. Mai 2014 um 20.30 Uhr gibt es vom Weingut Kistenmacher-Hengerer: 2013 Gelber Muskateller trocken (weiß), 2011 Muskat-Trollinger trocken (rot) und 2009 Clevner R Alte Reben (rot). Am 17. Juni 2014 um 20.30 Uhr schenken wir ein: 2013er Silvaner vom Muschelkalk, 2013er Silvaner vom Buntsandstein und 2012er Scheurebe […]"
+  },
+  {
+   "wpId": 2180,
+   "link": "https://wrint.de/2014/03/18/der-sammelfeed-ist-voll/",
+   "date": "2014-03-18",
+   "title": "Der Sammelfeed ist voll",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "In den letzten Monaten habe ich viele Nachfragen von Hörern bekommen, die gerne auch die alten Folgen per Feed nachhören wollen. Bisher konnte ich den Sammelfeed nicht vollständig halten, weil ich ihn über Feedburner geschickt hatte. Der Sammelfeed war also die ganze Zeit gleichsam kaputt. Jetzt habe ich ihn gleichsam repariert, so dass alle Folgen […]"
+  },
+  {
+   "wpId": 2131,
+   "link": "https://wrint.de/2014/03/11/flaschen-livetrinken-am-mittwoch/",
+   "date": "2014-03-11",
+   "title": "Flaschen: Livetrinken am Mittwoch",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Am Mittwoch, dem 12. März 2014 um 21.00 Uhr setzen Christoph und ich uns wieder zusammen und trinken und reden. Was wir reden werden, ist noch nicht gaz sicher, aber was wir trinken werden, wissen wir. 2011 Stadt Klingenberg, Portugieser Buntsandstein trocken 2011 Stadt Klingenberg, Rücker Spätburgunder trocken 2011 Stadt Klingenberg, Klingenberger Spätburgunder trocken Wer […]"
+  },
+  {
+   "wpId": 2111,
+   "link": "https://wrint.de/2014/03/02/fuer-mehr-bildung/",
+   "date": "2014-03-02",
+   "title": "Für mehr Bildung",
+   "cats": [
+    "Video"
+   ],
+   "excerpt": "Matthias von Hellfeld (kennt ihr möglicherweise aus WR162 und 214) und ich haben da mal was ausprobiert. Ein Podcast mit Bildern, damit ihr auch mal was zum Gucken hat, während ihr was hört. (Das ist jetzt in mono \\o/) Edit: Matthias hat auch noch einen Vortrag über die Franken gehalten, den wir verscreencastet (sagt man […]"
+  },
+  {
+   "wpId": 1966,
+   "link": "https://wrint.de/2014/01/10/soon-come-ferngespraeche-xxvi/",
+   "date": "2014-01-10",
+   "title": "Soon come: Ferngespräche XXVI",
+   "cats": [
+    "Allgemein",
+    "Ankündigungen"
+   ],
+   "excerpt": "Der Vesuch, mit den meisten von euch mal geredet zu haben, geht weiter am Montag, dem 13. Januar 2014 um 19.00 Uhr. Wenn ihr was zu erzählen habt (und das haben fast alle), tragt euch und euer Thema im halbautomatischen Einbeinigen ein, damit ich euch zurückrufen kann. Frauen werden selbstverständlich auch hier bevorzugt. Den Livestream […]"
+  },
+  {
+   "wpId": 1963,
+   "link": "https://wrint.de/2014/01/10/wein-trinken-im-januar/",
+   "date": "2014-01-10",
+   "title": "Wein trinken im Januar",
+   "cats": [
+    "Allgemein",
+    "Ankündigungen"
+   ],
+   "excerpt": "Die Wein-Flaschen entkorken sich zur nächsten Sendung am 22. Januar 2014 um 20.30 Uhr und mittlerweile wissen wir auch, was wir trinken werden. Falls ihr live mittrinken wollt, besorgt euch (für die nächsten beiden Sendungen): Wir starten mit 2009 Erwin Tinhof, Zweigelt trocken, 2009 Erwin Tinhof,  Blaufränkisch trocken, 2009 Franz Prechtl und Welschriesling Beerenauslese und für den Februar […]"
+  },
+  {
+   "wpId": 1955,
+   "link": "https://wrint.de/2014/01/06/vom-vermeintlichen-reinreden/",
+   "date": "2014-01-06",
+   "title": "Vom vermeintlichen Reinreden",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Zu WR 236 gab es reichlich Kritik, die entweder beklagt, Malte würde mir ständig reinreden, oder ich würde Malte ständig reinreden. Beides ist falsch. Wir reden einander nicht rein, sondern reden so, wie Menschen in der Regel reden, wenn sie irgendwo sitzen und kein Publikum haben oder nicht daran denken, dass sie vor Publikum reden, […]"
+  },
+  {
+   "wpId": 1931,
+   "link": "https://wrint.de/2013/12/10/tomorrow-come-weihnachtsflaschen/",
+   "date": "2013-12-10",
+   "title": "Tomorrow come: Weihnachtsflaschen",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Nicht vergessen: Morgen, am Mittwoch, ab 20.30 Uhr werden Christoph und ich uns wieder Einen zwitschern und dabei reden. Getrunken wird: Crémant de Jura blanc 2007, Tenderness 2010, Chenin Blanc, und Cuvée Fitou 2007 Wir werden auch wieder im Chat sein (#kleitung auf irc.freenode.net). Wer nicht weiß, was ein IRC-Chat ist und wie man sowas, […]"
+  },
+  {
+   "wpId": 1909,
+   "link": "https://wrint.de/2013/12/01/wr227-wissenswertes-ueber-polen/",
+   "date": "2013-12-01",
+   "title": "WR227 Wissenswertes über Polen",
+   "cats": [
+    "Holger ruft an",
+    "Podcast"
+   ],
+   "excerpt": "Alexandra Tobor stammt aus Polen und war gerade in Polen und hat über Polen zu berichten. Da dachte ich, wenn ich sowieso schon ihre Nummer habe, kann ich ja auch mal anrufen und mir berichten lassen. Sie erzählt von Zakopane, den Karpaten, der hohen Tatra, Krakau, Kattowitz, Oppeln, der Transformation, den Kaczinski–Brüdern, Andrzej Stasiuk, über die […]"
+  },
+  {
+   "wpId": 1876,
+   "link": "https://wrint.de/2013/11/24/wr226-anruf-beim-schliesser/",
+   "date": "2013-11-24",
+   "title": "WR226 Anruf beim Schliesser",
+   "cats": [
+    "Holger ruft an",
+    "Podcast"
+   ],
+   "excerpt": "Es kommt immer mal wieder vor, dass Häftlinge bei mir in der Radiosendung anrufen. Wenn ich die frage, woher sie denn die Telefone haben, die im Knast eigentlich verboten sind, lautet die Antwort gerne mal, dass die Vollzugsbeamten bestechlich seien und alles in die JVA schmuggeln würden, was man haben will. Sascha hat bis zu […]"
+  },
+  {
+   "wpId": 1913,
+   "link": "https://wrint.de/2013/11/18/weihnachtsflaschen-livetrinken/",
+   "date": "2013-11-18",
+   "title": "Weihnachtsflaschen Livetrinken",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Christoph und ich werden Weine zu Weihnachten trinken und währenddessen reden. Getrunken wird am 11. Dezember 2013 ab 20.30 Uhr, die Sendung gibt’s live bei Xenim und ins Glas kommen Crémant de Jura blanc 2007, Domaine Rolet, Jura, € 12,95 Tenderness 2010, Chenin Blanc, Domaine Mosse, Anjou, € 14,95 Cuvée Fitou 2007, Domaine Maria Fita, Fitou, € 14,95 Die […]"
+  },
+  {
+   "wpId": 1906,
+   "link": "https://wrint.de/2013/11/18/nsfw078-notbrot/",
+   "date": "2013-11-18",
+   "title": "NSFW078 Notbrot",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Hier wird nur gesammelt. Die Sendung gibt’s im Fachblog."
+  },
+  {
+   "wpId": 1895,
+   "link": "https://wrint.de/2013/11/10/hoch-die-flaschen/",
+   "date": "2013-11-10",
+   "title": "Hoch die Flaschen!",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Morgen, am 11. November 2013 setzen Christoph und ich uns wieder hin, trinken und reden. Meistens über Wein. Getrunken wird ab 20.30 Uhr, und zwar Sauvignon Blanc Steirische Klassik 2012, Christoph Neumeister, Muskat Ottonel 2012, Heinz Velich und Pinot Blanc Heideboden 2012, Anita & Hans Nittnaus – wobei ich die Reihenfolge eigentlich gar nicht weiß."
+  },
+  {
+   "wpId": 1891,
+   "link": "https://wrint.de/2013/11/08/nsfw077-schmeckt-wie-weihnachten/",
+   "date": "2013-11-08",
+   "title": "NSFW077 Schmeckt wie Weihnachten",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Ich sammel hier nur für eine neue Christbaumspitze. Die Sendung gibt’s im Fachblog."
+  },
+  {
+   "wpId": 1867,
+   "link": "https://wrint.de/2013/10/22/nsfw076-blattfisch/",
+   "date": "2013-10-22",
+   "title": "NSFW076 Blattfisch",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Hier schnorre ich bloß Fahrt- und Parkplatzkosten zusammen. Die Sendung gibt’s im Fachmagazin."
+  },
+  {
+   "wpId": 1865,
+   "link": "https://wrint.de/2013/10/22/alkolol/",
+   "date": "2013-10-22",
+   "title": "Livetrinken (Wein) in Oktober und November",
+   "cats": [
+    "Allgemein",
+    "Ankündigungen"
+   ],
+   "excerpt": "Die Weinflaschen (also Christoph und ich) setzen sich mal wieder zusammen und trinken – und ich habe völlig verpeilt, früh genug zu sagen, was wir trinken werden. Aber vielleicht reicht die Zeit noch für eine Bestellung, falls ihr live mittrinken wollt. Am Montag, dem 28. Oktober 2013 ab 20.30 Uhr öffnen wir Grüner Veltliner Kamptal […]"
+  },
+  {
+   "wpId": 1860,
+   "link": "https://wrint.de/2013/10/21/soon-come-ferngespraeche-xxv/",
+   "date": "2013-10-21",
+   "title": "Soon come: Ferngespräche XXV",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Der Versuch, mit den meisten von euch mal geredet zu haben, geht weiter am Freitag, dem 25. Oktober 2013 um 19.00 Uhr Dummerweise sind alle Einträge im Einbeinigen nicht mehr da. Wer am Freitag mitmachen möchte, muss sich leider nochmal eintragen. Bitte tragt euch nur für die jeweils hier angekündigte Sendung ein, sonst wird das […]"
+  },
+  {
+   "wpId": 1847,
+   "link": "https://wrint.de/2013/10/09/soon-come-ferngespraeche-xxiv/",
+   "date": "2013-10-09",
+   "title": "Soon come: Ferngespräche XXIV",
+   "cats": [
+    "Allgemein",
+    "Ankündigungen"
+   ],
+   "excerpt": "Der Versuch, mit den meisten von euch mal geredet zu haben, geht endlich mal weiter. Weil jeder Menschen mindestens eine Geschichte zu erzählen hat. Die nächste Sendung gibt’s am Freitag, dem 11. Oktober 2013 ab 19.00 Uhr Wir haben einen neuen halbautomatischen Einbeinigen. Bei dem müsst ihr euch anmelden, um euch für die Sendung anzumelden […]"
+  },
+  {
+   "wpId": 1834,
+   "link": "https://wrint.de/2013/09/23/fuer-mehr-ferngespraeche/",
+   "date": "2013-09-23",
+   "title": "Für mehr Ferngespräche",
+   "cats": [
+    "Allgemein",
+    "Ankündigungen"
+   ],
+   "excerpt": "Ich setze mich jetzt einfach mal selbst unter Druck, sonst passiert hier ja nie was: Die Ferngespräche gehen weiter, und zwar am Freitag, dem 11. Oktober, am Freitag, dem 25. Oktober, im November finde ich gefälligst auch noch mindestens einen Termin und dasselbe gilt auch für Dezember. Wenn nichts dazwischen kommt, geht es jeweils um […]"
+  },
+  {
+   "wpId": 1815,
+   "link": "https://wrint.de/2013/09/09/nsfw075-tokamak-und-stellerator-jagen-dr-avogadro/",
+   "date": "2013-09-09",
+   "title": "NSFW075 Tokamak und Stellerator jagen Dr. Avogadro",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Hier sitzt bloß ein Schnorrer. Die Sendung gibt’s im Fachblog."
+  },
+  {
+   "wpId": 1800,
+   "link": "https://wrint.de/2013/08/27/nsfw074-das-wetter-muss-weg/",
+   "date": "2013-08-27",
+   "title": "NSFW074 Das Wetter muss weg",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Hier wird nur geschnorrt. Die Sendung gibt’s im Fachmagazin."
+  },
+  {
+   "wpId": 1778,
+   "link": "https://wrint.de/2013/08/07/heiheihei/",
+   "date": "2013-08-07",
+   "title": "Bierchen, Heidelberg?",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Am kommenden Montag, dem 12. August, bin ich in Heidelberg und habe abends noch nicht wirklich was vor. Ich hätte Lust, auf ein Hörerinnentreffen und ein Interview mit Torch. Ich weiss aber nicht, wie ich Torch erreichen kann, darum hab ich gedacht, wir könnten uns ja auch irgendwohin setzen, ein Bier trinken, was grillen und […]"
+  },
+  {
+   "wpId": 1776,
+   "link": "https://wrint.de/2013/08/07/nsfw073-syntax-error-in-10/",
+   "date": "2013-08-07",
+   "title": "NSFW073 Syntax Error in 10",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Huch! Da hab ich doch glatt den „Haste mal ne Mark für Rostschutz“-Artikel vergessen… Die Sendung selbst gibt’s natürlich nur im Fachmagazin."
+  },
+  {
+   "wpId": 1757,
+   "link": "https://wrint.de/2013/07/12/resonator-10-ist-erschienen/",
+   "date": "2013-07-12",
+   "title": "Resonator 10 ist erschienen",
+   "cats": [
+    "Fremdsender"
+   ],
+   "excerpt": "In der zehnten Folge des Podcasts, den ich für die Helmholtz-Gemeinschaft deutscher Forschungszentren produziere, habe ich mit einem Epidemiologen gesprochen. Die Sendung gibt’s im Fachblog."
+  },
+  {
+   "wpId": 1754,
+   "link": "https://wrint.de/2013/07/11/livetrinken-im-august/",
+   "date": "2013-07-11",
+   "title": "Livetrinken im August",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Die Verzögerungen im Betriebsablauf nehmen kein Ende, darum gibt es die nächste Live-Ausgabe der Weinflaschen erst am 7. August 2013. Ab 20.30 Uhr werden Christoph und ich die zweite Fuhre Rotwein aus der letzten Bestellung trinken. Um genau zu sein: Landhaus Kronenberg St. Laurent 2007 Jürgen Ellwanger Lemberger QbA trocken 2011 Friedrich Becker Schwarzriesling 2009"
+  },
+  {
+   "wpId": 1739,
+   "link": "https://wrint.de/2013/06/24/nsfw072-da-muss-apple-noch-nachbessern/",
+   "date": "2013-06-24",
+   "title": "NSFW072 Da muss Apple noch nachbessern",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Das Fachmagazin hat die Sendung und hier ist nur Kollekte."
+  },
+  {
+   "wpId": 1725,
+   "link": "https://wrint.de/2013/06/16/nsfw071-togglewarnung/",
+   "date": "2013-06-16",
+   "title": "NSFW071 Togglewarnung",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Die Sendung gibt’s im Fachmagazin. Hier steht nur ein Trinkgeldelefant."
+  },
+  {
+   "wpId": 1717,
+   "link": "https://wrint.de/2013/06/11/wr185-anruf-bei-helena-in-antalya/",
+   "date": "2013-06-11",
+   "title": "WR185 Anruf bei Helena in Antalya",
+   "cats": [
+    "Holger ruft an",
+    "Podcast"
+   ],
+   "excerpt": "Helena kommt eigentlich aus Bayern und ist, eher zufällig, vor fünf Jahren in die Türkei nach Antalya ausgewandert. Ich lebe in Deutschland und wusste – wenn ich ehrlich bin – praktisch gar nichts über die Türkei und noch weniger über die Türken. Jetzt weiss ich immer noch nichts, aber wenigstens nicht mehr gar nichts, denn […]"
+  },
+  {
+   "wpId": 1704,
+   "link": "https://wrint.de/2013/06/07/livetrinken/",
+   "date": "2013-06-07",
+   "title": "Nächste Woche Livetrinken",
+   "cats": [
+    "Allgemein",
+    "Ankündigungen"
+   ],
+   "excerpt": "Der Christoph und ich werden mal wieder was trinken und ihr könnt mittrinken. Wir wollen die Flaschen nämlich live senden. Am Donnerstag, dem 13. Juni um 20.30 Uhr sind im Ausschank: Josten & Klein Spätburgunder Ahr 2012 Enderle & Moll Pinot Noir Basis 2010 Bassermann Jordan Spätburgunder trocken 2011 und in der folgenden Folge, deren Sendedatum […]"
+  },
+  {
+   "wpId": 1684,
+   "link": "https://wrint.de/2013/05/29/ausrustung-fur-anfanger/",
+   "date": "2013-05-29",
+   "title": "Ausrüstung für Anfänger",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich mache es mal kurz. Oft fragen mich Menschen, die vorerst nur wenig Geld ausgeben wollen oder können, welche Ausrüstung sie zum Podcasten anschaffen könnten. Hier, was sich im Laufe der Zeit als Standard-Antwort herauskristallisiert hat: Plan 1: „Ich will mich mit einer anderen Person per Internet zusammenkabeln und reden!“ Kauf dir ein Samson GoMic […]"
+  },
+  {
+   "wpId": 1680,
+   "link": "https://wrint.de/2013/05/27/nsfw070-die-eifel-ist-ein-feuchtgebiet/",
+   "date": "2013-05-27",
+   "title": "NSFW070 Die Eifel ist ein Feuchtgebiet",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Wie immer im Fachblog. Hier nur der Trinkegeldelefant."
+  },
+  {
+   "wpId": 1668,
+   "link": "https://wrint.de/2013/05/14/nsfw069-stereo-macht-doppelt-froh/",
+   "date": "2013-05-14",
+   "title": "NSFW069 Stereo macht doppelt froh",
+   "cats": [
+    "Allgemein",
+    "NSFW"
+   ],
+   "excerpt": "Drüben gibt’s ne neue Sendung und hier mal wieder nur Geschnorre."
+  },
+  {
+   "wpId": 1650,
+   "link": "https://wrint.de/2013/05/07/problem-standbild/",
+   "date": "2013-05-07",
+   "title": "Problem: Standbild",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich habe gestern kurz mit LeFloid gesprochen. Das Ergebnis des Gesprächs ist, dass ich die Wrint-Folgen jetzt auch immer zu Youtube schieben werde. Das einzige Problem, das ich auf Dauer dort sehe, ist dass ich immer nur ein Standbild zeigen kann. Als spontane Lösung ist mir ein Randomizer eingefallen, der (halb-) automatisch ein, der Sendungslänge angepasstes, […]"
+  },
+  {
+   "wpId": 1601,
+   "link": "https://wrint.de/2013/04/23/unvollstandige-folgen/",
+   "date": "2013-04-23",
+   "title": "Zur Hilfe! Unvollständig geladene Folgen",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich bekomme immer wieder Klagen, dass Folgen in den Podcatchern zwar als vollständig runtergeladen aussehen, aber irgendwo mittendrin einfach abbrechen. Anscheinend tritt das Problem bei Android am häufigsten auf, zumindest kommen die meisten Klagen von Adroid-Usern. Ich habe nicht die leiseste Ahnung, woran das liegen kann und bitte um Hinweise*, die zur Lösung des Problems […]"
+  },
+  {
+   "wpId": 1598,
+   "link": "https://wrint.de/2013/04/22/nsfw068-viele-auslander-benutzen-linux/",
+   "date": "2013-04-22",
+   "title": "NSFW068 Viele Ausländer benutzen Linux",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Schau, ein Spendenglas! Die Sendung gibt’s im Internet."
+  },
+  {
+   "wpId": 1588,
+   "link": "https://wrint.de/2013/04/14/tomorrow-come-ferngesprache-xxiii/",
+   "date": "2013-04-14",
+   "title": "Tomorrow come: Ferngespräche XXIII",
+   "cats": [
+    "Ankündigungen",
+    "Ferngespräche"
+   ],
+   "excerpt": "Der Versuch, mit euch allen mal geredet zu haben, geht in die nächste Runde. Und zwar am Montag, dem 15. April 2013 um 19.00 Uhr Wer eine Geschichte zu erzählen hat – und das hat so ziemlich jeder Mensch – ist eingeladen, sich in den neuen halbautomatischen Einbeinigen einzutragen und sich live von mir per […]"
+  },
+  {
+   "wpId": 1577,
+   "link": "https://wrint.de/2013/04/11/nsfw067-these-go-to-eleven/",
+   "date": "2013-04-11",
+   "title": "NSFW067 These Go To Eleven",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Wie immer: Hier Flattr-Geschnorre, drüben Sendung."
+  },
+  {
+   "wpId": 1521,
+   "link": "https://wrint.de/2013/03/26/ferngesprache-und-ein-podcastfremder-aufruf/",
+   "date": "2013-03-26",
+   "title": "Ferngespräche und ein podcastfremder Aufruf",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Der Versuch, mit den meisten von euch mal geredet zu haben, geht weiter. Wenn nichts Gravierendes dazwischen kommt, seid ihr wieder eingeladen, eure Geschichten zu erzählen am Montag, dem 15. April 2013 ab 19.00 Uhr Den halbautomatischen Einbeinigen gibt es leider nicht mehr, so dass wir die ganze Sache vorerst über die Kommentarspalte hier im […]"
+  },
+  {
+   "wpId": 1516,
+   "link": "https://wrint.de/2013/03/26/nsfw066-schnackenpfefferhausen/",
+   "date": "2013-03-26",
+   "title": "NSFW066 Schnackenpfefferhausen",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Die Sendung gibt’s im Fachblog. Hier versuche ich nur, blöd rumzuschnorren."
+  },
+  {
+   "wpId": 1502,
+   "link": "https://wrint.de/2013/03/23/flaschen-vorschau-weine-zu-ostern/",
+   "date": "2013-03-23",
+   "title": "Flaschen: Vorschau (Weine zu Ostern)",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Die nächste Ausgabe der Weinflaschen erscheint zu Ostern und trinkt sich durch etwas teureres Zeugs. Christoph hat es nämlich geschafft, einem unserer Lieblingshändler ein paar Rezensionsflaschen (heisst das überhaupt so? oO) für lau aus dem Kreuz zu leiern. Wenn ihr mittrinken wollt, beschafft euch 2011er Siefersheimer Riesling »vom Porphyr«, Wagner-Stempel, Rheinhessen, € 14,90 2011er Blaufränkisch […]"
+  },
+  {
+   "wpId": 1495,
+   "link": "https://wrint.de/2013/03/12/nsfw065-vollkornteutonen/",
+   "date": "2013-03-12",
+   "title": "NSFW065 Vollkornteutonen",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Die Sendung wie immer im Fachblog. Hier ist bloß Kollekte."
+  },
+  {
+   "wpId": 1450,
+   "link": "https://wrint.de/2013/02/26/nsfw064-stuhl-im-hals/",
+   "date": "2013-02-26",
+   "title": "NSFW064 Stuhl im Hals",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Hier schnorre ich nur die Parkgebühren. Die Sendung liegt im Fachblog."
+  },
+  {
+   "wpId": 1425,
+   "link": "https://wrint.de/2013/02/12/nsfw063-pontifex-interruptus/",
+   "date": "2013-02-12",
+   "title": "NSFW063 Pontifex Interruptus",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Natürlich schnorre ich hier nur rum. Die Sendung gibt’s im Fachmagazin."
+  },
+  {
+   "wpId": 1416,
+   "link": "https://wrint.de/2013/02/08/flaschen-vorschau/",
+   "date": "2013-02-08",
+   "title": "Flaschen: Vorschau",
+   "cats": [
+    "Allgemein",
+    "Ankündigungen"
+   ],
+   "excerpt": "Falls ihr schonmal shoppen wollt, um beim Hören der Sendungen mittrinken zu können, mag euch interessieren, dass Christoph und ich in den nächsten beiden Ausgaben der Wein-Flaschen die folgenden Flaschen öffnen. Flaschen: Wein III (Erscheint in den nächsten Tagen) 2011 Müller-Thurgau trocken, Weingut Klosterhof Schwedhelm 2011 Rivaner trocken, „Alte Reben“, Weingut Peth-Wetz 2011 Silvaner trocken, […]"
+  },
+  {
+   "wpId": 1402,
+   "link": "https://wrint.de/2013/01/30/nsfw062-hab-ich-extra-gemacht/",
+   "date": "2013-01-30",
+   "title": "NSFW062 Hab ich extra gemacht!",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Im Fachblog gibt’s den Mitschnitt. Hier sitzt nur ein Bettler."
+  },
+  {
+   "wpId": 1380,
+   "link": "https://wrint.de/2013/01/08/nsfw061-keks-ist-fortschritt/",
+   "date": "2013-01-08",
+   "title": "NSFW061 Keks ist Fortschritt",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Auch in diesem Jahr steht hier nur das Spendenschwein. Die Sendung gibt’s im Fachverlag."
+  },
+  {
+   "wpId": 1375,
+   "link": "https://wrint.de/2012/12/26/danke-2012/",
+   "date": "2012-12-26",
+   "title": "Danke 2012",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Danke für die Aufmerksamkeit, die Geschenke, die Spenden und den Spaß. Die Aufmerksamkeit ist super für mein Ego, das von der Reichweite des konventionellen Rundfunks – obwohl mit fragwürdigen Mitteln gemessen – schon irgendwie tüchtig versaut worden ist. Ich müsste lügen, würde ich behaupten, dass die Annahme einer sechsstelligen Hörerzahl damals in der Morgensendung nicht […]"
+  },
+  {
+   "wpId": 1329,
+   "link": "https://wrint.de/2012/12/11/nsfw060-schone-beschamung/",
+   "date": "2012-12-11",
+   "title": "NSFW060 Schöne Beschämung",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Hier steht nur das Trinkgeldschwein. Die Sendung oinkt im Fachblog."
+  },
+  {
+   "wpId": 1310,
+   "link": "https://wrint.de/2012/11/30/nsfw059-der-titel-dieser-sendung/",
+   "date": "2012-11-30",
+   "title": "NSFW059 Der Titel dieser Sendung",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Bitte werfen Sie eine Münze ein! Die persönliche Glücksmelodie gibt’s im Fachblog."
+  },
+  {
+   "wpId": 1285,
+   "link": "https://wrint.de/2012/11/14/schade/",
+   "date": "2012-11-14",
+   "title": "schade",
+   "cats": [
+    "Podcast"
+   ],
+   "excerpt": "😀"
+  },
+  {
+   "wpId": 1270,
+   "link": "https://wrint.de/2012/10/25/nsfw-058-prolozan/",
+   "date": "2012-10-25",
+   "title": "NSFW 058: Prolozän",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Hier nur mein Spendenschwein. Alles wesentliche drüben im Fachblog."
+  },
+  {
+   "wpId": 1267,
+   "link": "https://wrint.de/2012/10/25/das-feedfulle-problem/",
+   "date": "2012-10-25",
+   "title": "Das Feedfülle-Problem",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich habe ein Problem, das ich – ehrlich gesagt – selbst nichtmal wirklich verstehe. Ich würde im Sammelfeed gerne alle Wrint-Folgen vorhalten, weil ich oft gefragt werde, wo denn alte Folgen zu laden seien. Wenn ich den Feed entsprechend erweitere, läuft irgendwann irgendwas voll und hört auf, zu funktionieren, so das ich ihn momentan nur […]"
+  },
+  {
+   "wpId": 1247,
+   "link": "https://wrint.de/2012/10/02/nsfw-57-gangnam-style/",
+   "date": "2012-10-02",
+   "title": "NSFW 57: Gangnam Style",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Hier wird nur nach Flattrklicks geschnorrt. Das Wesentliche gibt’s im Fachblog."
+  },
+  {
+   "wpId": 1219,
+   "link": "https://wrint.de/2012/09/03/nsfw056-regensburg-ist-uberall/",
+   "date": "2012-09-03",
+   "title": "NSFW056: Regensburg ist überall",
+   "cats": [
+    "Allgemein",
+    "Fremdsender"
+   ],
+   "excerpt": "Wie immer: Trinkgeldglas. Die Sendung sitzt im Fachblog."
+  },
+  {
+   "wpId": 1203,
+   "link": "https://wrint.de/2012/08/20/nsfw055-troll-comfort/",
+   "date": "2012-08-20",
+   "title": "NSFW055: Troll Comfort",
+   "cats": [
+    "Fremdsender",
+    "NSFW"
+   ],
+   "excerpt": "Hier steht nur das Trinkgeldglas. Das Wesentliche steht im Fachblog."
+  },
+  {
+   "wpId": 1185,
+   "link": "https://wrint.de/2012/08/08/nsfw054-click-shabbat/",
+   "date": "2012-08-08",
+   "title": "NSFW054 Click Shabbat",
+   "cats": [
+    "Fremdsender",
+    "NSFW"
+   ],
+   "excerpt": "Wie es so meine Art ist, schnorre ich hier mal wieder nur rum. Alles Wesentliche gibt’s im Fachblog."
+  },
+  {
+   "wpId": 1130,
+   "link": "https://wrint.de/2012/07/16/nsfw-53-spucki-muss-ins-heim/",
+   "date": "2012-07-16",
+   "title": "NSFW 53: Spucki muss ins Heim",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Hier steht nur mein Hut. Die Sendung liegt beim Fachmann."
+  },
+  {
+   "wpId": 1108,
+   "link": "https://wrint.de/2012/07/04/nsfw-52-metaphernbeschleuniger/",
+   "date": "2012-07-04",
+   "title": "NSFW 52 Metaphernbeschleuniger",
+   "cats": [
+    "Fremdsender",
+    "NSFW"
+   ],
+   "excerpt": "Drüben im Fachblog gibt’s was zu hören. Hier ist nur Kollekte."
+  },
+  {
+   "wpId": 1073,
+   "link": "https://wrint.de/2012/06/18/rofl/",
+   "date": "2012-06-18",
+   "title": "*ROFL*",
+   "cats": [
+    "Podcast",
+    "Real Life"
+   ],
+   "excerpt": ""
+  },
+  {
+   "wpId": 1067,
+   "link": "https://wrint.de/2012/06/18/nsfw051-nicht-in-meiner-timeline/",
+   "date": "2012-06-18",
+   "title": "NSFW051 Nicht in meiner Timeline",
+   "cats": [
+    "Fremdsender",
+    "NSFW"
+   ],
+   "excerpt": "Alles nützliche gibt es wie immer im Fachblog. Hier ist nur der Klingelbeutel."
+  },
+  {
+   "wpId": 1055,
+   "link": "https://wrint.de/2012/06/13/soon-come-wrintheit-xix/",
+   "date": "2012-06-13",
+   "title": "Soon come: Wrintheit XIX",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Die 19. völlig neuartige, reaktionäre Unterhaltungsmatinee für mehr Wachstum und mit Moral kommt diesmal eine Stunde früher als sonst, und zwar am Sonntag, dem 17. Juni 2012 um 12.00 Uhr Den Chat gibt es auf irc.freenode.net / #kleitung. Den Stream und einen Webchat gibt es bei Xenim."
+  },
+  {
+   "wpId": 1035,
+   "link": "https://wrint.de/2012/06/07/gastsendung-das-goldene-buch/",
+   "date": "2012-06-07",
+   "title": "Gastsendung: Das Goldene Buch",
+   "cats": [
+    "Gastsendung",
+    "Podcast"
+   ],
+   "excerpt": "Ich habe gestern mit @silenttiffy geplaudert. Die hat nämlich ein Buch geschrieben und stellt es diesen Samstag im Groben Unfug vor. Und weil ich frühestens morgen dazu kommen werde, das Gespräch zu veröffentlichen, gibt es heute schonmal eine Leseprobe mit Geräuschen. Die Autorin liest selbst."
+  },
+  {
+   "wpId": 1027,
+   "link": "https://wrint.de/2012/06/05/nsfw-fuffzich-relativistische-atomhaubitzen/",
+   "date": "2012-06-05",
+   "title": "NSFW fuffzich: Relativistische Atomhaubitzen",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Hier steht nur mein Trinkgeldglas. Das Wesentliche gibt es im Fachblog."
+  },
+  {
+   "wpId": 1019,
+   "link": "https://wrint.de/2012/05/31/soon-come-wrintheit-xviii-2/",
+   "date": "2012-05-31",
+   "title": "Soon come: Wrintheit XVIII",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Wenn nichts dazwischen kommt, geht euch die 18. Ausgabe der völlig neuartigen, reaktionären Unterhaltungsmatinee für mehr Wachstum und mit Moral auf den Sender am Sonntag, dem 3. Juni 2012 um 13.00 Uhr Den Chat gibt es auf freenode, channel #kleitung. Den Stream hat’s vermutlich hier. Und wer Fragen hat, mailt diese bitte an fragen wrint de."
+  },
+  {
+   "wpId": 1010,
+   "link": "https://wrint.de/2012/05/25/soon-come-wrintheit-xvii-2/",
+   "date": "2012-05-25",
+   "title": "Soon come: Wrintheit XVII",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Der Vollständigkeit halber: Heute um 14.30 Uhr, also gleichsam gleich, diffundiert nun endlich die 17. Ausgabe eine völlig neuartigen, reaktionären Unterhaltungsmatinee für mehr Wachstum und mit Moral, die fast alle Fragen wrintheitsgemäß und garantiert nicht zeitnah beantwortet. Den Chat gibt es auf freenode, channel #kleitung. Den Stream hat’s vermutlich hier. Und wer Fragen hat, mailt […]"
+  },
+  {
+   "wpId": 1005,
+   "link": "https://wrint.de/2012/05/24/heute-ferngesprache-xxii/",
+   "date": "2012-05-24",
+   "title": "Heute: Ferngespräche XXII",
+   "cats": [
+    "Ankündigungen",
+    "Ferngespräche"
+   ],
+   "excerpt": "Herrjeh! Ich Depp habe schon wieder verpeilt, früh genug anzukündigen, dass ich heute ab 19.30 Uhr gerne den 22. Versuch unternehmen würde, mit fast allen von euch mal geredet zu haben. Wie immer gilt: Wer mitmachen will, trägt sich bitte beim halbautomatischen Einbeinigen ein (da sieht es gerade etwas wüst aus – schreibt am besten dazu, dass es […]"
+  },
+  {
+   "wpId": 985,
+   "link": "https://wrint.de/2012/05/17/soon-come-der-erste-realitatsabgleich/",
+   "date": "2012-05-17",
+   "title": "Demnächst: Der erste Realitätsabgleich",
+   "cats": [
+    "Ankündigungen",
+    "Realitätsabgleich"
+   ],
+   "excerpt": "Der Rausschmeisser-Toby aus den Ferngesprächen und ich haben uns verabredet, regelmäßig einen kleinen Realitätsabgleich aneinander vorzunehmen (also miteinander zu reden) und die Welt akustisch daran teilhaben zu lassen. Los geht es am kommenden Mittwoch, dem 23. Mai 2012 um 17.00 Uhr und den Livestream gibt’s dann hier."
+  },
+  {
+   "wpId": 976,
+   "link": "https://wrint.de/2012/05/16/976/",
+   "date": "2012-05-16",
+   "title": "Soon come: Ferngespräche XXI",
+   "cats": [
+    "Ankündigungen",
+    "Ferngespräche"
+   ],
+   "excerpt": "Da habe ich doch glatt vergessen, auch hier anzukündigen, dass ich gerne einen weiteren Versuch starten würde, mit euch zu reden. Und zwar am Donnerstag, dem 17. Mai 2012 ab 19:30 Uhr. Wer mitmachen will, trägt sich bitte beim halbautomatischen Einbeinigen ein. Zum Livehören nehmt den Stream. Zum Chatten den Channel #kleitung auf Freenode. Noch Fragen? Anleitung lesen!"
+  },
+  {
+   "wpId": 964,
+   "link": "https://wrint.de/2012/05/07/soon-come-ferngesprache-xx/",
+   "date": "2012-05-07",
+   "title": "Soon come: Ferngespräche XX",
+   "cats": [
+    "Ankündigungen",
+    "Ferngespräche"
+   ],
+   "excerpt": "Teil 20 des Versuches, mit fast allen von euch mal gesprochen zu haben, findet statt am Donnerstag, dem 10. Mai 2012 ab 20:00 Uhr Wer mitmachen will, trägt sich bitte ab MIttwochabend beim halbautomatischen Einbeinigen ein (wir schalten den erst so kurz vor der Sendung ein, damit sich auch wirklich nur Leute eintragen, die zur Sendung auch […]"
+  },
+  {
+   "wpId": 955,
+   "link": "https://wrint.de/2012/04/30/soon-come-ferngesprache-xix/",
+   "date": "2012-04-30",
+   "title": "Soon come: Ferngespräche XIX",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Der nächste Teil des Versuches, mit fast allen von euch mal gesprochen zu haben, findet statt am Mittwoch, dem 2. Mai 2012 ab 20:00 Uhr Wer mitmachen will, trägt sich bitte beim halbautomatischen Einbeinigen ein. Zum Livehören nehmt den Stream. Zum Chatten den Channel #kleitung auf Freenode. Noch Fragen? Anleitung lesen!"
+  },
+  {
+   "wpId": 951,
+   "link": "https://wrint.de/2012/04/30/nsfw049-flauschsandstrahler/",
+   "date": "2012-04-30",
+   "title": "NSFW049 Flauschsandstrahler",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Wie immer gibt es alles Wesentliche im Fachblog und hier steht nur mein Trinkgeldelefant."
+  },
+  {
+   "wpId": 931,
+   "link": "https://wrint.de/2012/04/19/soon-come-wrintheit-xviii/",
+   "date": "2012-04-19",
+   "title": "Soon come: Wrintheit XVIII",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Nicolas ist gesund genug, so dass wir eine völlig neue Ausgabe der völlig neuartigen, reaktionären Unterhaltungsmatinee für mehr Wachstum und mit Moral, die fast alle Fragen wrintheitsgemäß und garantiert nicht zeitnah beantwortet, zusammenstümpern wollen am Sonntag, dem 22. April 2012 um 13.00 Uhr Wrintheit 18 verschiebt sich leider weiter und auf unbestimmte Zeit."
+  },
+  {
+   "wpId": 928,
+   "link": "https://wrint.de/2012/04/16/nsfw048-der-fnord-im-keksglas/",
+   "date": "2012-04-16",
+   "title": "NSFW048 Der Fnord im Keksglas",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Wie immer gibt es alles Wesentliche im Fachblog und hier steht nur mein Trinkgeldschwein."
+  },
+  {
+   "wpId": 916,
+   "link": "https://wrint.de/2012/04/10/soon-come-ferngesprache-xviii/",
+   "date": "2012-04-10",
+   "title": "Soon come: Ferngespräche XVIII",
+   "cats": [
+    "Ankündigungen",
+    "Ferngespräche"
+   ],
+   "excerpt": "Der Versuch, mit fast allen von euch mal gesprochen zu haben, geht weiter am Donnerstag, dem 12. April 2012 ab 19.30 Uhr Wer mitmachen will, trägt sich bitte ab Mittwochabend beim halbautomatischen Einbeinigen ein (Frauen werden bevorzugt behandelt). Zum Livehören nehmt den Stream. Zum Chatten den Channel #kleitung auf Freenode. Noch Fragen? Anleitung lesen!"
+  },
+  {
+   "wpId": 907,
+   "link": "https://wrint.de/2012/04/02/soon-come-wrintheit-xvii/",
+   "date": "2012-04-02",
+   "title": "Soon come: Wrintheit XVII",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Die 17. Ausgabe der völlig neuartigen, reaktionären Unterhaltungsmatinee für mehr Wachstum und mit Moral, die fast alle Fragen wrintheitsgemäß und garantiert nicht zeitnah beantwortet, teilt die Woche am Mittwoch, dem 11. April 2012 um 13.00 Uhr Den Chat gibt es auf freenode, channel #kleitung. Den Stream hat’s vermutlich hier. Und wer Fragen hat, mailt diese bitte […]"
+  },
+  {
+   "wpId": 898,
+   "link": "https://wrint.de/2012/03/24/irgendwas-rumpelt-hier/",
+   "date": "2012-03-24",
+   "title": "Irgendwas rumpelt hier…",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ein Kommentar von kay – es ist leider nicht der einizige seiner Art. Moin Holgi, ich habe leider keinen Plan davon was man bei einem Webserver falsch konfigurieren kann, damit es mit den Downloads nicht klappt, aber irgendetwas ist hier scheinbar kaputt. Momentan läuft der dritte Versuch diese Episode zu laden. Die Downloads brechen einfach […]"
+  },
+  {
+   "wpId": 896,
+   "link": "https://wrint.de/2012/03/22/neulich-in-der-flickschusterei/",
+   "date": "2012-03-22",
+   "title": "Neulich in der Flickschusterei",
+   "cats": [
+    "Fremdsender",
+    "Podcast"
+   ],
+   "excerpt": "Ich war in Bonn und habe meinen Freund Christoph besucht. Der trinkt Wein und schreibt über Wein und ich habe ihn genötigt, mit dem Podcasten über Wein anzufangen, indem ich ihm ein wenig Ausrüstung geschenkt habe. Die haben wir ausprobiert. Es rumpelt noch, aber so ist das halt."
+  },
+  {
+   "wpId": 892,
+   "link": "https://wrint.de/2012/03/22/nsfw-47-dein-blog-ist-braun/",
+   "date": "2012-03-22",
+   "title": "NSFW 47: Dein Blog ist braun",
+   "cats": [
+    "Fremdsender",
+    "NSFW"
+   ],
+   "excerpt": "Das Original gibt’s im Fachblog. Hier steht nur mein Trinkgeldschwein."
+  },
+  {
+   "wpId": 887,
+   "link": "https://wrint.de/2012/03/21/soon-come-wrintheit-xvi/",
+   "date": "2012-03-21",
+   "title": "Soon come: Wrintheit XVI",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Eine völlig neue Ausgabe der völlig neuartigen, reaktionären Unterhaltungsmatinee für mehr Wachstum und mit Moral, die fast alle Fragen wrintheitsgemäß und garantiert nicht zeitnah beantwortet, äthert am Sonntag, dem 25. März 2012 um 13.00 Uhr Den Chat gibt es auf freenode, channel #kleitung. Den Stream hat’s vermutlich hier. Und wer Fragen hat, mailt diese bitte an […]"
+  },
+  {
+   "wpId": 882,
+   "link": "https://wrint.de/2012/03/10/tomorrow-come-wrintheit-fuffzehn/",
+   "date": "2012-03-10",
+   "title": "Tomorrow come: Wrintheit fuffzehn",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Wir werden die völlig neuartige, reaktionäre Unterhaltungsmatinee für mehr Wachstum und mit Moral, die fast alle Fragen wrintheitsgemäß und garantiert nicht zeitnah beantwortet, aufzeichnen am Sonntag, dem 11. März 2012 um 13.00 Uhr Den Chat gibt es auf freenode, channel #kleitung. Den Stream hat’s vermutlich hier. Und wer Fragen hat, mailt diese bitte an fragen wrint […]"
+  },
+  {
+   "wpId": 870,
+   "link": "https://wrint.de/2012/03/05/nsfw-46-karibische-latifundien/",
+   "date": "2012-03-05",
+   "title": "NSFW 46: Karibische Latifundien",
+   "cats": [
+    "Ankündigungen",
+    "NSFW"
+   ],
+   "excerpt": "Das Original im Fachblog. Hier steht nur mein Trinkgeldschwein."
+  },
+  {
+   "wpId": 866,
+   "link": "https://wrint.de/2012/03/02/soon-come-ferngesprache-xvii/",
+   "date": "2012-03-02",
+   "title": "Soon come: Ferngespräche XVII",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Der Versuch, mit fast allen von euch mal gesprochen zu haben, geht weiter am Donnerstag, dem 8. März 2012 ab 19.30 Uhr Zum Mitmachen, tragt euch ab Mittwochabend beim halbautomatischen Einbeinigen ein. Zum Livehören nehmt den Stream. Zum Chatten den Channel #kleitung auf Freenode. Noch Fragen? Anleitung lesen!"
+  },
+  {
+   "wpId": 849,
+   "link": "https://wrint.de/2012/02/25/soon-come-wrintheit-xiv/",
+   "date": "2012-02-25",
+   "title": "Soon come: Wrintheit XIV",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Ausgabe 14 der völlig neuartigen, reaktionären Unterhaltungsmatinee für mehr Wachstum und mit Moral, die fast alle Fragen wrintheitsgemäß und garantiert nicht zeitnah beantwortet, wird aufgezeichnet am Sonntag, dem 26. Februar 2012 um 13.00 Uhr Den Chat gibt es auf freenode, channel #kleitung. Den Stream dann vermutlich hier. Und wer Fragen hat, mailt diese bitte an […]"
+  },
+  {
+   "wpId": 844,
+   "link": "https://wrint.de/2012/02/22/nsfw-45-neurotisch-vorbelastet/",
+   "date": "2012-02-22",
+   "title": "NSFW 45 Neurotisch vorbelastet",
+   "cats": [
+    "Fremdsender",
+    "NSFW"
+   ],
+   "excerpt": "Hier steht nur mein Trinkgeldglas. Mitschnitt und Linkliste im Fachblog."
+  },
+  {
+   "wpId": 841,
+   "link": "https://wrint.de/2012/02/22/waldbiergarten/",
+   "date": "2012-02-22",
+   "title": "Waldbiergarten",
+   "cats": [
+    "Klänge"
+   ],
+   "excerpt": "Um ein Flattr-Plugin zu testen und als Vorgeschmack auf den Sommer: Der Waldbiergarten vom Anfang dieses Podcasts."
+  },
+  {
+   "wpId": 836,
+   "link": "https://wrint.de/2012/02/22/flattr-im-feed-instacast/",
+   "date": "2012-02-22",
+   "title": "Flattr im Feed (Instacast)",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Die Probleme mit meinem Feed hören nicht auf. Mittlerweile wird zwar der Flattr-Button angezeigt, wer mich aber im Instacast (was übrigens ein prima Podcast-Client ist) flattrn will, bekommt eine Fehlermeldung. Tim hatte mir zwar heute erklärt, was das Problem ist – irgendwas fehlt im XML, obwohl das Plugin es eigentlich reinschreiben sollte – hat aber […]"
+  },
+  {
+   "wpId": 828,
+   "link": "https://wrint.de/2012/02/22/kanibalen/",
+   "date": "2012-02-22",
+   "title": "Internetkanibalen! #mimimimi",
+   "cats": [
+    "Allgemein",
+    "Klänge"
+   ],
+   "excerpt": "Oder: Geil! Der JP hat das Wrintro geremixt \\o/"
+  },
+  {
+   "wpId": 806,
+   "link": "https://wrint.de/2012/02/18/zur-hulfe/",
+   "date": "2012-02-18",
+   "title": "Zur Hülfe!",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Anscheinend steht in meinem Feed, der Flattr-Button liege in https://wrint.de/wordpress/wp-content/plugins/flattr/img/flattr-badge-large.png Da liegt er aber nicht. Ich habe nichtmal ein Verzeichnis, das /wordpress/ heisst. Der Button liegt in https://wrint.de/wp-content/plugins/flattr/img/flattr-badge-large.png Kann mir von euch wer sagen, wie ich das repariert bekomme? Danke für eure Hilfeversuche. Ich habe das Plugin wieder rausgeworfen und warte einfach, bis jemand eins […]"
+  },
+  {
+   "wpId": 804,
+   "link": "https://wrint.de/2012/02/18/dubstep-ist-anders/",
+   "date": "2012-02-18",
+   "title": "Dubstep ist anders",
+   "cats": [
+    "Klänge"
+   ],
+   "excerpt": "Ihr gebt ja eh keine Ruhe. Darum gibt’s hier das zweifache Wrint-Outro zum Anhören oder verkligeln. Und weil ich mal irgendwo gehört habe, dass das iPhone keine Kligeltöne länger als 30 Sekunden kann (haha), habe ich das Dings hier nochmal ein wenig gekürzt, was dazu geführt hat, dass es etwas oller klingt. Aber Hauptsache iPhone, […]"
+  },
+  {
+   "wpId": 798,
+   "link": "https://wrint.de/2012/02/18/der-wrintelton-furs-telefon/",
+   "date": "2012-02-18",
+   "title": "Der Wrintelton fürs Telefon",
+   "cats": [
+    "Klänge",
+    "Podcast"
+   ],
+   "excerpt": "Nur der Dreiklang (oder wie man das nennt). Ohne D&B-Spur. Damit die Umwelt nicht genervt, sondern entspannt wird. Denn Musik ist Geschmackssache."
+  },
+  {
+   "wpId": 790,
+   "link": "https://wrint.de/2012/02/18/boah-zwei-buttons/",
+   "date": "2012-02-18",
+   "title": "Boah, zwei Buttons…",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich bitte um Entschuldigung. Hier stehen überall zwei Flattr-Buttons. Das liegt daran, dass ich bisher immer alle Buttons per Hand eingeknuppert und mir jetzt das WP-Plugin dazu installiert habe. Und falls ihr euch – wie ich – fragt, warum in machen Buttons „0“ steht: Das kommt daher, dass das Plugin nochmal alle Buttons neu erzeugt. […]"
+  },
+  {
+   "wpId": 786,
+   "link": "https://wrint.de/2012/02/17/spenden-furs-intro/",
+   "date": "2012-02-17",
+   "title": "Spenden fürs Intro",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Der Nico fragt mich gerade, wen man denn eigentlich für das Wrint-Intro flattrn soll. Das Intro kommt vom Oli. Der twittert zwar nix, hat aber einen Hut Account. Und ich hätte schon viel früher darauf hinweisen müssen. [Edit] Ich wurde auch gefragt, wer das Wrint-Grafiklogo gemacht hat. Das kommt vom Antonio. Sein Hut steht hier."
+  },
+  {
+   "wpId": 766,
+   "link": "https://wrint.de/2012/02/13/very-soon-come-wrintheit-xiii/",
+   "date": "2012-02-13",
+   "title": "Very soon come: Wrintheit XIII",
+   "cats": [
+    "Allgemein",
+    "Ankündigungen"
+   ],
+   "excerpt": "Huch! Ich habe voll vergessen, anzukündigen, dass die völlig neuartige, reaktionäre Unterhaltungsmatinee für mehr Wachstum (und mit Moral), die fast alle Fragen wrintheitsgemäß und garantiert nicht zeitnah beantwortet, heute stattfindet. Also am Montag, dem 13. Februar 2012 um 13.00 Uhr Den Chat gibt es auf freenode, channel #kleitung. Den Stream dann vermutlich hier. Und wer […]"
+  },
+  {
+   "wpId": 764,
+   "link": "https://wrint.de/2012/02/08/nsfw-44-wenn-die-quoten-lustig-sind/",
+   "date": "2012-02-08",
+   "title": "NSFW 44 – Wenn die Quoten lustig sind",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Mitschnitt und Protokoll hält das Fachblog bereit."
+  },
+  {
+   "wpId": 726,
+   "link": "https://wrint.de/2012/01/25/soon-come-ein-dutzend-wrintheit/",
+   "date": "2012-01-25",
+   "title": "Soon come: Ein Dutzend Wrintheit",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Die völlig neuartige, reaktionäre Unterhaltungsmatinee für mehr Wachstum, die fast alle Fragen wrintheitsgemäß und garantiert nicht zeitnah beantwortet, findet statt am Sonntag, dem 29. Januar 2012 um 11.30 Uhr Den Chat gibt es auf freenode, channel #kleitung. Den Stream dann hier (außer wenn ich wieder verkacke). Und wer Fragen hat, mailt diese bitte an fragen […]"
+  },
+  {
+   "wpId": 724,
+   "link": "https://wrint.de/2012/01/25/nsfw-43-das-rocheln-der-mona-lisa/",
+   "date": "2012-01-25",
+   "title": "NSFW 43 – Das Röcheln der Mona Lisa",
+   "cats": [
+    "NSFW"
+   ],
+   "excerpt": "Mitschnitt und -schrift im Fachblog."
+  },
+  {
+   "wpId": 713,
+   "link": "https://wrint.de/2012/01/15/soon-come-ferngesprache-xvi/",
+   "date": "2012-01-15",
+   "title": "Soon come: Ferngespräche XVI",
+   "cats": [
+    "Ankündigungen",
+    "Ferngespräche"
+   ],
+   "excerpt": "Der Versuch, mit möglichst vielen von euch mal gesprochen zu haben, geht weiter am Freitag, dem 20. Januar 2012 um 19.00 Uhr. Zum Mitmachen, tragt euch beim Einbeinigen ein. Zum Livehören nehmt den Stream. Zum Chatten den Channel #kleitung auf Freenode. Noch Fragen? Anleitung lesen! Und weil ich den Einbeinigen vor jeder Sendung immer leere, […]"
+  },
+  {
+   "wpId": 704,
+   "link": "https://wrint.de/2012/01/15/es-knistert/",
+   "date": "2012-01-15",
+   "title": "Es knistert!",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Mein Setup war bisher folgendes: Ich nehme das Skype-Signal und schicke es über eine USB-Soundkarte (ESI U24XL) an ein Mischpult (Behringer Xenyx 1204 USB). Im Pult mische ich mein Mikrophon dazu. Aus dem Pult schicke ich ein eigenbereinigtes Signal („N-1„) über die ESI zurück zu Skype und den Main Mix über einen zweiten USB-Weg in […]"
+  },
+  {
+   "wpId": 699,
+   "link": "https://wrint.de/2012/01/14/soon-come-die-olfte-wrintheit/",
+   "date": "2012-01-14",
+   "title": "Soon come: Die ölfte Wrintheit",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Die völlig neuartige, reaktionäre Unterhaltungsmatinee für mehr Wachstum, die fast alle Fragen wrintheitsgemäß und garantiert nicht zeitnah beantwortet, findet statt am Sonntag, dem 15. Januar 2012 um 11.30 Uhr hoffentlich 13.30 Uhr. Der feine Herr Semak war gestern sauf ist unpässlich. Den Chat gibt es auf freenode, channel #kleitung. Den Stream hier. Und wer Fragen […]"
+  },
+  {
+   "wpId": 691,
+   "link": "https://wrint.de/2012/01/09/nsfw042-gibts-das-auch-in-fellatio/",
+   "date": "2012-01-09",
+   "title": "NSFW042 Gibt’s das auch in Fellatio?",
+   "cats": [
+    "NSFW",
+    "Podcast"
+   ],
+   "excerpt": "Alles Nützliche und Unnütze gibt’s wie immer drüben im Fachblog."
+  },
+  {
+   "wpId": 682,
+   "link": "https://wrint.de/2012/01/06/wr035-ferngesprache-15-wellington/",
+   "date": "2012-01-06",
+   "title": "WR036 Ferngespräche 15 – Wellington",
+   "cats": [
+    "Ferngespräche",
+    "Podcast"
+   ],
+   "excerpt": "Die Shownotes (Zusammengetragen von: Gurkitier, Saibot, Jan Gießmann (@janzwitschert), Ben (@Barbarisater), @sohnvomgastwirt, antistrom und asterixhuetchen – vielen Dank!) 00:03 Oliver aus Ilmenau (@kenny277): Freiwillige Feuerwehr. Ilmenau, Oliver studiert Medientechnologie, Dienstgrade der Feuerwehr, Freiwilligen Feuerwehr, Hydraulische Spreizer und Scheren, B-Säule, Freiwillige Feuerwehrmänner sind dazu verpflichtet zu helfen, Alarmstufen, Brandklassen, Arten von Feuerlöschern, CO2-Feuerlöscher hinterlassen keine Schäden 00:26 Sebastian aus Überlingen (@Einor): Goldenhar-Syndrom. Operationshistorie: Gaumen-, Nasen-, Rückenmark-, Augenspaltenoperatione, Herzoperationen, Gesichtskorrekturen, demnächst Nasenkorrektur, Skoliose, Berufsbildungswerk, Technischer […]"
+  },
+  {
+   "wpId": 675,
+   "link": "https://wrint.de/2012/01/01/soon-come-ferngesprache-xv/",
+   "date": "2012-01-01",
+   "title": "Soon come: Ferngespräche XV",
+   "cats": [
+    "Ankündigungen",
+    "Ferngespräche"
+   ],
+   "excerpt": "Der Versuch, mit möglichst vielen von euch mal gesprochen zu haben, geht weiter am Freitag, dem 6. Januar 2012 um 19.00 Uhr. Zum Mitmachen, tragt euch beim Einbeinigen ein. Zum Livehören nehmt den Stream. Zum Chatten den Channel #kleitung auf Freenode. Noch Fragen? Anleitung lesen! Und weil ich den Einbeinigen vor jeder Sendung immer leere, […]"
+  },
+  {
+   "wpId": 664,
+   "link": "https://wrint.de/2011/12/28/manana-die-zehnte-wrintheit/",
+   "date": "2011-12-28",
+   "title": "Mañana: Die zehnte Wrintheit",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Die völlig neuartige, reaktionäre Unterhaltungsmatinee für mehr Freiheit, die fast alle Fragen wrintheitsgemäß und garantiert nicht zeitnah beantwortet wird von den feinen Herren Semak und Klein diffundiert und produziert werden am Donnerstag, dem 29. Dezember 2011 um 19.00 Den Chat gibt es auf freenode, channel #kleitung. Den Stream hier. Und wer Fragen hat, mailt diese […]"
+  },
+  {
+   "wpId": 659,
+   "link": "https://wrint.de/2011/12/20/nsfw-41-kommissarische-reichsregierung-gottingen/",
+   "date": "2011-12-20",
+   "title": "NSFW 41: Kommissarische Reichsregierung Göttingen",
+   "cats": [
+    "NSFW",
+    "Sendung"
+   ],
+   "excerpt": "Die letzte NSFW in diesem Jahr. Wie immer drüben im Fachblog."
+  },
+  {
+   "wpId": 657,
+   "link": "https://wrint.de/2011/12/19/fritten/",
+   "date": "2011-12-19",
+   "title": "Erstes Wrint-Hörertreffen: Es heisst Fritten!",
+   "cats": [
+    "Allgemein",
+    "Real Life"
+   ],
+   "excerpt": "Ich hätte Lust auf ein Hörertreffen in einer ordentlichen Friture. Zeit dazu hätte ich am Donnerstag, dem 22. Dezember 2011 am Nachmittag. Weil ich aber bis spätestens 20.00 Uhr wieder in Köln sein muss, sollte die Friture gut über die A4 erreichbar sein und vor allem nicht allzuweit im belgischen (oder notfalls auch holländischen) Inland […]"
+  },
+  {
+   "wpId": 651,
+   "link": "https://wrint.de/2011/12/11/dankeschon/",
+   "date": "2011-12-11",
+   "title": "Dankeschön!",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Am besten kann ich lustig Geschichten erzählen. Noch besser zusammen mit anderen. Am liebsten würde ich meinen Lebensunterhalt damit verdienen, Geschichten zu erzählen. Aus diversen Gründen habe ich das Podcasten zwar in der Hoffnung angefangen, damit ein Einkommen zu erzielen. Anders als Tim, habe ich allerdings nicht wirklich daran gegalubt, dass Wrint mir sonderlich mehr […]"
+  },
+  {
+   "wpId": 647,
+   "link": "https://wrint.de/2011/12/09/nsfw-40-liebe-und-hitler/",
+   "date": "2011-12-09",
+   "title": "NSFW 40: Liebe… und Hitler",
+   "cats": [
+    "NSFW",
+    "Podcast"
+   ],
+   "excerpt": "Mitschnitt und Sendungsnotizen in der entsprechenden Fachpublikation."
+  },
+  {
+   "wpId": 642,
+   "link": "https://wrint.de/2011/12/08/soon-come-die-neunte-wrintheit/",
+   "date": "2011-12-08",
+   "title": "Soon Come: Die neunte Wrintheit",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Die völlig neuartige, reaktionäre Unterhaltungsmatinee, in welcher die feinen Herren Semak und Klein fast alle Fragen wrintheitsgemäß und garantiert nicht zeitnah beantworten werden, findet statt am Sonntag, dem 11. Dezember 2011 ab 11.30 Uhr Wer es live hören möchte, findet hier den Stream und wer eine Frage einreichen möchte, benutzt bitte die Mailadresse fragen wrint […]"
+  },
+  {
+   "wpId": 632,
+   "link": "https://wrint.de/2011/11/20/wr031-die-achte-wrintheit-in-der-welt-der-frauen/",
+   "date": "2011-11-20",
+   "title": "WR031 Die achte Wrintheit – In der Welt der Frauen",
+   "cats": [
+    "Podcast",
+    "Wrintheit"
+   ],
+   "excerpt": "In der völlig neuartigen, reaktionären Unterhaltungsmatinee drehen sich der feine Herr Semak und ich diesmal um Taxis, Polanski, den nahen Tod, Zeitreisen, Fahrradfahren, Weihnachten, VWL, Atomstrom, Borderline, Geldverschwendung, Einschlafstörungen, die Berufswahl, die Zombieapokalypse und noch einiges mehr, wie den Shownotes zu entnehmen ist, die @saibot, Quimoniz, @sohnvomgastwirt und @Y_n_i_k angefertigt haben, wofür ich nicht genug […]"
+  },
+  {
+   "wpId": 624,
+   "link": "https://wrint.de/2011/11/15/nsfw-39-preise-den-hipster/",
+   "date": "2011-11-15",
+   "title": "NSFW 39 – Preise den Hipster",
+   "cats": [
+    "NSFW",
+    "Sendung"
+   ],
+   "excerpt": "Wer hören will, wie es klingt, wenn ich dringend Urlaub brauche, gleichzeitig zu unterspannt bin und astmabedingt die Luft verliere, findet alles nötige drüben im Fachblog. Freut euch nicht zu früh, es kommt zu keinem Eklat – ich bin einfach nur mies drauf 😉"
+  },
+  {
+   "wpId": 607,
+   "link": "https://wrint.de/2011/11/09/soon-come-die-siebte-wrintheit/",
+   "date": "2011-11-09",
+   "title": "Soon come: Die siebte Wrintheit und Fergespräche XII",
+   "cats": [
+    "Ankündigungen",
+    "Ferngespräche",
+    "Wrintheit"
+   ],
+   "excerpt": "Die völlig neuartige, reaktionäre Unterhaltungsmatinee, in welcher die feinen Herren Semak und Klein so ziemlich alle Fragen wrintheitsgemäß beantworten werden, findet statt am Donnerstag, dem 10. November 2011 ab 19.00 Uhr Wer es live hören möchte, findet hier den Stream, den Chat zu Wrint gibt es auf irc.freenode.net #kleitung und wer eine Frage einreichen möchte, […]"
+  },
+  {
+   "wpId": 595,
+   "link": "https://wrint.de/2011/11/03/soon-come-die-sechste-wrintheit/",
+   "date": "2011-11-03",
+   "title": "Soon come: Die sechste Wrintheit",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Die völlig neuartige, reaktionäre Unterhaltungsmatinee, in welcher die feinen Herren Semak und Klein fast alle Fragen wrintheitsgemäß beantworten werden, findet statt am Freitag, dem 4. November 2011 ab 12.00 Uhr Wer es live hören möchte, findet hier den Stream und wer eine Frage einreichen möchte, benutzt bitte die Mailadresse fragen wrint de."
+  },
+  {
+   "wpId": 590,
+   "link": "https://wrint.de/2011/11/03/soon-come-ferngesprache-xi/",
+   "date": "2011-11-03",
+   "title": "Soon come: Ferngespräche XI",
+   "cats": [
+    "Ankündigungen",
+    "Ferngespräche"
+   ],
+   "excerpt": "Der elfte Versuch, irgendwann mit allen von euch mal gesprochen zu haben, findet statt am Sonntag, dem 6. November 2011 um 15.30 Uhr. Inhaltliche Inspiration für einen Wochenrückblick (das war ja mal die ursprüngliche Idee der Ferngespräche. Aber wie es mit Plänen halt so ist…) gibt es beispielsweise bei der Tagesschau. Inspiration für persönliche Gespräche […]"
+  },
+  {
+   "wpId": 587,
+   "link": "https://wrint.de/2011/11/03/nsfw-38-der-homofurst/",
+   "date": "2011-11-03",
+   "title": "NSFW 38 Der Homofürst",
+   "cats": [
+    "NSFW",
+    "Podcast"
+   ],
+   "excerpt": "Mitschnitt und Mitschrift im Blog zur Sendung."
+  },
+  {
+   "wpId": 572,
+   "link": "https://wrint.de/2011/10/17/nsfw-folge-37-ficklicht-am-schwenkgelenk/",
+   "date": "2011-10-17",
+   "title": "NSFW Folge 37: Ficklicht am Schwenkgelenk",
+   "cats": [
+    "NSFW",
+    "Sendung"
+   ],
+   "excerpt": "Mitschnitt und Mitschrift drüben bei Tim."
+  },
+  {
+   "wpId": 566,
+   "link": "https://wrint.de/2011/10/16/soon-come-fergesprache-x-und-die-funfte-wrintheit/",
+   "date": "2011-10-16",
+   "title": "Soon Come: Ferngespräche X und die fünfte Wrintheit",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Der zehnte Teil des Versuches, mit allen von euch mal telefoniert zu haben, findet statt am Donnerstag, dem 20. Oktober 2011 um 19.00 Uhr Edit: Ich habe völlig vergessen, den Einebinigen anzupreisen. Er befindet sich hier. und die völlig neuartige, reaktionäre Unterhaltungsmatinee, in der die feinen Herren Semak und Klein alle Fragen wrintheitsgemäß beantworten feiert […]"
+  },
+  {
+   "wpId": 540,
+   "link": "https://wrint.de/2011/10/10/soon-come-die-vierte-wrintheit/",
+   "date": "2011-10-10",
+   "title": "Soon Come: Die vierte Wrintheit",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Folge vier der reaktionären Unterhaltungsmatinee, in welcher die feinen Herren Semak und Klein alle Fragen wrintheitsgemäß beantworten werden, findet statt am Freitag, dem 14. Oktober 2011 ab 11.30 Uhr Wer es live hören möchte, findet hier den Stream und wer eine Frage einreichen möchte, benutzt bitte die Mailadresse fragen wrint de."
+  },
+  {
+   "wpId": 538,
+   "link": "https://wrint.de/2011/10/10/soon-come-ferngesprache-volumen-ix/",
+   "date": "2011-10-10",
+   "title": "Soon Come: Ferngespräche Volumen IX",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Teil neun des Versuches, mit allen von euch mal gesprochen zu haben, findet statt am Freitag, dem 14. Oktober 2011 ab 18:3o Uhr Inhaltliche Inspiration für einen Wochenrückblick (das war die ursprüngliche Idee der Ferngespräche. Aber wie es mit Plänen halt so ist…) gibt es beispielsweise bei der Tagesschau. Inspiration für persönliche Gespräche findet ihr, […]"
+  },
+  {
+   "wpId": 529,
+   "link": "https://wrint.de/2011/10/06/soon-come-wissenswertes-uber-island/",
+   "date": "2011-10-06",
+   "title": "Soon Come: Wissenswertes über Island",
+   "cats": [
+    "Ankündigungen",
+    "Auslandsgespräche"
+   ],
+   "excerpt": "Nachdem wir NSFW nicht dadurch sprengen wollten, dass wir ausschließlich mit Christian über Island sprechen, gestatte ich mir, eine Wrint-Ausgabe mit einem – gegebenenfalls ausgedehnten – Telefonat nach und über Island und mit Christian zu bestreiten, das dann gleichzeitig auch ein prima Auftakt für die schon länger geplanten Auslandsgespräche ist. Los geht’s am Freitag, den […]"
+  },
+  {
+   "wpId": 526,
+   "link": "https://wrint.de/2011/10/05/nsfw-nummer-36-carlos-rodriguez/",
+   "date": "2011-10-05",
+   "title": "NSFW Nummer 36: Carlos Rodriguez",
+   "cats": [
+    "NSFW",
+    "Podcast"
+   ],
+   "excerpt": "Mitschnitt und Shownotes drüben bei Tim."
+  },
+  {
+   "wpId": 523,
+   "link": "https://wrint.de/2011/10/03/neue-podcast-feed-adresse/",
+   "date": "2011-10-03",
+   "title": "Neue Podcast-Feed-Adresse",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich habe die Adresse des Podcast-Feeds geändert. Mittels 301-Redirect, wie es in der Anleitung steht. Wenn ich alles richtig gemacht habe, sollten auch die alten Abos in iTunes und anderen Clients jetzt über Feedburner laufen. Allerdings bin ich zu doof, zu überprüfen, ob das auch wirklich so ist. Kann mir von euch wer erklären, wie […]"
+  },
+  {
+   "wpId": 505,
+   "link": "https://wrint.de/2011/09/27/soon-come-die-wrintheit-volumen-drei/",
+   "date": "2011-09-27",
+   "title": "Soon Come: Die Wrintheit Volumen Drei",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Folge drei der reaktionären Unterhaltungsmatinee, in welcher die feinen Herren Semak und Klein alle Fragen wrintheitsgemäß beantworten werden, findet statt am Sonntag, dem 2. Oktober 2011 ab 11.30 Uhr Wer es live hören möchte, findet hier den Stream und wer eine Frage einreichen möchte, benutzt bitte die Mailadresse fragen wrint de."
+  },
+  {
+   "wpId": 503,
+   "link": "https://wrint.de/2011/09/24/nsfw-folge-35-nobody-fucks-with-the-pope/",
+   "date": "2011-09-24",
+   "title": "NSFW Folge 35: Nobody Fucks With The Pope",
+   "cats": [
+    "Fremdsender",
+    "Podcast"
+   ],
+   "excerpt": "Mitschnitt und Mitschrift drüben bei Tim, der für NSFW eine eigene Domain eingelötet hat."
+  },
+  {
+   "wpId": 489,
+   "link": "https://wrint.de/2011/09/20/soon-come-ferngesprache-volumen-viii/",
+   "date": "2011-09-20",
+   "title": "Soon Come: Ferngespräche Volumen VIII",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Teil acht des Versuches, mit allen von euch mal gesprochen zu haben, findet statt am Donnerstag, dem 22. September 2011 ab 19:oo Uhr Inhaltliche Inspiration für einen Wochenrückblick (das war die ursprüngliche Idee der Ferngespräche. Aber wie es mit Plänen halt so ist…) gibt es beispielsweise bei der Tagesschau. Inspiration für persönliche Gespräche findet ihr, […]"
+  },
+  {
+   "wpId": 451,
+   "link": "https://wrint.de/2011/09/03/ich-hab-jetzt-ein-logo/",
+   "date": "2011-09-03",
+   "title": "Ich hab jetzt ein Logo!",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Tröte ftw! (for the wrint!) Vielen Dank Antonio! (flattrbar über seinen Twitteraccount @antonioradovcic) Und Dank allen übrigen Einsendern."
+  },
+  {
+   "wpId": 446,
+   "link": "https://wrint.de/2011/09/02/nsfwnummer-34-das-bild-hangt-schief/",
+   "date": "2011-09-02",
+   "title": "NSFWNummer 34: Das Bild hängt schief",
+   "cats": [
+    "Ankündigungen",
+    "Podcast"
+   ],
+   "excerpt": "Shownotes und Mitschnitt drüben bei Tim."
+  },
+  {
+   "wpId": 442,
+   "link": "https://wrint.de/2011/09/01/dem-anrufer-sein-equipment/",
+   "date": "2011-09-01",
+   "title": "Dem Anrufer sein Equipment",
+   "cats": [
+    "Allgemein",
+    "Ferngespräche"
+   ],
+   "excerpt": "Die Ferngespräche sind der Versuch, mit allen von euch mal gesprochen zu haben – und eure Geschichte(n) zu hören. Weil jeder eine Geschichte hat und die meisten davon es auch wert sind, erzählt und gehört zu werden. Ich werde immer wieder gefragt, welches Equipment sich denn anböte, um als Anrufer eine ordentliche Klangqualität zu liefern […]"
+  },
+  {
+   "wpId": 436,
+   "link": "https://wrint.de/2011/09/01/soon-come-sport-schauen-zwo-und-der-wrintheit-zweiter-teil/",
+   "date": "2011-09-01",
+   "title": "Soon come: Sport schauen zwo und der Wrintheit zweiter Teil",
+   "cats": [
+    "Ankündigungen",
+    "Wrintheit"
+   ],
+   "excerpt": "Die Herren Nicolas, der Tante Phil und ich werden am morgigen Freitag, dem 2. September 2011 gegen 20.45 Uhr dabei zusehen, wie Austerlitsch von Tomanien im Fußball vernichtend geschlagen wird. Das wird es dann auch zum Hören geben. Also das Zusehen, nicht das Schlagen. Und weil wir zuviel Angst vor der Contentmafiafirma haben, wird es […]"
+  },
+  {
+   "wpId": 410,
+   "link": "https://wrint.de/2011/08/26/soon-come-ferngesprache-volumen-vii/",
+   "date": "2011-08-26",
+   "title": "Soon come: Ferngespräche Volumen VII",
+   "cats": [
+    "Ankündigungen",
+    "Ferngespräche"
+   ],
+   "excerpt": "Teil sieben des Versuches, mit allen von euch mal gesprochen zu haben, findet statt am Am Montag, dem 29. August 2011 ab 18:oo Uhr Inhaltliche Inspiration für einen Wochenrückblick (das war die ursprüngliche Idee der Ferngespräche. Aber wie es mit Plänen halt so ist…) gibt es beispielsweise bei der Tagesschau. Inspiration für persönliche Gespräche findet […]"
+  },
+  {
+   "wpId": 398,
+   "link": "https://wrint.de/2011/08/14/soon-come-ferngesprache-vi/",
+   "date": "2011-08-14",
+   "title": "Soon come: Ferngespräche VI",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Teil sechs des Versuches, mit allen von euch mal gesprochen zu haben, findet statt am Am Donnerstag, dem 18. August 2011 ab 19:00Uhr Inhaltliche Inspiration für einen Wochenrückblick (das war die ursprüngliche Idee der Ferngespräche. Aber wie es mit Plänen halt so ist…) gibt es beispielsweise bei der Tagesschau. Inspiration für persönliche Gespräche findet ihr, […]"
+  },
+  {
+   "wpId": 395,
+   "link": "https://wrint.de/2011/08/14/nsfw-33-perkanat/",
+   "date": "2011-08-14",
+   "title": "NSFW 33: Perkanat",
+   "cats": [
+    "Fremdsender",
+    "Podcast"
+   ],
+   "excerpt": "Mitschnitt und Shownotes drüben bei Tim."
+  },
+  {
+   "wpId": 366,
+   "link": "https://wrint.de/2011/08/03/soon-some-ferngesprache-v/",
+   "date": "2011-08-03",
+   "title": "Soon some: Ferngespräche V",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Nach Nicolas ist jetzt auch der Richel zu krank zum Senden, so dass ich das Ortsgespräch mit ihm verschieben muss (voraussichtlich auf den 18. August). Das schafft Raum für einen weiteren Teil des Versuchs, mit jeder und jedem von euch zu sprechen. Am Donnerstag, 4. August 2011 ab 19:00Uhr Inhaltliche Inspiration für einen Wochenrückblick gibt […]"
+  },
+  {
+   "wpId": 355,
+   "link": "https://wrint.de/2011/07/30/demnachst-neu-die-wrintheit/",
+   "date": "2011-07-30",
+   "title": "Demnächst neu: Die Wrintheit",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Update: Nicolas hat es ernsthaft weggerissen, so daß wir verschieben müssen auf Mittwoch, den 10. August 2011 ab 15.oo Uhr. Eine neuartige Unterhaltungssendung, in welcher der feine Herr Nicolas und der feine Herr Holgi sich unterhalten und dabei eure Fragen zum Leben, dem Universum und dem ganzen Rest, möglichst unter Auslassung der 42, jedoch absolut […]"
+  },
+  {
+   "wpId": 351,
+   "link": "https://wrint.de/2011/07/27/haltet-durch-eventuell-wird-eine-sendung-daraus/",
+   "date": "2011-07-27",
+   "title": "Haltet durch! Eventuell wird eine Sendung draus.",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Falls ihr euch fragt, wann es die nächsten Ferngespräche geben wird: Ich weiß es selbst nicht so genau, denn ich habe momentan so viel um die Ohren, dass jeder Abend belegt ist. Allerdings werde ich am Samstagmittag in einem Hotel in der Lausitz sitzen und auf den Nachmittag warten. Falls da ordentliches Netz ist, würde […]"
+  },
+  {
+   "wpId": 348,
+   "link": "https://wrint.de/2011/07/26/nsfw-volumen-32-herr-petzenberger/",
+   "date": "2011-07-26",
+   "title": "NSFW Volumen 32: Herr Petzenberger",
+   "cats": [
+    "Podcast"
+   ],
+   "excerpt": "Mitschnitt und Shownotes drüben bei Tim."
+  },
+  {
+   "wpId": 335,
+   "link": "https://wrint.de/2011/07/22/ferngesprache-iv/",
+   "date": "2011-07-22",
+   "title": "Ferngespräche IV",
+   "cats": [
+    "Podcast"
+   ],
+   "excerpt": "Drei Stunden und zweiundvierzig Minuten voller Worte. Mit einem Knall in Oslo, einem antriebslosen Angerufenen, chinesischem Untergrund, den Eingeweiden der Sozen und selbsverwalteten Bürokraten. Diese Shownotes wurden zusammengetragen von: saibot (@saibot), Quimoniz, malefue (@malefue), annefresse (@claudiampel), keine-ahnung (@Ranlvor), fgbxl, mrhallodri, Gurkitier, koeart. Vielen Dank! Erster Anrufer (Thema: Explosion im Osloer Regierungsviertel / Leben in Norwegen; Name: […]"
+  },
+  {
+   "wpId": 331,
+   "link": "https://wrint.de/2011/07/22/korris-gesucht/",
+   "date": "2011-07-22",
+   "title": "Korris gesucht",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Nachdem das neulich so hübsch war, mit Florida zu telefonieren, bin ich selbstverständlich auf der Suche, nach dem, was die seriösen Medien „Auslandskorrespondenten“ nennen. Ich würde mich freuen, wenn diejenigen von euch, die irgendwo im Ausland sind, sich immer mal wieder melden und erzählen würden, wie die Welt aus der Perspektive eures Aufenthaltsortes aussieht. Von […]"
+  },
+  {
+   "wpId": 314,
+   "link": "https://wrint.de/2011/07/20/soon-come-ferngesprache-iv/",
+   "date": "2011-07-20",
+   "title": "Soon come: Ferngespräche IV",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Am Freitag, 22. Juli 2011 ab 19:00 18.00 Uhr Inhaltliche Inspiration für einen Wochenrückblick gibt es beispielsweise bei der Tagesschau. Inspiration für persönliche Gespräche findet ihr, indem ihr euch beispielsweise die Frage beantwortet, was ihr besonders gerne macht oder besonders gut könnt. Wie die Sendung funktioniert, steht rechts unter „anleitung ferngespräche“ – und sie funktioniert […]"
+  },
+  {
+   "wpId": 301,
+   "link": "https://wrint.de/2011/07/15/kl010011-ferngesprache-iii/",
+   "date": "2011-07-15",
+   "title": "KL010/011 Ferngespräche III",
+   "cats": [
+    "Podcast"
+   ],
+   "excerpt": "Nicht mehr rangekommen sind diesmal Peter und Christoph. Ihr seid herzlich eingeladen, bei der nächsten Sendung dabei zu sein. Shownotes: Diese Shownotes wurden zusammengetragen von: keine-ahnung, fgbxl, saibot (Twitter: @saibot), malefue,  Quimoniz, Matze,  kell0r, Bronte4, Sebastian,  itas, @frnkkpp, sowie 3 anonyme Autoren Und die sehr ausführlichen Shownotes gibt es nach dem Klick."
+  },
+  {
+   "wpId": 290,
+   "link": "https://wrint.de/2011/07/11/soon-come-ferngesprache-iii/",
+   "date": "2011-07-11",
+   "title": "Soon come: Ferngespräche III",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Am Freitag, 15. Juli 2011 ab 19:00 Uhr Wie es funktioniert, steht da rechts unter „anleitung ferngespräche“ – und es funktioniert nur, wenn ihr auch mitmacht. Stream dann hier, Chat unter freenode/#kleitung. Anmelden beim halbautomatischen Einbeinigen."
+  },
+  {
+   "wpId": 282,
+   "link": "https://wrint.de/2011/07/08/kl008-ferngesprache-ii/",
+   "date": "2011-07-08",
+   "title": "KL008 Ferngespräche II",
+   "cats": [
+    "Sendung"
+   ],
+   "excerpt": "Mit einem irritierten ITler auf dem Weg zwischen zwei Krankenhäusern, Berufsberatungsklugscheisserei, einem in Miami lebenden kubanischen Fluglotsendarsteller aus Dresden, Selbstgemacht elektrischer Musik, diversen Unzulänglichkeiten und dem Kollegen Richter. (Im übrigen habe ich die Shownotes verkackt. Bitte entschuldigt!) Marius konnte nicht schlafen. Und darum habe ich heute morgen eine Mail gefunden, in der folgende Sendungsnotizen standen […]"
+  },
+  {
+   "wpId": 259,
+   "link": "https://wrint.de/2011/07/06/soon-come-ferngesprache-ii/",
+   "date": "2011-07-06",
+   "title": "Soon come: Ferngespräche II",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Nachdem ich demokratisch beschlossen habe, dass das Regelmaß der Sendung im wesentlich dadurch vorgegeben wird, wie mein besseres Drittel Zeit, beziehungsweise keine Zeit, hat, es also nicht wirklich ein Regelmaß, aber doch den Willen gibt, die Ferngespräche eher gegen Ende der Woche zu treiben, beschließe ich hiermit, dass wir – wenn ihr Lust habt – […]"
+  },
+  {
+   "wpId": 255,
+   "link": "https://wrint.de/2011/07/06/wo-sind-eigentlich-folgen-ii-und-iii/",
+   "date": "2011-07-06",
+   "title": "Wo sind eigentlich Folgen II und III?",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Weil ich immer wieder gefragt werde: KL002 ist „Sport schauen“ und KL003 war eine kurze Testsendung, die hier gar nicht rumfliegt, aber trotzdem eine Nummer bekommen hat. Das Stolpern in den Sendungsnummern kommt daher, dass der Streamserver automatisch Nummern vergibt und ich anfangs zu blöd war, das so zu bedienen, dass die Sendungen auch in […]"
+  },
+  {
+   "wpId": 245,
+   "link": "https://wrint.de/2011/07/05/nsfw-volumen-31/",
+   "date": "2011-07-05",
+   "title": "NSFW Volumen 31",
+   "cats": [
+    "Sendung"
+   ],
+   "excerpt": "Mitschnitt und Sendungsnotizen gibt es drüben bei Tim. In dieser NSFW-Folge haben wir ein Anagramm versteckt!"
+  },
+  {
+   "wpId": 242,
+   "link": "https://wrint.de/2011/07/04/kommentar-idee/",
+   "date": "2011-07-04",
+   "title": "Kommentar-Idee",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich hätte gerne so eine Funktion wie bei Soundcloud, wo man zu einem bestimmten Zeitpunkt im Mitschnitt einen Kommentar abgeben kann. Das Kommentarthreading aber wahlweise als normaler Thread am Ende des entsprechenden Blogposts, oder aber unter dem jeweilgen Erstkommentar (mit so einem fesch zoomenden Fenster oder irgendwas weniger uncooles), das würde dann auf einer Übersicht […]"
+  },
+  {
+   "wpId": 238,
+   "link": "https://wrint.de/2011/07/03/kl006-lizenzen-fur-das-kunsthandwerk/",
+   "date": "2011-07-03",
+   "title": "KL006: Lizenzen für das Kunsthandwerk",
+   "cats": [
+    "Podcast",
+    "Sendung"
+   ],
+   "excerpt": "Heute in guter, oller Telefonqualität: Die Musikblogger Ronsens und Johannes plaudern mit mir – auf juristisch nicht haltbarem, leicht erhöhtem Stammtischniveau – darüber, welches Lizenzmodell für mein Blog und die Podcasts angebracht sein könnte – und wir kommen über diverse Abschweifungen zu einem simplen Ergebnis. Creative Commons, ZDF.kulturpalast verkauft EPK als Exklusiv-Interview, Greenpeace Star Wars-Campaign […]"
+  },
+  {
+   "wpId": 226,
+   "link": "https://wrint.de/2011/07/02/soon-come-kl-vi-lizenzen/",
+   "date": "2011-07-02",
+   "title": "Soon come: KL VI Lizenzen",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Fragt der Ronsens mich auf Twitter, unter was für einer Lizenz meine Inhalte hier stünden. Sag ich, dass ich mir darüber noch keine Gedanken gemacht hätte. Sagt er, dass das doch ein prima Anlaß sei, darüber mal coram publico zu sprechen. Sagt der Johannes, dass er da auch dabei sein wollen würde. Sag ich, dass […]"
+  },
+  {
+   "wpId": 214,
+   "link": "https://wrint.de/2011/07/01/kl005-ferngesprache-i/",
+   "date": "2011-07-01",
+   "title": "KL005: Ferngespräche I",
+   "cats": [
+    "Podcast",
+    "Sendung"
+   ],
+   "excerpt": "Eigentlich wollte ich nach zwei Stunden den Hammer fallen lassen. Wir hatten eh keine Themen mehr (haben wir ja nie). Dann ist es aber doch nochmal interessant geworden. Mit Fell und ungeschnitten (nur die Titelmusik musste ich ein wenig lauter machen…). Nicht rangekommen sind Spookey, Sebastian, ccxy, Tobi und Peter. Nix für ungt! Wenn ihr […]"
+  },
+  {
+   "wpId": 205,
+   "link": "https://wrint.de/2011/06/30/und-los/",
+   "date": "2011-06-30",
+   "title": "… und los!",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Ich habe gerade beschlossen, dass ich gerne morgen, also am Freitag, 1. Juli 2011 die erste sozusagen echte K-Leitung mit (einigen von) euch machen wollen würde. Und weil man Freitags ja vielleicht auch noch rausgehen will, fangen wir schon um 18.00 Uhr an – und schauen dann mal, wie weit wir kommen. Es soll ein […]"
+  },
+  {
+   "wpId": 198,
+   "link": "https://wrint.de/2011/06/20/nsfw-volumen-30-matecalypse/",
+   "date": "2011-06-20",
+   "title": "NSFW Volumen 30: Matecalypse",
+   "cats": [
+    "Podcast",
+    "Sendung"
+   ],
+   "excerpt": "Vor der Tür parkte ein Auto mit fünf Kisten Club-Mate hintendrin und wir löteten eine etwas kürzere, etwas ruhigere Sendung zusammen. Shownotes und Podcastlink bei Tim im Blog."
+  },
+  {
+   "wpId": 195,
+   "link": "https://wrint.de/2011/06/20/kl004-geld-und-quasigeld/",
+   "date": "2011-06-20",
+   "title": "KL004: Geld und Quasigeld",
+   "cats": [
+    "Podcast",
+    "Sendung"
+   ],
+   "excerpt": "Ich hatte ja gedacht, dass wir kaum mehr als eine Stunde brauchen dürften, um die Dinge anzusprechen, auf die Niels sich vorbereitet hatte. Es sind dann doch ein paar Minuten mehr – zu Lasten meiner Abendverabredung – geworden und wir haben trotzdem nicht über alles gesprochen, worüber wir hätten sprechen können. Aber immerhin über einiges. […]"
+  },
+  {
+   "wpId": 189,
+   "link": "https://wrint.de/2011/06/18/soon-come-wirtschaftgesprache-geld-und-quasigeld/",
+   "date": "2011-06-18",
+   "title": "Soon come: Wirtschaftgespräche „Geld und Quasigeld“",
+   "cats": [
+    "Ankündigungen"
+   ],
+   "excerpt": "Der Niels ist Ökonom, erklärt gerne Wirtschaft und hat nach den diversen Sendungen, die über Geld im allgemeinen und Bitcoin im besonderen schon stattgefunden haben, soviele Anmerkungen zu machen, dass wir uns gedacht haben: „Machen wir doch gleich noch eine Sendung zum Thema“. Ist ja schließlich genug Platz im Internet. Wenn nichts dazwischenkommt, senden wir […]"
+  },
+  {
+   "wpId": 184,
+   "link": "https://wrint.de/2011/06/14/nsfw029-nullpeter/",
+   "date": "2011-06-14",
+   "title": "NSFW029: Nullpeter",
+   "cats": [
+    "Sendung"
+   ],
+   "excerpt": "Über vier Stunden Pissverzäll an Pfingsten: NSFW Folge 29 ist fertig. Hier abzuholen."
+  },
+  {
+   "wpId": 169,
+   "link": "https://wrint.de/2011/06/11/background-noise/",
+   "date": "2011-06-11",
+   "title": "Background Noise",
+   "cats": [
+    "Fremdsender"
+   ],
+   "excerpt": "Weil es hier ja irgendwie mit Radio ist, wollte ich nur kurz darauf hinweisen, dass PlusFM ein wirklich sehr angenehmer Sender ist, der in keiner Hintergrundberieselung fehlen sollte. Zum Tanzen kann man ihn auch benutzen. Schade, dass es sowas nicht auf UKW gibt."
+  },
+  {
+   "wpId": 167,
+   "link": "https://wrint.de/2011/06/10/jetzt-auch-bei-itunes/",
+   "date": "2011-06-10",
+   "title": "Jetzt auch bei iTunes",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Kuck! Da!"
+  },
+  {
+   "wpId": 163,
+   "link": "https://wrint.de/2011/06/08/kl001-wirtschaftgesprache-groupon/",
+   "date": "2011-06-08",
+   "title": "KL001 Wirtschaftgespräche: Groupon",
+   "cats": [
+    "Podcast",
+    "Sendung"
+   ],
+   "excerpt": "Jaja, die Sendungnummern sind durcheinander. Das liegt an menschlichem Versagen. Meinem. Es gibt da so einen Wirtschaftsblogger, den ich gerne lese. Sein Name ist @egghat, sein Blog heisst „Die Wunderbare Welt der Wirtschaft“ und er hat sich mal Groupon angesehen. Eine Rabattgutschein-Firma, die demnächst an die Börse gehen und da möglichst viel Geld einsammeln will. […]"
+  },
+  {
+   "wpId": 161,
+   "link": "https://wrint.de/2011/06/08/verpackung-gesucht/",
+   "date": "2011-06-08",
+   "title": "Verpackung gesucht",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich habe festgestellt, dass ich gerne eine Standardverpackung für meine Sendungen hätte. Ein Intro und ein Outro. Beide nicht zu lang. Vielleicht 20 Sekunden oder kürzer. Am liebsten aus Musik oder wenigstens mit Musik. Die Sounds dürfen nicht zu aufdringlich sein. Idealerweise also ein kurzes, angenehmes, aber dennoch eindeutiges Stückchen Musik. So, dass man auch nach […]"
+  },
+  {
+   "wpId": 157,
+   "link": "https://wrint.de/2011/06/06/make-it-so/",
+   "date": "2011-06-06",
+   "title": "Make it so…",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich gebe ein Thema vor und sage, zu welcher Uhrzeit ich gerne live produzieren würde (am liebsten wäre mir, wir bekämen langfristig ein Regelmaß hin). Wer mit mir über das Thema sprechen mag, sagt bescheid. Dann rufe ich jeweils per Skype an. Frauen werden bevorzugt behandelt. Wollen Mehrere über dasselbe Thema sprechen, telefonieren wir grundsätzlich nacheinander. […]"
+  },
+  {
+   "wpId": 146,
+   "link": "https://wrint.de/2011/06/04/kl001s-sport-schauen/",
+   "date": "2011-06-04",
+   "title": "KL001s: Sport schauen",
+   "cats": [
+    "Podcast",
+    "Sendung"
+   ],
+   "excerpt": "Im Hintergrund lief Fußball, im Vordergrund haben wir dummes Zeug geredet, das kaum was mit Fußball zu tun hatte. Wir haben Bier getrunken, was viel mit Fußball zu tun hat (sagt jedenfalls der Günther Jauch immer) – und Tante Phil war live aus Wiensbaden zugeschaltet, hatte alles mit Fußball zu tun und hat die Sendung […]"
+  },
+  {
+   "wpId": 139,
+   "link": "https://wrint.de/2011/06/03/sport-schauen/",
+   "date": "2011-06-03",
+   "title": "Sport schauen",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "In Wien, der Hauptstadt des kotelettförmigen Gebietes da unter Deutschland wenn man auf die Karte guckt, findet heute um 20.30Uhr das 847. Länderspiel des DFB statt (Torverhältnis gesamt: 1885 zu 1002). Die deutsche Nationalmannschaft spielt gegen die Nationalmannschaft eines Landes, das nichtmal eigene Autos hat, dafür aber ordentlichen Kaffee selbst an schnöden Tankstellen zuzubereiten vermag […]"
+  },
+  {
+   "wpId": 135,
+   "link": "https://wrint.de/2011/06/03/213-things-skippy-is-no-longer-allowed-to-do-in-the-u-s-army/",
+   "date": "2011-06-03",
+   "title": "213 things Skippy is no longer allowed to do in the U.S. Army",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "6. … 7. Not allowed to add “In accordance with the prophesy” to the end of answers I give to a question an officer asks me. 8. …   (Aus den Kommentaren)"
+  },
+  {
+   "wpId": 133,
+   "link": "https://wrint.de/2011/06/03/in-ubereinstimmung-mit-der-prophezeihung/",
+   "date": "2011-06-03",
+   "title": "In Übereinstimmung mit der Prophezeihung",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "NSFW28 ist erschienen. Zum Download, als Torrent und mit Shownotes. Drüben bei Tim."
+  },
+  {
+   "wpId": 120,
+   "link": "https://wrint.de/2011/05/27/120/",
+   "date": "2011-05-27",
+   "title": "Zum Mars fliegen",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Neulich hatte ich in NSFW gesagt, dass ich selbst dann noch in ein Raumschiff zum Mars steigen würde, wenn sicher wäre, dass ich nicht zurückkommen kann. Dass ich nicht der Erste bin, der diesen Gedanken hat, war mir klar. Dank @Xjs weiss ich jetzt aber auch, dass es schon jemanden gegeben hat, der ein – […]"
+  },
+  {
+   "wpId": 116,
+   "link": "https://wrint.de/2011/05/25/n-1/",
+   "date": "2011-05-25",
+   "title": "N-1",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Es scheint, als bekäme ich mir dem neuen Mischpult das n-1-Problem in den Griff. Sogar das Problem, dass man ein Macbook Air mangels Line-In/Out-Buchsen nur unter Schmerzen zum Senden benutzen kann, lässt sich lösen. Im Gegensatz zum R24 ist das Behringer nämlich willens und in der Lage, seinen Main Mix per USB in den Rechner […]"
+  },
+  {
+   "wpId": 97,
+   "link": "https://wrint.de/2011/05/24/shownotes-bluemoon-24-mai-2011-pending/",
+   "date": "2011-05-24",
+   "title": "Sendungsnotizen vom 24. Mai 2011",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Wieder was gelernt: Nudossi wird in Winsen an der Luhe hergestellt und dann mit Tanklastern zur Abfüllung in Radebeul gefahren (sagt Achim). Iglhaut T1, Unimog, Portalachsen, Carsharing, DeinBus, Koenigsegg, Schweigespirale, Pagani Zonda, Top Gear, Samson C03U (Mikrophon), Die Sonntagsfahrer (Autopapst Keßler), Eidetik"
+  },
+  {
+   "wpId": 91,
+   "link": "https://wrint.de/2011/05/23/audio-setup/",
+   "date": "2011-05-23",
+   "title": "Audio-Setup",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Da fängste am senden und schon tun se dich fragen, womitte am senden bist. Mein, leicht dysfunktionales, weil unüberlegt gkauftes, Setup ist folgendes: Ein Zoom R24 Mischpult-Recorder-Gedöns Beyerdynamic DT297 Headsets Ein ESI U24XL USB-Audiointerface Ein Behringer HA400 Kopfhörerverstärker Und das ganze Gelöte hängt an einem Macbook Air. Und genau da fangen die Probleme an, denn […]"
+  },
+  {
+   "wpId": 71,
+   "link": "https://wrint.de/2011/05/23/shownotes-testsendung/",
+   "date": "2011-05-23",
+   "title": "Shownotes zur Un-Sendung KL000",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ein paar Links sind hängengeblieben Skatsprüche, Panzerfriedhof Rockensußra, Kabul Und wer sich diesen ganzen Wahnsinn tatsächlich mal anhören will (sind ja nur drei Stunden zusammenhangloses Geseiher oder so – haha!), folgt den Links vom @epirat…"
+  },
+  {
+   "wpId": 64,
+   "link": "https://wrint.de/2011/05/22/knisterleitung/",
+   "date": "2011-05-22",
+   "title": "Knisterleitung",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Ich habe heute abend mal eine Testsendung gemacht. Dabei haben wir hauptsächlich festgestellt, dass mein Audiosetup nicht wirklich dazu taugt, eine kleine Live-Talk-Sendung via Skype zu produzieren. Weil ich anscheinend kein n-1 mit meinem Zoom R24 machen kann. Ich gehe mal davon aus, dass ich im Laufe der Woche Equipment haben werde, mit dem sich […]"
+  },
+  {
+   "wpId": 21,
+   "link": "https://wrint.de/2011/05/22/langeweile-wurst/",
+   "date": "2011-05-22",
+   "title": "Langeweile, Wurst",
+   "cats": [
+    "Allgemein"
+   ],
+   "excerpt": "Am Wochenende war im Tempelhofer Park die „Challenge Bibendum“. Gegen Eintritt konnte man sich über neue Mobilitäts- und Antriebskonzepte informieren. Strom, Wasserstoff und so altes Zeuchs. Nicolas und ich haben uns durch die Aussicht ködern lassen, mit Elektroautos rumfahren zu dürfen. Stattdessen haben wir uns fürchterlich gelangweilt, eine Wurst gegessen und einen Recorder mitlaufen lassen."
+  }
+ ]
+}

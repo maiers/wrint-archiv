@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Podcast-Feeds</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--line:#e4e3dc;--acc:#c2410c}
+@media(prefers-color-scheme:dark){:root{--bg:#161614;--fg:#ecebe5;--mut:#a09f97;--card:#1f1f1c;--line:#33332f;--acc:#fb923c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px 48px}
+h1{margin:24px 0 4px;font-size:1.6rem}
+.sub{color:var(--mut);margin:0 0 20px}
+a{color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;border-top:4px solid var(--c,var(--acc))}
+.card .pic{aspect-ratio:1;background:var(--line) center/cover no-repeat;display:flex;align-items:flex-end}
+.card .pic.none{align-items:center;justify-content:center;font-weight:700;padding:8px;text-align:center}
+.card .body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h2{margin:0;font-size:1rem;line-height:1.3}
+.meta{color:var(--mut);font-size:.85rem}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.acts a,.acts button{font:inherit;font-size:.85rem;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:3px 10px;cursor:pointer;text-decoration:none}
+.acts a.rss{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.acts a:hover,.acts button:hover{border-color:var(--acc)}
+.help{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 18px;font-size:.92rem}
+.help p{margin:0}
+p.credit{color:var(--mut);font-size:.85rem;margin:24px 0 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p><a href="./">← Archiv</a></p>
+<h1>Podcast-Feeds</h1>
+<p class="sub">Ein Feed pro Rubrik, zum Abonnieren in jedem Podcast-Player.</p>
+<div class="help"><p>Link kopieren und im Player über „Podcast per URL hinzufügen“ einfügen. Ein Klick auf „RSS“ öffnet nur die XML-Datei. Die Feeds enthalten alle Folgen der Rubrik. Nur „Alle“ ist auf die neuesten 200 begrenzt.</p></div>
+<div class="grid" id="grid"></div>
+<p class="credit">Built by <a href="https://www.comci-technology.de/" target="_blank" rel="noopener">comci-technology.de</a></p>
+</div>
+<script>
+const NOISE=new Set(['Podcast','Podcast_Alles_Kurzfeed','Allgemein','Ankündigungen']);
+const get=(u,d)=>fetch(u).then(r=>r.ok?r.json():d).catch(()=>d);
+Promise.all([get('feeds/index.json',{}),get('data/episodes.json',[]),get('data/colors.json',{})]).then(([F,EPS,COL])=>{
+  const art={};
+  for(const e of EPS){const im=e.img||e.thumb;if(!im)continue;for(const s of e.series)if(!NOISE.has(s)&&!art[s])art[s]=im}
+  const dark=matchMedia('(prefers-color-scheme:dark)').matches;
+  const names=Object.keys(F).filter(k=>k!=='*').sort((a,b)=>F[b].count-F[a].count);
+  const grid=document.getElementById('grid');
+  if(!names.length){grid.textContent='Keine Feeds gefunden.';return}
+  for(const k of ['*',...names]){
+    const f=F[k],all=k==='*',name=all?'Alle Folgen':k,url=new URL(f.file,location.href).href;
+    const c=document.createElement('article');c.className='card';
+    if(COL[k])c.style.setProperty('--c',dark?COL[k].dark:COL[k].light);
+    const pic=document.createElement('div');pic.className='pic';
+    if(art[k])pic.style.backgroundImage=`url("${art[k]}")`;else{pic.classList.add('none');pic.textContent=name}
+    const b=document.createElement('div');b.className='body';
+    const h=document.createElement('h2');h.textContent=name;
+    const m=document.createElement('div');m.className='meta';m.textContent=f.count+' Folgen'+(all?' (die neuesten)':'');
+    const acts=document.createElement('div');acts.className='acts';
+    const rss=document.createElement('a');rss.className='rss';rss.href=f.file;rss.textContent='RSS';
+    const cp=document.createElement('button');cp.type='button';cp.textContent='Link kopieren';
+    cp.onclick=async()=>{try{await navigator.clipboard.writeText(url);cp.textContent='Kopiert ✓'}catch{prompt('Feed-Adresse',url)}setTimeout(()=>cp.textContent='Link kopieren',1500)};
+    acts.append(rss,cp);
+    if(!all){const v=document.createElement('a');v.href='./#s='+encodeURIComponent(k);v.textContent='Folgen';acts.append(v)}
+    b.append(h,m,acts);c.append(pic,b);grid.append(c);
+  }
+});
+</script>
+</body>
+</html>

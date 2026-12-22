@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WRINT Archiv: Lücken</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:900px;margin:0 auto;padding:16px}li{margin:2px 0}</style></head>
+<body><p><a href="./">← Archiv</a></p><h1>Lücken im Archiv</h1>
+<h2>Fehlende Nummern (WR-Nummern ohne Eintrag auf archive.org)</h2><p id="m"></p>
+<h2>Beiträge auf wrint.de ohne passenden Eintrag auf archive.org</h2><p>Teils Ankündigungen oder Titel, die abweichen, daher nur ein Hinweis.</p><ul id="w"></ul>
+<script>
+fetch('data/gaps.json').then(r=>r.json()).then(g=>{
+ document.getElementById('m').textContent=g.missingNumbers.map(n=>'WR'+n).join(', ');
+ document.getElementById('w').innerHTML=g.wpOnly.map(p=>`<li>${p.date} <a href="${p.link}">${p.title.replace(/</g,'&lt;')}</a> <small>${p.cats.join(', ')}</small></li>`).join('');
+});
+</script><p style="color:#6b6b66;font-size:.85rem;margin-top:24px">Built by <a href="https://www.comci-technology.de/" target="_blank" rel="noopener">comci-technology.de</a></p></body></html>
