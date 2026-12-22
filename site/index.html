@@ -14,7 +14,7 @@ header,main{max-width:900px;margin:0 auto;padding:0 16px}
 h1{margin:24px 0 4px;font-size:1.6rem}
 .sub{color:var(--mut);margin:0 0 16px}
 .ctl{display:grid;grid-template-columns:1fr;gap:8px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
-@media(min-width:640px){.ctl{grid-template-columns:2fr 1.2fr 1fr 1fr}}
+@media(min-width:640px){.ctl{grid-template-columns:2fr 1.2fr 1fr 1fr 1fr}}
 input,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
 .count{color:var(--mut);font-size:.9rem;margin:8px 0}
 .ep{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px}
@@ -22,6 +22,9 @@ input,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:
 .cov img{display:block;width:64px;height:64px;border-radius:6px;object-fit:cover;background:var(--line)}
 .cov .num{display:block;margin-top:4px;font-size:.72rem;color:var(--mut);font-variant-numeric:tabular-nums}
 .ep h2{font-size:1.02rem;margin:0}
+.ep.st-new .num::before{content:"";display:inline-block;width:.5em;height:.5em;border-radius:50%;background:var(--acc);margin-right:.35em;vertical-align:.05em}
+.ep.st-done .num::before{content:"✓ "}
+.ep.st-done .cov img,.ep.st-done h2{opacity:.6}
 .meta{color:var(--mut);font-size:.85rem}
 .tag.tg{border-style:dashed}
 #tagchip{font-size:.85rem}
@@ -108,6 +111,7 @@ footer{max-width:900px;margin:24px auto;padding:0 16px;color:var(--mut);font-siz
  <input id="q" type="search" aria-label="Suche in Titel, Personen und Beschreibungen" placeholder="Suche in Titel, Personen, Beschreibungen …">
  <select id="series" aria-label="Rubrik"></select>
  <select id="year" aria-label="Jahr"></select>
+ <select id="state" aria-label="Status"><option value="">Alle Folgen</option><option value="new">Ungehört</option><option value="part">Angefangen</option><option value="done">Gehört</option></select>
  <select id="sort" aria-label="Sortierung"><option value="new">Neueste zuerst</option><option value="old">Älteste zuerst</option></select>
 </div>
 <div class="count"><span id="count" role="status"></span> <button id="reset" type="button" hidden>✕ Filter zurücksetzen</button> <button id="tagchip" type="button" hidden></button> <a id="rss" href="#" hidden>RSS</a></div>
@@ -171,23 +175,23 @@ fetch('data/episodes.json').then(r=>r.json()).then(d=>{
   const ys=[...new Set(EPS.map(e=>e.year))].sort().reverse();
   $('year').innerHTML='<option value="">Alle Jahre</option>'+ys.map(y=>`<option>${y}</option>`).join('');
   const h=new URLSearchParams(location.hash.slice(1));
-  $('q').value=h.get('q')||'';$('series').value=h.get('s')||'';$('year').value=h.get('y')||'';tagSel=h.get('t')||'';
+  $('q').value=h.get('q')||'';$('series').value=h.get('s')||'';$('year').value=h.get('y')||'';$('state').value=h.get('p')||'';tagSel=h.get('t')||'';
   update();
 });
 
 function update(){
-  const terms=fold($('q').value).split(/\s+/).filter(Boolean),s=$('series').value,y=$('year').value;
-  view=EPS.filter(e=>(!s||e.sr.includes(s))&&(!tagSel||e.tg.includes(tagSel))&&(!y||e.year===y)&&terms.every(t=>e.hay.includes(t)));
+  const terms=fold($('q').value).split(/\s+/).filter(Boolean),s=$('series').value,y=$('year').value,st=$('state').value;
+  view=EPS.filter(e=>(!s||e.sr.includes(s))&&(!st||epState(e)===st)&&(!tagSel||e.tg.includes(tagSel))&&(!y||e.year===y)&&terms.every(t=>e.hay.includes(t)));
   if($('sort').value==='old')view=view.slice().reverse();
   const p=new URLSearchParams();
-  if($('q').value)p.set('q',$('q').value);if(s)p.set('s',s);if(tagSel)p.set('t',tagSel);if(y)p.set('y',y);
+  if($('q').value)p.set('q',$('q').value);if(s)p.set('s',s);if(tagSel)p.set('t',tagSel);if(y)p.set('y',y);if(st)p.set('p',st);
   history.replaceState(null,'','#'+p);
   document.querySelectorAll('.tile').forEach(t=>{const on=t.dataset.s===s;t.classList.toggle('on',on);
     if(on){const c=$('tiles'),l=t.offsetLeft-c.offsetLeft;if(l<c.scrollLeft||l+t.offsetWidth>c.scrollLeft+c.clientWidth)c.scrollTo({left:l-16,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}});
   const f=FEEDS[s||'*'];
   $('rss').hidden=!f;
   if(f){$('rss').href=f.file;$('rss').textContent='RSS'+(s?'':' (neueste 200)');$('rss').title=(s?'Alle Folgen der Rubrik '+s:'Die neuesten Folgen')+' als Podcast-Feed'+((s&&($('q').value||y))?' (Suche und Jahr werden nicht berücksichtigt)':'')}
-  $('reset').hidden=!($('q').value||s||y||tagSel);
+  $('reset').hidden=!($('q').value||s||y||st||tagSel);
   $('tagchip').hidden=!tagSel;$('tagchip').textContent='Tag: '+tagSel+' ✕';
   $('count').textContent=view.length+' Folgen';
   $('list').innerHTML='';shown=0;more();
@@ -201,15 +205,15 @@ function more(){
   const frag=document.createDocumentFragment(),fresh=[];
   for(const e of view.slice(shown,shown+PAGE)){
     const d=document.createElement('article');d.className='ep';
-    const mins=e.secs?Math.round(e.secs/60)+' min · ':'';
+    const mins=e.secs?Math.round(e.secs/60)+' min':'';
     d.innerHTML=`<div class="cov"><img loading="lazy" ${e.img?`src="${e.img}"`:''} alt="">${e.num!=null?`<span class="num" aria-hidden="true">WR${e.num}</span>`:''}</div>
     <div style="flex:1;min-width:0"><h2>${e.num!=null?`<span class="sr">WR${e.num}: </span>`:''}${hl(e.title)}</h2>
-    <div class="meta">${e.approx?'ca. ':''}${e.date} · ${mins}${e.guests.length?'mit '+hl(e.guests.join(', ')):''}</div>
+    <div class="meta">${[(e.approx?'ca. ':'')+e.date,mins,e.guests.length?'mit '+hl(e.guests.join(', ')):''].filter(Boolean).join(' · ')}</div>
     <div>${e.sr.map(s=>`<button type="button" class="tag" data-s="${esc(s)}">${esc(s)}</button>`).join('')}${e.tg.map(t=>`<button type="button" class="tag tg" data-t="${esc(t)}">#${esc(t)}</button>`).join('')}</div>
     ${e.desc?`<p class="desc clamp">${hl(e.desc)}</p><button class="more" type="button" hidden>Mehr anzeigen</button>`:''}
     <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-    ${e.audio?`<button class="play"><span aria-hidden="true">▶</span> Abspielen<span class="sr"> – ${esc(e.title)}</span></button><a href="${e.audio}" download>MP3</a>`:'<span class="meta">kein Audio auf archive.org</span>'}
-    <a href="https://archive.org/details/${e.id}">archive.org</a>${e.wp?` · <a href="${e.wp}">${new URL(e.wp).hostname.replace(/^www\./,'')}</a>`:''}${e.alt?` · weitere Version: ${e.alt.map((a,i)=>`<a href="https://archive.org/details/${a.id}">${i+2}</a>`).join(' ')}`:''}<span class="done" hidden>✓ gehört</span></div>
+    ${e.audio?`<button class="play"><span class="pi" aria-hidden="true">▶</span> <span class="pl">Abspielen</span><span class="sr"> – ${esc(e.title)}</span></button><a href="${e.audio}" download>MP3</a>`:'<span class="meta">kein Audio auf archive.org</span>'}
+    <a href="https://archive.org/details/${e.id}">archive.org</a>${e.wp?` · <a href="${e.wp}">${new URL(e.wp).hostname.replace(/^www\./,'')}</a>`:''}${e.alt?` · weitere Version: ${e.alt.map((a,i)=>`<a href="https://archive.org/details/${a.id}">${i+2}</a>`).join(' ')}`:''}<span class="done sr" hidden>✓ gehört</span></div>
     <div class="prog"><i></i></div></div>`;
     d.dataset.id=e.id;paintProg(d,e);if(cur&&cur.id===e.id)d.classList.add('cur');
     d.querySelector('.play')?.addEventListener('click',()=>{queue=view.filter(x=>x.audio);play(e)});
@@ -236,10 +240,13 @@ function paintProg(d,e){
   const done=lsGet('done:'+e.id),pos=+lsGet('pos:'+e.id)||0,pr=d.querySelector('.prog');
   d.querySelector('.done').hidden=!done;
   const f=!done&&e.secs&&pos>5?Math.min(1,pos/e.secs):0;
+  d.classList.toggle('st-done',!!done);d.classList.toggle('st-part',!done&&pos>5);d.classList.toggle('st-new',!done&&!(pos>5));
+  const pl=d.querySelector('.pl');if(pl){pl.textContent=done?'Nochmal hören':f&&e.secs>pos?'Fortsetzen · noch '+Math.max(1,Math.round((e.secs-pos)/60))+' min':'Abspielen';d.querySelector('.pi').textContent=done?'↺':'▶'}
   pr.style.display=f?'block':'none';pr.firstChild.style.width=f*100+'%';
 }
 const repaint=e=>{const d=document.querySelector(`.ep[data-id="${CSS.escape(e.id)}"]`);if(d)paintProg(d,e)};const SPEEDS=[1,1.25,1.5,1.75,2,0.8];
 const fmt=t=>{t=Math.max(0,Math.round(t));const h=Math.floor(t/3600),m=Math.floor(t%3600/60),s=t%60;return(h?h+':'+String(m).padStart(2,'0'):m)+':'+String(s).padStart(2,'0')};
+const epState=e=>lsGet('done:'+e.id)?'done':(+lsGet('pos:'+e.id)||0)>5?'part':'new';
 const lsGet=k=>{try{return localStorage.getItem(k)}catch{return null}},lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 function play(e){
   document.querySelectorAll('.ep.cur').forEach(x=>x.classList.remove('cur'));
@@ -304,8 +311,8 @@ $('au').addEventListener('ended',()=>{
 });
 $('au').addEventListener('play',()=>{if(cur&&lsGet('done:'+cur.id)){try{localStorage.removeItem('done:'+cur.id)}catch{}repaint(cur)}});
 $('tagchip').onclick=()=>{tagSel='';update()};
-$('reset').onclick=()=>{tagSel='';$('q').value='';$('series').value='';$('year').value='';update();$('q').focus()};
-['q','series','year','sort'].forEach(i=>$(i).addEventListener('input',update));
+$('reset').onclick=()=>{tagSel='';$('q').value='';$('series').value='';$('year').value='';$('state').value='';update();$('q').focus()};
+['q','series','year','state','sort'].forEach(i=>$(i).addEventListener('input',update));
 fetch('data/meta.json').then(r=>r.ok?r.json():null).catch(()=>null).then(m=>{
   if(!m||!m.scannedAt)return;const d=new Date(m.scannedAt);if(isNaN(d))return;
   const t=d.toLocaleString('de-DE',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'});
