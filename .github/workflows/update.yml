@@ -11,7 +11,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["site/*.html"]
+    paths: ["site/*.html", "site/*.js"]
 
 permissions:
   contents: write

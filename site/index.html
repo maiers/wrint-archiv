@@ -151,6 +151,7 @@ footer{max-width:900px;margin:24px auto;padding:0 16px;color:var(--mut);font-siz
  <audio id="au" preload="metadata"></audio>
 </div></div>
 <script>
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 const NOISE=new Set(['Podcast','Podcast_Alles_Kurzfeed','Allgemein','Ankündigungen']);
 const $=id=>document.getElementById(id);
 const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
