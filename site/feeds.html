@@ -6,8 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Podcast-Feeds</title>
 <style>
-:root{--bg:#fafaf7;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--line:#e4e3dc;--acc:#c2410c}
-@media(prefers-color-scheme:dark){:root{--bg:#161614;--fg:#ecebe5;--mut:#a09f97;--card:#1f1f1c;--line:#33332f;--acc:#fb923c}}
+:root{--bg:#fafaf7;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--line:#e4e3dc;--acc:#c2410c;--on-acc:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#161614;--fg:#ecebe5;--mut:#a09f97;--card:#1f1f1c;--line:#33332f;--acc:#fb923c;--on-acc:#161614}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
 .wrap{max-width:1100px;margin:0 auto;padding:0 16px 48px}
@@ -23,7 +23,7 @@ a{color:var(--acc)}
 .meta{color:var(--mut);font-size:.85rem}
 .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
 .acts a,.acts button{font:inherit;font-size:.85rem;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:3px 10px;cursor:pointer;text-decoration:none}
-.acts a.rss{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.acts a.rss{background:var(--acc);border-color:var(--acc);color:var(--on-acc);font-weight:600}
 .acts a:hover,.acts button:hover{border-color:var(--acc)}
 .help{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 18px;font-size:.92rem}
 .help p{margin:0}
@@ -31,14 +31,14 @@ p.credit{color:var(--mut);font-size:.85rem;margin:24px 0 0}
 </style>
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
 <p><a href="./">← Archiv</a></p>
 <h1>Podcast-Feeds</h1>
 <p class="sub">Ein Feed pro Rubrik, zum Abonnieren in jedem Podcast-Player.</p>
 <div class="help"><p>Link kopieren und im Player über „Podcast per URL hinzufügen“ einfügen. Ein Klick auf „RSS“ öffnet nur die XML-Datei. Die Feeds enthalten alle Folgen der Rubrik. Nur „Alle“ ist auf die neuesten 200 begrenzt.</p></div>
 <div class="grid" id="grid"></div>
 <p class="credit">Built by <a href="https://www.comci-technology.de/" target="_blank" rel="noopener">comci-technology.de</a></p>
-</div>
+</main>
 <script>
 const NOISE=new Set(['Podcast','Podcast_Alles_Kurzfeed','Allgemein','Ankündigungen']);
 const get=(u,d)=>fetch(u).then(r=>r.ok?r.json():d).catch(()=>d);

@@ -6,8 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Inoffizielles WRINT Archiv</title>
 <style>
-:root{--bg:#fafaf7;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--line:#e4e3dc;--acc:#c2410c}
-@media(prefers-color-scheme:dark){:root{--bg:#161614;--fg:#ecebe5;--mut:#a09f97;--card:#1f1f1c;--line:#33332f;--acc:#fb923c}}
+:root{--bg:#fafaf7;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--line:#e4e3dc;--acc:#c2410c;--on-acc:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#161614;--fg:#ecebe5;--mut:#a09f97;--card:#1f1f1c;--line:#33332f;--acc:#fb923c;--on-acc:#161614}}
 *{box-sizing:border-box}
 body{overflow-x:clip;margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;padding-bottom:90px}
 header,main{max-width:900px;margin:0 auto;padding:0 16px}
@@ -29,7 +29,7 @@ input,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:
 .more[hidden]{display:none}
 .desc.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:4px 10px;cursor:pointer}
-button.play{background:var(--acc);color:#fff;border-color:var(--acc)}
+button.play{background:var(--acc);color:var(--on-acc);border-color:var(--acc)}
 a{color:var(--acc)}
 #reset{margin-left:6px;padding:2px 10px;font-size:.85rem}
 #reset[hidden]{display:none}
@@ -86,25 +86,32 @@ mark{background:#fde68a;color:#000}
  #bar .adv{order:1;flex:1;justify-content:flex-end}
  #bar .play-button{order:0}
 }
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);color:var(--fg);padding:6px 12px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+#list:focus{outline:none}
+#bar .progress:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 footer{max-width:900px;margin:24px auto;padding:0 16px;color:var(--mut);font-size:.85rem}
 </style>
 </head>
 <body>
+<a class="skip" href="#list">Zu den Folgen springen</a>
 <header>
 <h1>Inoffizielles WRINT Archiv</h1>
 <p class="sub">Alle Gespräche von <a href="https://wrint.de/">wrint.de</a>, durchsuchbar · <a href="feeds.html">Feeds</a> · <a href="stats.html">Statistik</a>. Audio liegt auf <a href="https://archive.org/search?query=creator%3A%22Holger+Klein%22">archive.org</a>.</p>
 <div id="tiles"></div>
 <div class="ctl">
- <input id="q" type="search" placeholder="Suche in Titel, Gästen, Beschreibung …" autofocus>
- <select id="series"></select>
- <select id="year"></select>
- <select id="sort"><option value="new">Neueste zuerst</option><option value="old">Älteste zuerst</option></select>
+ <input id="q" type="search" aria-label="Suche in Titel, Gästen und Beschreibung" placeholder="Suche in Titel, Gästen, Beschreibung …">
+ <select id="series" aria-label="Rubrik"></select>
+ <select id="year" aria-label="Jahr"></select>
+ <select id="sort" aria-label="Sortierung"><option value="new">Neueste zuerst</option><option value="old">Älteste zuerst</option></select>
 </div>
-<div class="count"><span id="count"></span> <button id="reset" type="button" hidden>✕ Filter zurücksetzen</button> <button id="tagchip" type="button" hidden></button> <a id="rss" href="#" hidden>RSS</a></div>
+<div class="count"><span id="count" role="status"></span> <button id="reset" type="button" hidden>✕ Filter zurücksetzen</button> <button id="tagchip" type="button" hidden></button> <a id="rss" href="#" hidden>RSS</a></div>
 </header>
-<main id="list"></main>
+<main id="list" tabindex="-1"></main>
 <footer>Inoffizielles Archiv. Inhalte unter <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/de/">CC BY-NC-SA 3.0 DE</a>. <a href="feeds.html">Feeds</a> · <a href="stats.html">Statistik</a> · <a href="gaps.html">Lücken im Archiv</a> · <a href="https://github.com/maiers/wrint-archiv" target="_blank" rel="noopener">Quellcode &amp; Daten auf GitHub</a> · Built by <a href="https://www.comci-technology.de/" target="_blank" rel="noopener">comci-technology.de</a></footer>
-<div id="bar"><div class="pp">
+<div id="bar" role="region" aria-label="Audio-Player"><div class="pp">
  <div class="head">
   <img id="bimg" alt="">
   <div class="basic">
@@ -112,7 +119,7 @@ footer{max-width:900px;margin:24px auto;padding:0 16px;color:var(--mut);font-siz
    <div class="sub2" id="bm"></div>
   </div>
   <div class="menu">
-   <button class="ib spd" id="spd" title="Geschwindigkeit" aria-label="Geschwindigkeit">1x</button>
+   <button class="ib spd" id="spd" title="Geschwindigkeit" aria-label="Geschwindigkeit 1x">1x</button>
    <a class="ib" id="bdl" title="MP3 herunterladen" aria-label="MP3 herunterladen" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg></a>
    <a class="ib" id="bar-wp" target="_blank" rel="noopener" title="Auf wrint.de" aria-label="Auf wrint.de"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg></a>
    <button class="ib" id="bclose" title="Schließen" aria-label="Player schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg></button>
@@ -173,7 +180,7 @@ function update(){
   if($('q').value)p.set('q',$('q').value);if(s)p.set('s',s);if(tagSel)p.set('t',tagSel);if(y)p.set('y',y);
   history.replaceState(null,'','#'+p);
   document.querySelectorAll('.tile').forEach(t=>{const on=t.dataset.s===s;t.classList.toggle('on',on);
-    if(on){const c=$('tiles'),l=t.offsetLeft-c.offsetLeft;if(l<c.scrollLeft||l+t.offsetWidth>c.scrollLeft+c.clientWidth)c.scrollTo({left:l-16,behavior:'smooth'})}});
+    if(on){const c=$('tiles'),l=t.offsetLeft-c.offsetLeft;if(l<c.scrollLeft||l+t.offsetWidth>c.scrollLeft+c.clientWidth)c.scrollTo({left:l-16,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}});
   const f=FEEDS[s||'*'];
   $('rss').hidden=!f;
   if(f){$('rss').href=f.file;$('rss').textContent='RSS'+(s?'':' (neueste 200)');$('rss').title=(s?'Alle Folgen der Rubrik '+s:'Die neuesten Folgen')+' als Podcast-Feed'+((s&&($('q').value||y))?' (Suche und Jahr werden nicht berücksichtigt)':'')}
@@ -195,10 +202,10 @@ function more(){
     d.innerHTML=`<img loading="lazy" ${e.img?`src="${e.img}"`:''} alt="">
     <div style="flex:1;min-width:0"><h2>${e.num!=null?'WR'+e.num+' ':''}${hl(e.title)}</h2>
     <div class="meta">${e.approx?'ca. ':''}${e.date} · ${mins}${e.guests.length?'mit '+hl(e.guests.join(', ')):''}</div>
-    <div>${e.sr.map(s=>`<span class="tag" data-s="${esc(s)}">${esc(s)}</span>`).join('')}${e.tg.map(t=>`<span class="tag tg" data-t="${esc(t)}">#${esc(t)}</span>`).join('')}</div>
+    <div>${e.sr.map(s=>`<button type="button" class="tag" data-s="${esc(s)}">${esc(s)}</button>`).join('')}${e.tg.map(t=>`<button type="button" class="tag tg" data-t="${esc(t)}">#${esc(t)}</button>`).join('')}</div>
     ${e.desc?`<p class="desc clamp">${hl(e.desc)}</p><button class="more" type="button" hidden>Mehr anzeigen</button>`:''}
     <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-    ${e.audio?`<button class="play">▶ Abspielen</button><a href="${e.audio}" download>MP3</a>`:'<span class="meta">kein Audio auf archive.org</span>'}
+    ${e.audio?`<button class="play"><span aria-hidden="true">▶</span> Abspielen<span class="sr"> – ${esc(e.title)}</span></button><a href="${e.audio}" download>MP3</a>`:'<span class="meta">kein Audio auf archive.org</span>'}
     <a href="https://archive.org/details/${e.id}">archive.org</a>${e.wp?` · <a href="${e.wp}">${new URL(e.wp).hostname.replace(/^www\./,'')}</a>`:''}${e.alt?` · weitere Version: ${e.alt.map((a,i)=>`<a href="https://archive.org/details/${a.id}">${i+2}</a>`).join(' ')}`:''}<span class="done" hidden>✓ gehört</span></div>
     <div class="prog"><i></i></div></div>`;
     d.dataset.id=e.id;paintProg(d,e);if(cur&&cur.id===e.id)d.classList.add('cur');
@@ -250,7 +257,7 @@ function play(e){
     navigator.mediaSession.metadata=new MediaMetadata({title:e.title,artist:e.guests.join(', ')||'WRINT',album:e.sr.join(', '),artwork:e.img?[{src:e.img}]:[]});
   }
 }
-$('au').addEventListener('ratechange',()=>{$('spd').textContent=$('au').playbackRate+'x'});
+$('au').addEventListener('ratechange',()=>{const t=$('au').playbackRate+'x';$('spd').textContent=t;$('spd').setAttribute('aria-label','Geschwindigkeit '+t)});
 $('spd').onclick=()=>{const a=$('au'),i=SPEEDS.indexOf(a.playbackRate);a.playbackRate=SPEEDS[(i+1)%SPEEDS.length];lsSet('rate',a.playbackRate)};
 $('bnext').onclick=()=>{const n=queue[queue.indexOf(cur)+1];if(n)play(n)};
 $('b-15').onclick=()=>$('au').currentTime-=10;
@@ -296,6 +303,7 @@ $('au').addEventListener('play',()=>{if(cur&&lsGet('done:'+cur.id)){try{localSto
 $('tagchip').onclick=()=>{tagSel='';update()};
 $('reset').onclick=()=>{tagSel='';$('q').value='';$('series').value='';$('year').value='';update();$('q').focus()};
 ['q','series','year','sort'].forEach(i=>$(i).addEventListener('input',update));
+document.querySelector('.skip').addEventListener('click',e=>{e.preventDefault();$('list').focus()});  // keep the filter hash intact
 $('tiles').addEventListener('click',e=>{const t=e.target.closest('.tile');if(t){$('series').value=$('series').value===t.dataset.s?'':t.dataset.s;update()}});
 $('list').addEventListener('click',e=>{const t=e.target.closest('.tag');if(!t)return;if(t.dataset.t){tagSel=t.dataset.t}else{$('series').value=t.dataset.s}update();scrollTo(0,0)});
 addEventListener('scroll',()=>{if(innerHeight+scrollY>document.body.offsetHeight-600&&shown<view.length)more()});

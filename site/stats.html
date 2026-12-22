@@ -6,9 +6,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WRINT Statistik</title>
 <style>
-:root{color-scheme:light;--bg:#f9f9f7;--surface:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--mut:#898781;--grid:#e1e0d9;--axis:#c3c2b7;--ring:rgba(11,11,11,.10);--s1:#2a78d6;--acc:#c2410c}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0d0d0d;--surface:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--grid:#2c2c2a;--axis:#383835;--ring:rgba(255,255,255,.10);--s1:#3987e5;--acc:#fb923c}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#0d0d0d;--surface:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--grid:#2c2c2a;--axis:#383835;--ring:rgba(255,255,255,.10);--s1:#3987e5;--acc:#fb923c}
+:root{color-scheme:light;--bg:#f9f9f7;--surface:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--mut:#6b6a65;--grid:#e1e0d9;--axis:#c3c2b7;--ring:rgba(11,11,11,.10);--s1:#2a78d6;--acc:#c2410c}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0d0d0d;--surface:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--grid:#2c2c2a;--axis:#383835;--ring:rgba(255,255,255,.10);--s1:#3987e5;--acc:#fb923c;--mut:#898781}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0d0d0d;--surface:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--grid:#2c2c2a;--axis:#383835;--ring:rgba(255,255,255,.10);--s1:#3987e5;--acc:#fb923c;--mut:#898781}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 .wrap{max-width:900px;margin:0 auto;padding:0 16px 48px}
@@ -57,7 +57,7 @@ p.credit{color:var(--mut);font-size:.85rem;margin:24px 0 0}
 </style>
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
 <p><a href="./">← Archiv</a> · <a href="feeds.html">Feeds</a> · <a href="gaps.html">Lücken</a></p>
 <h1>WRINT Statistik</h1>
 <p class="sub" id="sub">Lade …</p>
@@ -70,7 +70,7 @@ p.credit{color:var(--mut);font-size:.85rem;margin:24px 0 0}
 <div class="card"><h2>Rubriken</h2><p class="lbl">Folgen pro Rubrik. Klick öffnet die Rubrik im Archiv.</p><div id="c3"></div></div>
 <div class="card"><h2>Häufigste Co-Hosts</h2><p class="lbl">Nur Folgen, in denen die Metadaten Mitwirkende nennen. Klick sucht im Archiv nach dem Namen.</p><div id="c4"></div></div>
 <p class="credit">Built by <a href="https://www.comci-technology.de/" target="_blank" rel="noopener">comci-technology.de</a></p>
-</div>
+</main>
 <div id="tip"></div>
 <script>
 const NOISE=new Set(['Podcast','Podcast_Alles_Kurzfeed','Allgemein','Ankündigungen']);
@@ -96,7 +96,8 @@ function el(n,a,p){const e=document.createElementNS('http://www.w3.org/2000/svg'
 function plot(host,data,kind,fmt,H=220,keep,ymax){
   if(!keep)host.replaceChildren();
   const W=host.clientWidth||600,L=40,R=12,T=14,B=24,iw=W-L-R,ih=H-T-B;
-  const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,height:H,role:'img'},host);
+  const cap=[host.closest('.card')?.querySelector('h2')?.textContent,host.parentElement.querySelector(':scope > h3')?.textContent].filter(Boolean).join(': ')||'Diagramm';
+  const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,height:H,role:'group','aria-label':cap},host);
   const {mx,st}=scale(ymax||Math.max(...data.map(d=>d.v)));
   const y=v=>T+ih-v/mx*ih,bw=iw/data.length,cx=i=>L+bw*(i+.5);
   for(let v=0;v<=mx+1e-9;v+=st){
@@ -127,7 +128,7 @@ function plot(host,data,kind,fmt,H=220,keep,ymax){
   if(pk.v)el('text',{x:cx(hi),y:y(pk.v)-6,'text-anchor':'middle',style:'fill:var(--ink2);font-weight:600'},svg).textContent=fmt(pk.v);
   // hit bands (bigger than the marks, keyboard focusable)
   data.forEach((d,i)=>{
-    const r=el('rect',{class:'hit',x:L+bw*i,y:T,width:bw,height:ih,tabindex:0,'aria-label':(d.t||d.k)+': '+fmt(d.v)},svg);
+    const r=el('rect',{class:'hit',x:L+bw*i,y:T,width:bw,height:ih,tabindex:0,role:'img','aria-label':(d.t||d.k)+': '+fmt(d.v)},svg);
     const on=ev=>{
       if(kind==='col')marks[i].style.opacity=.75;else{dot.setAttribute('display','');dot.setAttribute('cx',cx(i));dot.setAttribute('cy',y(d.v));cross.setAttribute('display','');cross.setAttribute('x1',cx(i));cross.setAttribute('x2',cx(i))}
       showTip(ev,d.t||d.k,fmt(d.v));
