@@ -6,6 +6,7 @@ Usage: harvest.py          update mode (reuses audio/cover info from the last ru
 """
 import html, json, re, shutil, subprocess, sys, time, urllib.parse, urllib.request
 from collections import Counter
+from datetime import datetime, timezone
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -500,6 +501,9 @@ def main():
     nums = {e["num"] for e in eps if e["num"] is not None}
     missing = sorted(set(range(min(nums), max(nums) + 1)) - nums)
     wp_only = [p for p in posts if p["wpId"] not in used]
+    # when this scan ran (shown in the page footer); written on every run, even if nothing else changed
+    (OUT / "meta.json").write_text(json.dumps({"scannedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                                               "episodes": len(eps), "mode": "full" if full else "update"}, indent=1))
     (OUT / "gaps.json").write_text(json.dumps({"missingNumbers": missing, "wpOnly": wp_only}, ensure_ascii=False, indent=1))
     print(f"episodes={len(eps)} noAudio={sum(1 for e in eps if not e['audio'])} "
           f"withWP={sum(1 for e in eps if e['wp'])} missingNums={len(missing)} wpOnly={len(wp_only)}", file=sys.stderr)

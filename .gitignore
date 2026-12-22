@@ -2,3 +2,4 @@
 __pycache__/
 *.src
 site/feeds/
+site/data/meta.json
