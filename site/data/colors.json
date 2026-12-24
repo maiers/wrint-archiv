@@ -1,4 +1,10 @@
 {
+ "Wissenschaft": {
+  "light": "#028875",
+  "dark": "#21a28d",
+  "hue": 179,
+  "source": "cover"
+ },
  "Realitätsabgleich": {
   "light": "#8461ae",
   "dark": "#9c78c8",
@@ -15,12 +21,6 @@
   "light": "#ac594e",
   "dark": "#c67165",
   "hue": 29,
-  "source": "cover"
- },
- "Wissenschaft": {
-  "light": "#028875",
-  "dark": "#21a28d",
-  "hue": 179,
   "source": "cover"
  },
  "Wirtschaftskunde": {
