@@ -104,6 +104,10 @@ footer{max-width:900px;margin:24px auto;padding:0 16px;color:var(--mut);font-siz
 </style>
 </head>
 <body>
+.loading{text-align:center;padding:48px 0;color:var(--mut)}
+.loading p{margin:12px 0 0}
+.spin{display:inline-block;width:32px;height:32px;border:3px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
 <a class="skip" href="#list">Zu den Folgen springen</a>
 <header>
 <h1>Inoffizielles WRINT Archiv</h1>
@@ -118,7 +122,7 @@ footer{max-width:900px;margin:24px auto;padding:0 16px;color:var(--mut);font-siz
 </div>
 <div class="count"><span id="count" role="status"></span> <button id="reset" type="button" hidden>✕ Filter zurücksetzen</button> <button id="tagchip" type="button" hidden></button> <a id="rss" href="#" hidden>RSS</a></div>
 </header>
-<main id="list" tabindex="-1"></main>
+<main id="list" tabindex="-1"><div class="loading" role="status"><span class="spin" aria-hidden="true"></span><p>Das Archiv wird geladen …<br><span class="meta">Der Katalog mit allen Folgen kommt gleich.</span></p></div></main>
 <footer><span id="scan"></span>Inoffizielles Archiv. Inhalte unter <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/de/">CC BY-NC-SA 3.0 DE</a>. <a href="feeds.html">Feeds</a> · <a href="stats.html">Statistik</a> · <a href="gaps.html">Lücken im Archiv</a> · <a href="https://github.com/maiers/wrint-archiv" target="_blank" rel="noopener">Quellcode &amp; Daten auf GitHub</a> · Built by <a href="https://www.comci-technology.de/" target="_blank" rel="noopener">comci-technology.de</a></footer>
 <div id="bar" role="region" aria-label="Audio-Player"><div class="pp">
  <div class="head">
@@ -162,11 +166,12 @@ let FEEDS={},EPS=[],view=[],shown=0,tagSel='';const PAGE=50;
 
 fetch('feeds/index.json').then(r=>r.ok?r.json():{}).catch(()=>({})).then(f=>{FEEDS=f;if(EPS.length)update()});
 function loadEps(){
-$('list').innerHTML='';
+$('list').innerHTML=LOADING;
 fetch('data/list.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   EPS=d;
   for(const e of EPS){
     e.sr=e.series.filter(s=>!NOISE.has(s));e.tg=e.tags||[];
+const LOADING='<div class="loading" role="status"><span class="spin" aria-hidden="true"></span><p>Das Archiv wird geladen …<br><span class="meta">Der Katalog mit allen Folgen kommt gleich.</span></p></div>';
     if(!e.sr.length)e.sr=['Ohne Rubrik'];
     e.year=e.date.slice(0,4);
     e.hay=fold([e.num?'wr'+e.num:'',e.title,e.guests.join(' '),e.sr.join(' '),e.tg.join(' ')].join(' '));
