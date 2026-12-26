@@ -32,6 +32,12 @@ input,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:
 #tagchip{font-size:.85rem}
 .tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:0 8px;font-size:.75rem;margin:2px 4px 2px 0;color:var(--mut);cursor:pointer}
 .desc{font-size:.92rem;margin:6px 0 0;white-space:pre-line}
+.chap{margin:6px 0 0;font-size:.85rem}
+.chap summary{cursor:pointer;color:var(--acc)}
+.chap ol{list-style:none;margin:4px 0 0;padding:0;max-height:16em;overflow:auto}
+.chap button{border:0;background:none;padding:2px 0;text-align:left;font-size:.85rem;color:var(--fg);cursor:pointer}
+.chap button b{color:var(--acc);font-weight:400;font-variant-numeric:tabular-nums;margin-right:.5em}
+.ai{color:var(--mut);font-size:.8rem;font-style:italic}
 .more{border:0;background:none;color:var(--acc);padding:0;margin:2px 0 0;font-size:.85rem;cursor:pointer;text-decoration:underline}
 .more[hidden]{display:none}
 .desc.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -98,16 +104,16 @@ mark{background:#fde68a;color:#000}
 .skip{position:absolute;left:-999px;top:8px;background:var(--card);color:var(--fg);padding:6px 12px;border-radius:8px;z-index:100}
 .skip:focus{left:8px}
 #list:focus{outline:none}
+.loading{text-align:center;padding:48px 0;color:var(--mut)}
+.loading p{margin:12px 0 0}
+.spin{display:inline-block;width:32px;height:32px;border:3px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
 #bar .progress:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 footer{max-width:900px;margin:24px auto;padding:0 16px;color:var(--mut);font-size:.85rem}
 </style>
 </head>
 <body>
-.loading{text-align:center;padding:48px 0;color:var(--mut)}
-.loading p{margin:12px 0 0}
-.spin{display:inline-block;width:32px;height:32px;border:3px solid var(--line);border-top-color:var(--acc);border-radius:50%;animation:spin .8s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
 <a class="skip" href="#list">Zu den Folgen springen</a>
 <header>
 <h1>Inoffizielles WRINT Archiv</h1>
@@ -165,13 +171,13 @@ const fold=s=>(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,
 let FEEDS={},EPS=[],view=[],shown=0,tagSel='';const PAGE=50;
 
 fetch('feeds/index.json').then(r=>r.ok?r.json():{}).catch(()=>({})).then(f=>{FEEDS=f;if(EPS.length)update()});
+const LOADING='<div class="loading" role="status"><span class="spin" aria-hidden="true"></span><p>Das Archiv wird geladen …<br><span class="meta">Der Katalog mit allen Folgen kommt gleich.</span></p></div>';
 function loadEps(){
 $('list').innerHTML=LOADING;
 fetch('data/list.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   EPS=d;
   for(const e of EPS){
     e.sr=e.series.filter(s=>!NOISE.has(s));e.tg=e.tags||[];
-const LOADING='<div class="loading" role="status"><span class="spin" aria-hidden="true"></span><p>Das Archiv wird geladen …<br><span class="meta">Der Katalog mit allen Folgen kommt gleich.</span></p></div>';
     if(!e.sr.length)e.sr=['Ohne Rubrik'];
     e.year=e.date.slice(0,4);
     e.hay=fold([e.num?'wr'+e.num:'',e.title,e.guests.join(' '),e.sr.join(' '),e.tg.join(' ')].join(' '));
@@ -234,14 +240,14 @@ function more(){
     <div style="flex:1;min-width:0"><h2>${e.num!=null?`<span class="sr">WR${e.num}: </span>`:''}${hl(e.title)}</h2>
     <div class="meta">${[(e.approx?'ca. ':'')+e.date,mins,e.guests.length?'mit '+hl(e.guests.join(', ')):''].filter(Boolean).join(' · ')}</div>
     <div>${e.sr.map(s=>`<button type="button" class="tag" data-s="${esc(s)}">${esc(s)}</button>`).join('')}${e.tg.map(t=>`<button type="button" class="tag tg" data-t="${esc(t)}">#${esc(t)}</button>`).join('')}</div>
-    <div class="desc-slot"></div>
+    <div class="desc-slot"></div><div class="chap-slot"></div>
     <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center">
     ${e.audio?`<button class="play"><span class="pi" aria-hidden="true">▶</span> <span class="pl">Abspielen</span><span class="sr"> – ${esc(e.title)}</span></button><a href="${safeUrl(e.audio)}" download>MP3</a>`:'<span class="meta">kein Audio auf archive.org</span>'}
     <a href="https://archive.org/details/${encodeURIComponent(e.id)}">archive.org</a>${safeUrl(e.wp)?` · <a href="${safeUrl(e.wp)}">${esc(host(e.wp))}</a>`:''}${e.alt?` · weitere Version: ${e.alt.map((a,i)=>`<a href="https://archive.org/details/${encodeURIComponent(a.id)}">${i+2}</a>`).join(' ')}`:''}<span class="done sr" hidden>✓ gehört</span></div>
     <div class="prog"><i></i></div></div>`;
     d.dataset.id=e.id;paintProg(d,e);if(cur&&cur.id===e.id)d.classList.add('cur');
     d.querySelector('.play')?.addEventListener('click',()=>{queue=view.filter(x=>x.audio);play(e)});
-    fillDesc(d,e);
+    fillDesc(d,e);fillChapters(d,e);
     frag.append(d);fresh.push(d);
   }
   shown+=PAGE;$('list').append(frag);
@@ -249,7 +255,7 @@ function more(){
 }
 function fillDesc(d,e){
   const slot=d.querySelector('.desc-slot');if(!slot||!e.desc||slot.firstChild)return;
-  slot.innerHTML=`<p class="desc clamp">${hl(e.desc)}</p><button class="more" type="button" hidden>Mehr anzeigen</button>`;
+  slot.innerHTML=`<p class="desc clamp">${e.ai?'<span class="ai" title="Automatisch aus dem Transkript erstellt">KI-Zusammenfassung:</span> ':''}${hl(e.desc)}</p><button class="more" type="button" hidden>Mehr anzeigen</button>`;
   slot.querySelector('.desc').addEventListener('click',()=>toggleMore(d));
   slot.querySelector('.more').addEventListener('click',()=>toggleMore(d));
 }
@@ -261,6 +267,34 @@ function loadDescs(){
     for(const d of ds){const e=byId.get(d.dataset.id);if(e)fillDesc(d,e)}
     checkAll(ds);
     if($('q').value)update();   // a search typed before the descriptions arrived should now match them
+  }).catch(()=>{}).then(loadSummaries).then(loadChapters);
+}
+// chapters (machine-made from the transcript): a collapsible list whose entries jump to that time
+function hms(t){t=Math.round(t);const h=Math.floor(t/3600),m=Math.floor(t%3600/60),s=t%60;return(h?h+':'+String(m).padStart(2,'0'):m)+':'+String(s).padStart(2,'0')}
+function seekTo(e,t){
+  if(cur===e&&$('au').getAttribute('src')){$('au').currentTime=t;if($('au').paused)tryPlay();return}
+  queue=view.filter(x=>x.audio);play(e);
+  $('au').addEventListener('loadedmetadata',()=>{$('au').currentTime=t},{once:true});   // after play()'s own resume-position handler
+}
+function fillChapters(d,e){
+  const slot=d.querySelector('.chap-slot');if(!slot||!e.chap||!e.audio||slot.firstChild)return;
+  slot.innerHTML=`<details class="chap"><summary>Kapitel (${e.chap.length}, automatisch erstellt)</summary><ol>${e.chap.map(c=>`<li><button type="button" data-t="${c.t}"><b>${hms(c.t)}</b>${esc(c.title)}</button></li>`).join('')}</ol></details>`;
+  slot.addEventListener('click',ev=>{const b=ev.target.closest('button[data-t]');if(b)seekTo(e,+b.dataset.t)});
+}
+function loadChapters(){
+  fetch('data/chapters.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(m=>{
+    for(const e of EPS)if(m[e.id])e.chap=m[e.id].chapters;
+    for(const d of document.querySelectorAll('.ep')){const e=byId.get(d.dataset.id);if(e)fillChapters(d,e)}
+  }).catch(()=>{});
+}
+// AI summaries (from transcripts) fill in only where an episode has no description of its own
+function loadSummaries(){
+  fetch('data/summaries.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(m=>{
+    for(const e of EPS){const s=m[e.id];if(s&&!e.desc){e.desc=s.text;e.ai=true;e.hay+=' '+fold(e.desc)}}
+    const ds=[...document.querySelectorAll('.ep')];
+    for(const d of ds){const e=byId.get(d.dataset.id);if(e&&e.ai)fillDesc(d,e)}
+    checkAll(ds);
+    if($('q').value)update();
   }).catch(()=>{});
 }
 const byId=new Map();
